@@ -1,9 +1,45 @@
 {
   "meta": {
-    "generated": "2026-12-17T21:50:41.188620+00:00",
+    "generated": "2026-12-18T04:12:19.395550+00:00",
     "total": 189
   },
   "items": [
+    {
+      "id": "432fd0d28d5e36",
+      "title": "El crédito fue aprobado. ¿Y ahora qué sabemos del cliente?",
+      "url": "https://spanish.entrepreneur.com/iniciar-un-negocio/finanzas/el-credito-fue-aprobado-y-ahora-que-sabemos-del-cliente",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "La aprobación de un crédito no garantiza que las condiciones financieras de una persona permanezcan iguales. The post El crédito fue aprobado. ¿Y ahora qué sabemos del cliente? appeared first on Entrepreneur en Espanol .",
+      "image": null,
+      "published": "2026-12-18T04:12:17.413211+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "c8b2ec27bb5e29",
+      "title": "La cultura del ajetreo ya no funciona: esto es lo que realmente hace crecer un negocio",
+      "url": "https://spanish.entrepreneur.com/emprendedores/la-cultura-del-ajetreo-ya-no-funciona-esto-es-lo-que-realmente-hace-crecer-un-negocio",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "La cultura del ajetreo glorifica el trabajo sin pausa, pero moverse no es lo mismo que avanzar. Así es como los emprendedores pueden crecer de forma sostenible sin agotarse. The post La cultura del ajetreo ya no funciona…",
+      "image": null,
+      "published": "2026-12-18T04:12:17.412953+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "83fa9482935ba6",
+      "title": "Tienes todo lo que querías, pero el éxito no se siente como pensabas. Esta antigua paradoja griega revela por qué",
+      "url": "https://spanish.entrepreneur.com/emprendedores/tienes-todo-lo-que-querias-pero-el-exito-no-se-siente-como-pensabas-esta-antigua-paradoja-griega-revela-por-que",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "¿Y si el éxito deja de sentirse como éxito porque sigues persiguiendo metas diseñadas para una versión de ti mismo que ya no existe? The post Tienes todo lo que querías, pero el éxito no se siente como pensabas. Esta ant…",
+      "image": null,
+      "published": "2026-12-18T04:12:17.412673+00:00",
+      "score": null,
+      "tags": []
+    },
     {
       "id": "1c2dfd7573d2c2",
       "title": "Las reuniones pueden ser un mal necesario, pero no tienen por qué ser aburridas",
@@ -12,7 +48,7 @@
       "category": "startup",
       "summary": "Las reuniones no tienen por qué ser tan terribles y tediosas como suelen serlo. Prueba estas tres formas de hacerlas diferentes y observa cómo mejora la productividad. The post Las reuniones pueden ser un mal necesario, …",
       "image": null,
-      "published": "2026-12-17T21:50:39.674945+00:00",
+      "published": "2026-12-18T04:12:17.412401+00:00",
       "score": null,
       "tags": []
     },
@@ -24,7 +60,7 @@
       "category": "startup",
       "summary": "La idea plantea que estados y gobierno emitan tokens para financiar infraestructura y PyMEs, y abre un debate sobre el potencial de la tokenización más allá de la especulación financiera. The post TOKEN Act: la propuesta…",
       "image": null,
-      "published": "2026-12-17T21:50:39.674686+00:00",
+      "published": "2026-12-18T04:12:17.412110+00:00",
       "score": null,
       "tags": []
     },
@@ -36,7 +72,7 @@
       "category": "startup",
       "summary": "La niebla mental y la fatiga no son solo signos de estrés. Para los ejecutivos, pueden ser advertencias tempranas de obstáculos ocultos que erosionan el enfoque, la energía y la capacidad de liderazgo. The post Durante a…",
       "image": null,
-      "published": "2026-12-17T21:50:39.674421+00:00",
+      "published": "2026-12-18T04:12:17.411033+00:00",
       "score": null,
       "tags": []
     },
@@ -48,7 +84,7 @@
       "category": "startup",
       "summary": "En un entorno profesional marcado por la velocidad, la automatización y la presión por no fallar, los errores siguen siendo inevitables —y necesarios—. Aprender a gestionarlos con transparencia y criterio permite transfo…",
       "image": null,
-      "published": "2026-12-17T21:50:39.674150+00:00",
+      "published": "2026-12-18T04:12:17.410741+00:00",
       "score": null,
       "tags": []
     },
@@ -60,7 +96,7 @@
       "category": "startup",
       "summary": "Dario Amodei, CEO de Anthropic, afirma que desarrollar inteligencia artificial se parece más a “cultivar una planta” que a “diseñar un puente”. The post Anthropic hizo historia al salir a bolsa, pero su CEO, de 43 años, …",
       "image": null,
-      "published": "2026-12-17T21:50:39.673832+00:00",
+      "published": "2026-12-18T04:12:17.410433+00:00",
       "score": null,
       "tags": []
     },
@@ -72,7 +108,7 @@
       "category": "startup",
       "summary": "En medio del entusiasmo por incorporar inteligencia artificial a nuestros negocios, vale la pena preguntarnos si estamos obteniendo los beneficios que esperábamos cuando decidimos invertir en ella. The post ¿Estamos invi…",
       "image": null,
-      "published": "2026-12-17T21:50:39.672573+00:00",
+      "published": "2026-12-18T04:12:17.410131+00:00",
       "score": null,
       "tags": []
     },
@@ -84,43 +120,271 @@
       "category": "startup",
       "summary": "Ascender al mejor talento sin prepararlo para asumir un rol de liderazgo puede ser riesgoso. The post El costo de ascender talento sin prepararlo para liderar appeared first on Entrepreneur en Espanol .",
       "image": null,
-      "published": "2026-12-17T21:50:39.672287+00:00",
+      "published": "2026-12-18T04:12:17.409807+00:00",
       "score": null,
       "tags": []
     },
     {
-      "id": "a0b0ee87004a25",
-      "title": "El contenido sin estrategia es ruido. Por qué un mensaje claro es el motor de crecimiento más subestimado de tu startup",
-      "url": "https://spanish.entrepreneur.com/marketing/por-que-un-mensaje-claro-es-la-palanca-de-crecimiento-mas/493514",
-      "source": "Entrepreneur ES",
+      "id": "bd41b53948967b",
+      "title": "De las Guerreras K-pop a Naruto y el Grinch, cómo McDonald’s hizo del coleccionismo una estrategia de marketing en 2026",
+      "url": "https://www.merca20.com/de-las-guerreras-k-pop-a-naruto-y-el-grinch-como-mcdonalds-hizo-del-coleccionismo-una-estrategia-de-marketing-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=de-las-guerreras-k-pop-a-naruto-y-el-grinch-como-mcdonalds-hizo-del-coleccionismo-una-estrategia-de-marketing-en-2026",
+      "source": "Merca 2.0",
       "category": "startup",
-      "summary": "Sin una estrategia clara de contenidos, hasta las mejores ideas fracasarán. The post El contenido sin estrategia es ruido. Por qué un mensaje claro es el motor de crecimiento más subestimado de tu startup appeared first …",
-      "image": null,
-      "published": "2026-12-17T21:50:39.671978+00:00",
+      "summary": "De las Guerreras K-pop a Naruto y Mi pobre angelito, descubre las campañas con las que McDonald's apostó por los fandoms y el coleccionismo en 2026.",
+      "image": "https://files.merca20.com/uploads/2026/12/de-las-guerreras-k-pop-a-naruto-pasando-por-el-grinch-asi-conquisto-mcdonald-s-a-ipm80d0f5d759eb4dbebabe7a3236197ec6.jpg",
+      "published": "2026-12-18T03:18:39+00:00",
       "score": null,
       "tags": []
     },
     {
-      "id": "9d5e9a68919162",
-      "title": "La luna de miel con la IA terminó. Esto es lo que los líderes deben hacer ahora",
-      "url": "https://spanish.entrepreneur.com/emprendedores/productividad/la-luna-de-miel-con-la-ia-termino-esto-es-lo-que-los-lideres-deben-hacer-ahora",
-      "source": "Entrepreneur ES",
+      "id": "2bf83e69ac9268",
+      "title": "Mientras Lenovo acelera su expansión en América Latina, Logitech inaugura una nueva sede en Miami",
+      "url": "https://www.merca20.com/logitech-sede-miami-expansion-america-latina/?utm_source=rss&utm_medium=rss&utm_campaign=logitech-sede-miami-expansion-america-latina",
+      "source": "Merca 2.0",
       "category": "startup",
-      "summary": "Aprende a identificar dónde interviene la inteligencia artificial en la toma de decisiones, cerrar brechas de gobernanza y establecer reglas claras antes de que un error de la inteligencia artificial llegue a tus cliente…",
-      "image": null,
-      "published": "2026-12-17T21:50:39.671690+00:00",
+      "summary": "La multinacional suiza fortalece su estructura comercial en América Latina mientras diversifica su producción internacional. Brasil y México ocupan posiciones destacadas en su estrategia.",
+      "image": "https://files.merca20.com/uploads/2026/12/tecnologia-ipm6bc469a884e042e093ebe50ea2745d2e.jpg",
+      "published": "2026-12-18T03:00:05+00:00",
       "score": null,
       "tags": []
     },
     {
-      "id": "05698b829c51a9",
-      "title": "La inteligencia artificial podría cambiar el modelo de exportación tecnológica",
-      "url": "https://spanish.entrepreneur.com/tecnologia/la-inteligencia-artificial-podria-cambiar-el-modelo-de-exportacion-tecnologica",
-      "source": "Entrepreneur ES",
+      "id": "3512f9b3f76f44",
+      "title": "La campaña publicitaria de Hisense que convierte un recuerdo de hace 15 años en una historia de Navidad",
+      "url": "https://www.merca20.com/campana-publicitaria-hisense-navidad-inteligencia-artificial/?utm_source=rss&utm_medium=rss&utm_campaign=campana-publicitaria-hisense-navidad-inteligencia-artificial",
+      "source": "Merca 2.0",
       "category": "startup",
-      "summary": "Las exportaciones de software de la región siguen en récord, pero el empleo del sector se frenó y los fondos que compran empresas ya preguntan cómo se escribió el código y cómo fue verificado. The post La inteligencia ar…",
+      "summary": "La agencia peruana Fiasco utilizó inteligencia artificial para producir una historia navideña en la que un pequeño gesto familiar adquiere un nuevo significado 15 años después.",
+      "image": "https://files.merca20.com/uploads/2026/12/regalo-de-navidad-ipmdec8d901d33b47e0a71055c0b01b404c.jpg",
+      "published": "2026-12-18T02:58:44+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "3ae7df4fefe3fe",
+      "title": "Santa Claus y los Reyes Magos: ¿cuánto cuesta repartir regalos en México?",
+      "url": "https://www.altonivel.com.mx/cuanto-cuesta-repartir-regalos-mexico-santa-claus-reyes-magos/",
+      "source": "Alto Nivel",
+      "category": "coaching",
+      "summary": "Los regalos navideños, los juguetes de Reyes y la tradicional rosca pueden representar un desembolso de 8,610 pesos. Cinco consejos para evitar que las fiestas comprometan tus finanzas. The post Santa Claus y los Reyes M…",
+      "image": "https://www.altonivel.com.mx/wp-content/uploads/2025/12/santa-claus.webp",
+      "published": "2026-12-18T02:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "adada78f3a0539",
+      "title": "Cajita Feliz UNO x Anime: ¿llegará a McDonald’s México?",
+      "url": "https://www.merca20.com/cajita-feliz-uno-x-anime-llegara-a-mcdonalds-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=cajita-feliz-uno-x-anime-llegara-a-mcdonalds-mexico",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "La Cajita Feliz UNO x Anime incluye mazos en miniatura con ilustraciones de cuatro populares producciones japonesas",
+      "image": "https://files.merca20.com/uploads/2026/06/MCDONALDS__2026-24.jpg",
+      "published": "2026-12-18T00:30:05+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "8fe87a72dc9448",
+      "title": "Lyria 4: La IA de música de Google que planifica la canción antes de generarla y permite editar solo una parte",
+      "url": "https://www.fayerwayer.com/internet/2026/12/18/lyria-4-la-ia-de-musica-de-google-que-planifica-la-cancion-antes-de-generarla-y-permite-editar-solo-una-parte/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Google lanzó Lyria 4, un modelo de música con IA que planifica la canción y permite editar secciones. Qué hace, dónde está y qué dudas deja.",
+      "image": "https://www.fayerwayer.com/resizer/v2/VTISRFCHX5HGVGYKN4CT7TF3NI.jpg?auth=163cac90b276b3ccea1a345bbfbab2f060e23515b6dd9b032e675698dc5764be&smart=true&width=1200&height=675",
+      "published": "2026-12-18T00:20:17+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "c0319ba19e91b0",
+      "title": "Pixel te deja bloquear el modo avión y el Wi-Fi desde la pantalla de bloqueo: Cómo activar la nueva opción antirrobo",
+      "url": "https://www.fayerwayer.com/moviles/2026/12/18/pixel-te-deja-bloquear-el-modo-avion-y-el-wi-fi-desde-la-pantalla-de-bloqueo-como-activar-la-nueva-opcion-antirrobo/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "La actualización de diciembre de Pixel trae una opción antirrobo para bloquear el modo avión desde la pantalla de bloqueo. Dónde activarla y qué corrige.",
+      "image": "https://www.fayerwayer.com/resizer/v2/O2BVH26FNVHUZFAKPUUFR6F5DE.png?auth=6cc577875bb2ce7a044b5bedc278d1dfaa8dcd374889b31f25ad0caa315f2c24&smart=true&width=1200&height=675",
+      "published": "2026-12-18T00:09:33+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "c532d3b74d841a",
+      "title": "Autonomía del INE: ¿por qué necesita más contrapesos y rendición de cuentas?",
+      "url": "https://www.altonivel.com.mx/ine-autonomia-contrapesos-opinion-coparmex/",
+      "source": "Alto Nivel",
+      "category": "coaching",
+      "summary": "Los recientes señalamientos sobre posibles irregularidades en el INE reabren el debate sobre sus controles internos. La autonomía debe acompañarse de transparencia, vigilancia y rendición de cuentas. The post Autonomía d…",
+      "image": "https://www.altonivel.com.mx/wp-content/uploads/2024/09/reforma-electoral-ine-jpg.webp",
+      "published": "2026-12-18T00:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5a372b5680c43e",
+      "title": "Dragon Ball llega al Jump Festa 2027 sin escenario: Lo que sí habrá y lo que no",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/17/dragon-ball-llega-al-jump-festa-2027-sin-escenario-lo-que-si-habra-y-lo-que-no/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Dragon Ball no tendrá escenario ni anuncios en el Jump Festa 2027. Qué habrá en el stand, qué se sabe de Beerus y Galactic Patrol y qué se especula.",
+      "image": "https://www.fayerwayer.com/resizer/v2/SMB3OVOUVBCWBGUAHSDIM74G4I.png?auth=cd8e533fe60a567461bdbee38fa5c7aead51901ad9f9395cc902cc69792e70de&smart=true&width=1200&height=675",
+      "published": "2026-12-17T23:58:55+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "0e21c7355717c6",
+      "title": "Abeto App, cómo crear tu árbol de Navidad virtual y recibir regalos que podrás abrir el 25 de diciembre",
+      "url": "https://www.merca20.com/abeto-app-como-crear-tu-arbol-de-navidad-virtual-y-recibir-regalos-que-podras-abrir-el-25-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=abeto-app-como-crear-tu-arbol-de-navidad-virtual-y-recibir-regalos-que-podras-abrir-el-25-de-diciembre",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Descubre qué es Abeto App, cómo crear tu árbol de Navidad virtual y recibir regalos con mensajes que podrás abrir el 25 de diciembre de 2026.",
       "image": null,
-      "published": "2026-12-17T21:50:39.671360+00:00",
+      "published": "2026-12-17T23:52:56+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "16acf479e04219",
+      "title": "Así se ve el universo con el telescopio Roman: Las siete primeras imágenes de la NASA",
+      "url": "https://www.fayerwayer.com/espacio/2026/12/17/asi-se-ve-el-universo-con-el-telescopio-roman-las-siete-primeras-imagenes-de-la-nasa/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "La NASA mostró las primeras siete imágenes del telescopio Roman. Qué se ve, cómo funciona y por qué barre el cielo mucho más rápido que Hubble.",
+      "image": "https://www.fayerwayer.com/resizer/v2/VNKNYN7EBNGTJHMH3MDUIGYV4Y.png?auth=81a5586cdbdcec5bfb2eb6dda7a5c63b1e14c09e8a54c8aa9eb06e1360e93e58&smart=true&width=1200&height=675",
+      "published": "2026-12-17T23:49:36+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "7ee5cc1a65a82e",
+      "title": "McDonald’s Launches UNO x Anime Happy Meal! What’s Included and When Will It Be Available?",
+      "url": "https://www.merca20.com/mcdonalds-launches-uno-x-anime-happy-meal-whats-included-and-when-will-it-be-available/?utm_source=rss&utm_medium=rss&utm_campaign=mcdonalds-launches-uno-x-anime-happy-meal-whats-included-and-when-will-it-be-available",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "The UNO x Anime Happy Meal includes miniature decks featuring artwork from four popular Japanese anime series",
+      "image": "https://files.merca20.com/uploads/2026/06/MCDONALDS__2026-24.jpg",
+      "published": "2026-12-17T23:49:03+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "437fdef616bd9e",
+      "title": "Serie de Harry Potter en HBO Max: Horarios del estreno del 25 de diciembre y calendario de los ocho episodios",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/17/serie-de-harry-potter-en-hbo-max-horarios-del-estreno-del-25-de-diciembre-y-calendario-de-los-ocho-episodios/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Harry Potter y la piedra filosofal llega a HBO Max el 25 de diciembre. Horarios por país, calendario de episodios y reparto.",
+      "image": "https://www.fayerwayer.com/resizer/v2/TMH6JJRKDREFPA73Y4MGVZXJJI.jpg?auth=7bfe82bdf2b8f0830b80730704eedab626d18e3a1ff1061e694652cf45917f56&smart=true&width=1200&height=675",
+      "published": "2026-12-17T23:42:53+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5a68d9182dadcf",
+      "title": "Ciberataque a Woolworths: 14 millones de registros expuestos y estantes vacíos en Australia",
+      "url": "https://www.fayerwayer.com/internet/2026/12/17/ciberataque-a-woolworths-14-millones-de-registros-expuestos-y-estantes-vacios-en-australia/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Woolworths sufrió un ciberataque que expuso datos de unos 14 millones de clientes y afectó el abastecimiento. Qué se sabe y qué recomienda la empresa.",
+      "image": "https://www.fayerwayer.com/resizer/v2/BFAMEW2OLRFLLJAI3YK2XGEWVE.jpg?auth=b4051f195f99a93fcdbea1a6a300d5d0ffe461f50965a94f10f8bbea6ee3ba27&smart=true&width=1200&height=675",
+      "published": "2026-12-17T23:35:56+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "0189f136be10b1",
+      "title": "Retail media medido por primera vez en tienda física: La nueva contabilidad del anaquel",
+      "url": "https://www.merca20.com/retail-media-medido-por-primera-vez-en-tienda-fisica-la-nueva-contabilidad-del-anaquel/?utm_source=rss&utm_medium=rss&utm_campaign=retail-media-medido-por-primera-vez-en-tienda-fisica-la-nueva-contabilidad-del-anaquel",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El cambio es relevante porque convierte al espacio físico en un entorno publicitario que puede evaluarse con mayor precisión, más allá del número de personas que entran a una tienda o de los productos que se venden duran…",
+      "image": "https://files.merca20.com/uploads/2026/12/retail-media-ipm6a12c6068b6a4e5c84286a99bd0a4867.jpg",
+      "published": "2026-12-17T23:23:41+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "52ffcf6c98b964",
+      "title": "iOS 27.4 beta 1 ya está disponible: Búsqueda por imagen en Safari y pruebas de “Preguntar” en App Store y Music",
+      "url": "https://www.fayerwayer.com/moviles/2026/12/17/ios-274-beta-1-ya-esta-disponible-busqueda-por-imagen-en-safari-y-pruebas-de-preguntar-en-app-store-y-music/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Apple lanzó iOS 27.4 beta 1 para desarrolladores. Estas son las novedades encontradas hasta ahora y cómo instalarla si participas en el programa.",
+      "image": "https://www.fayerwayer.com/resizer/v2/QI2XJAHFTRGDDESWPASN6YKKZY.jpg?auth=dd7d71f22901d27533702cd4a39839082de0fe6d13c6e545a610759833c4e661&smart=true&width=1200&height=675",
+      "published": "2026-12-17T23:20:10+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "a063d3b77ee12b",
+      "title": "Europa da el primer paso para enviar astronautas con su propia nave: Qué aprobó la ESA en Roma",
+      "url": "https://www.fayerwayer.com/espacio/2026/12/17/europa-da-el-primer-paso-para-enviar-astronautas-con-su-propia-nave-que-aprobo-la-esa-en-roma/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "La ESA recibió en Roma el mandato de preparar vuelos tripulados propios. Cuánto costaría, qué dinero se movió y qué falta decidir.",
+      "image": "https://www.fayerwayer.com/resizer/v2/ECO67FYO7VF3HPQXSH6TSVI7ZM.jpg?auth=4f8c66486b17505e6bd7e1976e2fc2814920c31b404a0c574137846cd26da0d9&smart=true&width=1200&height=675",
+      "published": "2026-12-17T23:12:37+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "a111308de2b5ab",
+      "title": "(Webinar grabado) 2027 con sentido: Planifica tu año desde tus valores",
+      "url": "https://www.psyciencia.com/webinar-grabado-2027-con-sentido-planifica-tu-ano-desde-tus-valores/",
+      "source": "Psyciencia",
+      "category": "psicologia",
+      "summary": "En esta clase de Psyciencia Pro, David Aparicio te guía para planificar tu 2027 desde tus valores y salir del ciclo de hacer solo lo urgente. Aprenderás a organizar el…",
+      "image": null,
+      "published": "2026-12-17T23:10:17+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "0379e96b1d8d67",
+      "title": "Reino Unido ordena a Meta mantener WhatsApp abierto a agentes de IA rivales",
+      "url": "https://www.fayerwayer.com/internet/2026/12/17/reino-unido-ordena-a-meta-mantener-whatsapp-abierto-a-agentes-de-ia-rivales/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "La CMA ordenó a Meta dejar operar a agentes de IA rivales en WhatsApp mientras investiga si favorece a Muse. Qué se sabe y qué no.",
+      "image": "https://www.fayerwayer.com/resizer/v2/JPKVLMA3T5G7PFVVQBHPIZGXDA.jpg?auth=73daa45cc10ad2cd695c2e4b157b9adf89fc32c8e8dbb968f6e5d961a0b8afa5&smart=true&width=1200&height=675",
+      "published": "2026-12-17T23:07:31+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "e26c46601be2b2",
+      "title": "Xiaomi 18 ya es oficial: cámaras de 200 MP y una versión global que perdería batería",
+      "url": "https://www.fayerwayer.com/internet/2026/12/17/xiaomi-18-ya-es-oficial-camaras-de-200-mp-y-una-version-global-que-perderia-bateria/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "El Xiaomi 18 debutó en China con dos cámaras de 200 MP. Esto es lo que trae, lo que se filtra de la versión global y lo que falta confirmar.",
+      "image": "https://www.fayerwayer.com/resizer/v2/CCEMLO65IRGPRFBYQ3WTGWLKUE.png?auth=dfe7ce7b22bdf619a56d925165523c3ab7f4a8b11b53a71ba5a5e92c2900cbfd&smart=true&width=1200&height=675",
+      "published": "2026-12-17T22:54:14+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "b731d3cf798b49",
+      "title": "Pop Wellness, cuando el consumidor confía más en las marcas para impulsar su salud que en el gobierno",
+      "url": "https://www.merca20.com/pop-wellness-cuando-el-consumidor-confia-mas-en-las-marcas-para-impulsar-su-salud-que-en-el-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=pop-wellness-cuando-el-consumidor-confia-mas-en-las-marcas-para-impulsar-su-salud-que-en-el-gobierno",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El consumidor espera propuestas que tengan un impacto tangible en su vida cotidiana y que respalden sus promesas con acciones.",
+      "image": "https://files.merca20.com/uploads/2026/12/bienestar-ipm7ce63f54a50b4dddaa2654adecd54af0.jpg",
+      "published": "2026-12-17T22:07:50+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "615fac3edf02b3",
+      "title": "Flexi lanza descuentos para adultos mayores con credencial del INAPAM durante las fiestas decembrinas",
+      "url": "https://www.merca20.com/flexi-lanza-descuentos-para-adultos-mayores-con-credencial-del-inapam-durante-las-fiestas-decembrinas/?utm_source=rss&utm_medium=rss&utm_campaign=flexi-lanza-descuentos-para-adultos-mayores-con-credencial-del-inapam-durante-las-fiestas-decembrinas",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Las compras de fin de año representan una oportunidad para los adultos mayores que buscan renovar su calzado sin gastar de más",
+      "image": "https://files.merca20.com/uploads/2026/07/flexi-abuelo-inapam.jpg",
+      "published": "2026-12-17T21:52:04+00:00",
       "score": null,
       "tags": []
     },
@@ -143,7 +407,7 @@
       "source": "Merca 2.0",
       "category": "startup",
       "summary": "La transparencia dejó de ser exclusivamente una herramienta para gestionar crisis y comenzó a ocupar un lugar estratégico en la construcción de marca.",
-      "image": "https://files.merca20.com/uploads/2026/12/comunicacion-de-crisis-ipmaadf5171745149b68dc1c19887945ac6.jpg",
+      "image": "https://files.merca20.com/uploads/2026/12/la-confianza-de-la-audiencia-ipme03c8bce54b44c74a8d497a9fb90f8b7.jpg",
       "published": "2026-12-17T21:32:35+00:00",
       "score": null,
       "tags": []
@@ -209,18 +473,6 @@
       "tags": []
     },
     {
-      "id": "13df175fd4e2d6",
-      "title": "Buying online and picking up in-store: the option for consumers who leave their Christmas shopping until the last minute",
-      "url": "https://www.merca20.com/buying-online-and-picking-up-in-store-the-option-for-consumers-who-leave-their-christmas-shopping-until-the-last-minute/?utm_source=rss&utm_medium=rss&utm_campaign=buying-online-and-picking-up-in-store-the-option-for-consumers-who-leave-their-christmas-shopping-until-the-last-minute",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Discover the six shifts in the shopping habits of consumers who leave their 2026 Christmas gift shopping until the last minute, according to Statista",
-      "image": "https://files.merca20.com/uploads/2026/12/regalo-de-navidad-ipmb9b675008419451cb6a8ef317236796f.jpg",
-      "published": "2026-12-17T21:20:15+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "af6a28f769af5c",
       "title": "Low Poly, basada en Tekken 3, sale el 18 de diciembre; el segundo par, de Tekken 8, tiene fecha “Holiday 2026”",
       "url": "https://www.fayerwayer.com/sneakers/2026/12/17/low-poly-basada-en-tekken-3-sale-el-18-de-diciembre-el-segundo-par-de-tekken-8-tiene-fecha-holiday-2026/",
@@ -229,42 +481,6 @@
       "summary": "Nike y Tekken lanzan dos Air Max 1 inspiradas en King. Diseño de la Low Poly de Tekken 3, el par de Tekken 8, la ropa y las fechas de lanzamiento.",
       "image": "https://www.fayerwayer.com/resizer/v2/PLXYQVMXKJD4HBY2FDIUDKAYXU.png?auth=ef5c801a6406a1be13856f17bd68803fefe681f359afd46f901c0d05b0fc3de2&smart=true&width=1200&height=675",
       "published": "2026-12-17T20:45:25+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "bf3e7a808666da",
-      "title": "Wendy’s Launches New $9.99 Dave’s Double Combo: What’s Included?",
-      "url": "https://www.merca20.com/wendys-launches-new-9-99-daves-double-combo-whats-included/?utm_source=rss&utm_medium=rss&utm_campaign=wendys-launches-new-9-99-daves-double-combo-whats-included",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Wendy’s Dave’s Double Combo will let you enjoy the popular burger and its sides without spending too much money",
-      "image": "https://files.merca20.com/uploads/2026/12/new-ipmb13decc1a8874e5db14849cf247e9235.jpg",
-      "published": "2026-12-17T20:44:32+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "9132dd42b8d4cb",
-      "title": "Mientras Panam lleva Harry Potter a sus tenis, New Era presenta gorras de Pokémon con diseños de Pikachu, Charmander y Bulbasaur",
-      "url": "https://www.merca20.com/mientras-panam-lleva-harry-potter-a-sus-tenis-new-era-presenta-gorras-de-pokemon-con-disenos-de-pikachu-charmander-y-bulbasaur/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-panam-lleva-harry-potter-a-sus-tenis-new-era-presenta-gorras-de-pokemon-con-disenos-de-pikachu-charmander-y-bulbasaur",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Las marcas de moda y accesorios encuentran en las franquicias de entretenimiento una oportunidad para ampliar sus catálogos y conectar con sus consumidores",
-      "image": "https://files.merca20.com/uploads/2026/09/Pokemon-30-aniversario-TCG-Pokemon.jpg",
-      "published": "2026-12-17T20:38:44+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a5c496afd73e74",
-      "title": "La era del ¿será verdad?: marcas que deben demostrar con hechos en un México que desconfía",
-      "url": "https://www.merca20.com/la-era-del-sera-verdad-marcas-que-deben-demostrar-con-hechos-en-un-mexico-que-desconfia/?utm_source=rss&utm_medium=rss&utm_campaign=la-era-del-sera-verdad-marcas-que-deben-demostrar-con-hechos-en-un-mexico-que-desconfia",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "La desconfianza también tiene una dimensión directamente relacionada con las decisiones de compra.",
-      "image": "https://files.merca20.com/uploads/2026/12/crisis-por-deepfakes-ipm802e8e0a0d184492a77074b74c5147fc.jpg",
-      "published": "2026-12-17T20:32:26+00:00",
       "score": null,
       "tags": []
     },
@@ -293,18 +509,6 @@
       "tags": []
     },
     {
-      "id": "5f1b5b67751be4",
-      "title": "Adidas aims to sell more products at full price, even as discounts put pressure on the sneaker market",
-      "url": "https://www.merca20.com/adidas-aims-to-sell-more-products-at-full-price-even-as-discounts-put-pressure-on-the-sneaker-market/?utm_source=rss&utm_medium=rss&utm_campaign=adidas-aims-to-sell-more-products-at-full-price-even-as-discounts-put-pressure-on-the-sneaker-market",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Adidas is boosting its apparel sales through collections tailored to each market, regional design, and local sourcing; the division grew 35% during the quarter",
-      "image": "https://files.merca20.com/uploads/2026/12/cortesia-adidas-adizero-1-ipm5e1721d19fba475a9b9c5b4c39d4b711.jpg",
-      "published": "2026-12-17T20:20:24+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "c1af4fa97fcd82",
       "title": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
       "url": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
@@ -313,18 +517,6 @@
       "summary": "Construir una planta de energía renovable no solo es instalar maquinaria en un terreno y empezar a producir electricidad. También hacen falta otras cuestiones como conseguir los permisos, disponer de acceso a la red eléc…",
       "image": "https://i.blogs.es/75b381/wolfgang-weiser-23brp1we8n0-unsplash/1024_2000.jpeg",
       "published": "2026-12-17T20:00:59+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a33762946c8e04",
-      "title": "Bodega Aurrera anuncia cena de Navidad de 90 pesos por persona, esto es todo lo que incluye",
-      "url": "https://www.merca20.com/bodega-aurrera-anuncia-cena-de-navidad-de-90-pesos-por-persona-esto-es-todo-lo-que-incluye/?utm_source=rss&utm_medium=rss&utm_campaign=bodega-aurrera-anuncia-cena-de-navidad-de-90-pesos-por-persona-esto-es-todo-lo-que-incluye",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Conoce qué incluye la cena de Navidad de Bodega Aurrera de 90 pesos por persona y qué platillos puedes preparar para 10 invitados con 900 pesos.",
-      "image": "https://files.merca20.com/uploads/2026/12/bodega-aurrera-incluye-esto-en-la-cena-de-navidad-de-90-pesos-por-persona-para-n-ipmb15e7de897334b69bfcd80cc6a834585.jpg",
-      "published": "2026-12-17T19:46:52+00:00",
       "score": null,
       "tags": []
     },
@@ -341,18 +533,6 @@
       "tags": []
     },
     {
-      "id": "95a9c4432b3a7a",
-      "title": "Exterior y audio, los medios viejos que crecen: publicidad exterior y la atención fuera de la pantalla",
-      "url": "https://www.merca20.com/exterior-y-audio-los-medios-viejos-que-crecen-publicidad-exterior-y-la-atencion-fuera-de-la-pantalla/?utm_source=rss&utm_medium=rss&utm_campaign=exterior-y-audio-los-medios-viejos-que-crecen-publicidad-exterior-y-la-atencion-fuera-de-la-pantalla",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Para la industria, la oportunidad no está en regresar a los formatos tradicionales, sino en aprovechar su transformación tecnológica para construir estrategias de comunicación más amplias.",
-      "image": "https://files.merca20.com/uploads/2026/12/medios-exteriores-ipmd6b68a77cbd249f1a4892d5360761020.jpg",
-      "published": "2026-12-17T19:11:52+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "31fcd9a3ac411b",
       "title": "Banxico mantiene su tasa de interés en 6.25% al cierre de 2026",
       "url": "https://www.altonivel.com.mx/banxico-tasa-6-25-cierre-2026/",
@@ -361,18 +541,6 @@
       "summary": "En su última decisión en la Junta de Gobierno, Jonathan Heath votó por aumentar la tasa de interés a 6.50%, frente a los cuatro integrantes que respaldaron mantenerla sin cambios. The post Banxico mantiene su tasa de int…",
       "image": "https://www.altonivel.com.mx/wp-content/uploads/2025/09/Banxico.webp",
       "published": "2026-12-17T19:10:25+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "663ae0b9f5605d",
-      "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies: Cause of Death and Net Worth",
-      "url": "https://www.merca20.com/michael-durrell-beverly-hills-90210-actor-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=michael-durrell-beverly-hills-90210-actor-dies-cause-of-death-and-net-worth",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Actor Michael Durrell had a career spanning more than three decades in television and film, with credits in series, soap operas and movies",
-      "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
-      "published": "2026-12-17T19:06:02+00:00",
       "score": null,
       "tags": []
     },
@@ -421,18 +589,6 @@
       "summary": "Entre todas las previsiones que hemos realizado durante los últimos años sobre el impacto de GTA VI, desde sus exigencias técnicas hasta sus perspectivas comerciales, reconozco que no habíamos prestado demasiada atención…",
       "image": null,
       "published": "2026-12-17T18:34:42+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "97bc7fcc53a4bf",
-      "title": "Mientras el kilo de jitomate alcanza los 105 pesos, estos 10 vinos y chocolates para Navidad cuestan menos de 100 pesos en Walmart",
-      "url": "https://www.merca20.com/mientras-el-kilo-de-jitomate-alcanza-los-105-pesos-estos-10-vinos-y-chocolates-para-navidad-cuestan-menos-de-100-pesos-en-walmart/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-kilo-de-jitomate-alcanza-los-105-pesos-estos-10-vinos-y-chocolates-para-navidad-cuestan-menos-de-100-pesos-en-walmart",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "El kilo de jitomate alcanzó los 105 pesos en un mercado de México. Estos vinos, chocolates y productos para Navidad cuestan menos de 100 pesos.",
-      "image": "https://files.merca20.com/uploads/2026/12/un-vino-mas-barato-que-un-kilo-de-jitomate-estos-productos-para-navidad-cuestan-ipm4cfcaee8d5a64d72929999bfc464f9f4.jpg",
-      "published": "2026-12-17T18:27:44+00:00",
       "score": null,
       "tags": []
     },
@@ -581,18 +737,6 @@
       "tags": []
     },
     {
-      "id": "a28507e11e3e78",
-      "title": "Instinct, Dots y Muse, cara a cara: así son los agentes de IA que quieren hacer los recados por ti",
-      "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa. Y los agentes de IA son uno de los derivados más prácticos e…",
-      "image": "https://i.blogs.es/5e8ada/mayordomos-digitales-2/1024_2000.jpeg",
-      "published": "2026-12-17T16:01:58+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "c5574f60a01a20",
       "title": "Los hermanos Russo responden a las críticas negativas de ‘Avengers: Doomsday’: «No volvimos para hacer una película segura»",
       "url": "https://hipertextual.com/cine-television/hermanos-russo-responden-criticas-negativas-avengers-doomsday/",
@@ -601,6 +745,18 @@
       "summary": "Avengers: Doomsday ha debutado con críticas mayormente negativas, lo que hoy la convierte en la película del Universo Cinematográfico de Marvel con peor calificación en Rotten Tomatoes. Al momento de redacción de este ar…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Avengers-Doomsday-critica.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1",
       "published": "2026-12-17T16:01:31+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "a28507e11e3e78",
+      "title": "Tener un mayordomo siempre me ha parecido cosa de ricos. Ahora tengo tres en el móvil y dos me salen gratis",
+      "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa. Y los agentes de IA son uno de los derivados más prácticos e…",
+      "image": "https://i.blogs.es/5e8ada/mayordomos-digitales-2/1024_2000.jpeg",
+      "published": "2026-12-17T16:00:00+00:00",
       "score": null,
       "tags": []
     },
@@ -725,18 +881,6 @@
       "tags": []
     },
     {
-      "id": "dd68e7fad78a50",
-      "title": "Duna: Parte 3 llega a los cines de Latinoamérica: fechas por país, funciones IMAX y qué esperar del final de la trilogía",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/17/duna-parte-3-llega-a-los-cines-de-latinoamerica-fechas-por-pais-funciones-imax-y-que-esperar-del-final-de-la-trilogia/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Duna: Parte 3 se estrena en cines de Latinoamérica esta semana. Fechas, funciones IMAX, reparto y qué adapta la película.",
-      "image": "https://www.fayerwayer.com/resizer/v2/HO4P6J3TUVBGFBCQLS3HQCOL5A.png?auth=e1064baf661621725713f50e20c0a9ec0d1337a0d1d69dd65b2fad843b4ae7ae&smart=true&width=1200&height=675",
-      "published": "2026-12-17T14:37:24+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "3a8f8d1fee70a9",
       "title": "En Corea del Sur llevan 2.000 años calentando sus casas sin radiadores y las mantienen calientes incluso a -20 ºC: una calefacción radiante natural",
       "url": "https://www.genbeta.com/actualidad/corea-sur-llevan-2-000-anos-calentando-sus-casas-radiadores-mantienen-calientes-incluso-a-20-oc-calefaccion-radiante-natural",
@@ -761,18 +905,6 @@
       "tags": []
     },
     {
-      "id": "c172ad4324c54e",
-      "title": "México da luz verde a Starlink Direct to Cell, pero solo como experimento",
-      "url": "https://www.fayerwayer.com/moviles/2026/12/17/mexico-da-luz-verde-a-starlink-direct-to-cell-pero-solo-como-experimento/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "La CRT autorizó a Starlink a probar durante dos años la conexión satelital directa a celulares en 15 estados. Estados, límites y cómo serán las pruebas.",
-      "image": "https://www.fayerwayer.com/resizer/v2/W3A2CDINWJCFVPPV6B3KEGJN5Q.jpg?auth=b916bf701bc62d8d7b47ad4c86f6d2c522c3674f6fc389453314466a7794f732&smart=true&width=1200&height=675",
-      "published": "2026-12-17T14:17:40+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "30ba345b224a79",
       "title": "Cinco regalos para padres primerizos (que no son ni ropita ni peluches) y les salvarán el día a día",
       "url": "https://www.xataka.com/seleccion/cinco-regalos-para-padres-primerizos-que-no-ropita-peluches-les-salvaran-dia-a-dia",
@@ -785,18 +917,6 @@
       "tags": []
     },
     {
-      "id": "2fbf42b43c2744",
-      "title": "Nvidia, China y el Senado: lo que está en juego en la audiencia de Howard Lutnick",
-      "url": "https://www.fayerwayer.com/internet/2026/12/17/nvidia-china-y-el-senado-lo-que-esta-en-juego-en-la-audiencia-de-howard-lutnick/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Howard Lutnick declara hoy ante el Senado de EE. UU. por los controles de exportación de chips de IA de Nvidia a China. Antecedentes y qué se investiga.",
-      "image": "https://www.fayerwayer.com/resizer/v2/LHOJ42FXPVDKTO3CLGCVVJTTNM.webp?auth=a88d945f773758f0f399681d7d09c286d34b4465c70d4a78345dd4f4f0af3857&smart=true&width=1200&height=675",
-      "published": "2026-12-17T14:04:16+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "be9ce2c43071a7",
       "title": "Alba, 34 años: \"Era ingeniera aeronáutica y lo dejé para trabajar en una fábrica de mantecados. Quería seguir la tradición familiar y ser feliz\"",
       "url": "https://www.genbeta.com/actualidad/alba-34-anos-era-ingeniera-aeronautica-deje-para-trabajar-fabrica-mantecados-queria-seguir-tradicion-familiar-ser-feliz",
@@ -805,18 +925,6 @@
       "summary": "Cuando Alba de la Cruz empezó a trabajar como ingeniera aeronáutica en una multinacional en Sevilla, su hermana Elena estudiaba Ingeniería de Telecomunicaciones en Málaga. Las dos habían crecido en Estepa, donde su abuel…",
       "image": "https://i.blogs.es/48a635/ingeniera-mantecados/1024_2000.jpeg",
       "published": "2026-12-17T14:02:02+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "d91b09f30c80ea",
-      "title": "hotd0g: La falla de iOS que permite a una app leer los datos de otras y que Apple aún no confirma haber corregido",
-      "url": "https://www.fayerwayer.com/moviles/2026/12/17/hotd0g-la-falla-de-ios-que-permite-a-una-app-leer-los-datos-de-otras-y-que-apple-aun-no-confirma-haber-corregido/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "hotd0g es un exploit de iOS que permite a una app maliciosa leer y modificar datos de otras apps. Qué se sabe, qué versiones afecta y cómo cuidarte.",
-      "image": "https://www.fayerwayer.com/resizer/v2/TVDKGJ3JIZFGNNK4QHOJCS5YYE.jpg?auth=edf8e2d1205fc2196620d996a10ac3ba8b3f30e7ee591108b5d53c197669388f&smart=true&width=1200&height=675",
-      "published": "2026-12-17T13:55:36+00:00",
       "score": null,
       "tags": []
     },
@@ -841,18 +949,6 @@
       "summary": "Tras un Black Friday cargado de ofertas y varias campañas posteriores a sus espaldas, El Corte Inglés da comienzo a unos nuevos Súper Tecnoprecios que estarán disponibles hasta el próximo 20 de diciembre. Si buscamos un …",
       "image": "https://i.blogs.es/4187ef/lg-grambook/1024_2000.jpeg",
       "published": "2026-12-17T13:46:02+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "9aad7d827a1bef",
-      "title": "El director de Your Name y Suzume, Mikoto Shinkai anuncia hoy su siguiente película: lo que ya sabemos",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/17/el-director-de-your-name-y-suzume-mikoto-shinkai-anuncia-hoy-su-siguiente-pelicula-lo-que-ya-sabemos/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "El director de Your Name y Suzume revela su proyecto en una conferencia de TOHO; Crunchyroll y Sony Pictures ya tienen los derechos internacionales.",
-      "image": "https://www.fayerwayer.com/resizer/v2/3MGXOK6DANG25K54ESIYRAVHXY.jpg?auth=550896e1ce8eefadbcfa94a4fc640cb9d2d72a6c808f35f685690c8be6c4628b&smart=true&width=1200&height=675",
-      "published": "2026-12-17T13:33:37+00:00",
       "score": null,
       "tags": []
     },
@@ -893,54 +989,6 @@
       "tags": []
     },
     {
-      "id": "5910a2e9cb9fe9",
-      "title": "¿Cuándo volverá un humano a la Luna? Lo que cambió en el calendario de Artemis",
-      "url": "https://www.fayerwayer.com/espacio/2026/12/17/cuando-volvera-un-humano-a-la-luna-lo-que-cambio-en-el-calendario-de-artemis/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Artemis III será una prueba en órbita terrestre en 2027 y el alunizaje pasa a Artemis IV en 2028. Así queda el calendario.",
-      "image": "https://www.fayerwayer.com/resizer/v2/BRBESRQKMZHVFFL4C6FWAVXSQI.jpg?auth=bf4570a69c1b7ea00bbf3296ec55cbf56b62fea43713e44671ae9b626a8615ba&smart=true&width=1200&height=675",
-      "published": "2026-12-17T12:29:01+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "6f79a3b6532742",
-      "title": "Tesla en 2027: lo que prometió Musk para el Cybercab, Optimus y el chip AI5 y lo que todavía es solo una meta",
-      "url": "https://www.fayerwayer.com/internet/2026/12/17/tesla-en-2027-lo-que-prometio-musk-para-el-cybercab-optimus-y-el-chip-ai5-y-lo-que-todavia-es-solo-una-meta/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Qué prometió Musk para 2027: un Cybercab cada 10 segundos, Optimus en el cuarto trimestre y el chip AI5. Y qué es solo una meta.",
-      "image": "https://www.fayerwayer.com/resizer/v2/UC4WLQ4FLNGHVCB35DX6R2BGQE.jpg?auth=6ec99872d0fc55b581970b813ac991b648df1dee9bf504fad51ef426936497d4&smart=true&width=1200&height=675",
-      "published": "2026-12-17T12:16:44+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a9c9ed9b2445c1",
-      "title": "¿Los agentes de IA van en el presupuesto de tecnología o en el de nómina?",
-      "url": "https://expansion.mx/opinion/2026/12/17/los-agentes-de-ia-van-en-el-presupuesto-de-tecnologia-o-en-el-de-nomina",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "El avance de los agentes de IA obliga a las empresas a replantear sus presupuestos y medir estas inversiones por su productividad, desempeño y retorno de negocio.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/16feaca/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F5a%2Fb1%2Fe661c6644c3ebbb62b756ced9d78%2Fcriterio-humano-frente-a-descubrimientos-cientificos.jpeg",
-      "published": "2026-12-17T12:11:03+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "68275f971a4311",
-      "title": "¿Podrá México mantener la resiliencia en 2027?",
-      "url": "https://expansion.mx/opinion/2026/12/17/podra-mexico-mantener-la-resiliencia-en-2027",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "UBS prevé que México acelere su crecimiento a 2.2% en 2027, impulsado por las exportaciones, la inversión y su integración comercial con Estados Unidos.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/cd2e235/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F5f%2F19%2Fc14ac6e84a4badb39f51e7994789%2Ffabrica-ia-mexico-inteligencia-artificial.png",
-      "published": "2026-12-17T12:06:30+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "a4160aa5d6f714",
       "title": "Microsoft mejora la función de Recuperación en la Nube de Windows 11",
       "url": "https://www.muycomputer.com/2026/12/17/microsoft-mejora-la-funcion-de-recuperacion-en-la-nube-de-windows-11/",
@@ -949,18 +997,6 @@
       "summary": "Microsoft ha añadido una nueva capacidad al sistema de recuperación en la nube de Windows 11, que facilita la eliminación segura de datos confidenciales de un dispositivo. Sirve para limpiar por completo un equipo inform…",
       "image": null,
       "published": "2026-12-17T12:04:41+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "ee6bd7c275aea9",
-      "title": "La regla de oro de la IA agéntica: sin control no hay autonomía",
-      "url": "https://expansion.mx/opinion/2026/12/17/la-regla-de-oro-de-la-ia-agentica-sin-control-no-hay-autonomia",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Solo 6% de las organizaciones cuenta con controles integrales sobre sus agentes de IA, una condición clave para ampliar su autonomía en operaciones de alto riesgo.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/01ace50/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F93%2F36%2Ffafff0634cfcbf4ef138a99bcee6%2Finteligencia-artificial-empleos-humanos-automatizacion.jpeg",
-      "published": "2026-12-17T12:04:12+00:00",
       "score": null,
       "tags": []
     },
@@ -1001,18 +1037,6 @@
       "tags": []
     },
     {
-      "id": "1e0958e8ffb34f",
-      "title": "Los mayores salarios y la depreciación del peso presionarán la inflación en 2027",
-      "url": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Incrementos en combustibles por tensiones geopolíticas y el fenómeno meteorológico del \"Súper Niño\" complicarán que el Banco de México alcance la meta de inflación de 3% al cierre del próximo año.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/16e0886/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F28%2F11%2F60f140034476992bf38c992de32f%2Fistock-2240245461.jpeg",
-      "published": "2026-12-17T11:50:21+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "434d209e14835a",
       "title": "Hacienda permitirá a los caseros deducirse el 100 % de las facturas en el IRPF de 2027 si antes del 31 de diciembre pintan o reparan la calefacción del piso alquilado, con el límite de los ingresos anuales del alquiler",
       "url": "https://www.genbeta.com/actualidad/hacienda-permitira-a-caseros-deducirse-100-facturas-irpf-2027-antes-31-diciembre-pintan-reparan-calefaccion-piso-alquilado-limite-ingresos-anuales-alquiler",
@@ -1033,18 +1057,6 @@
       "summary": "La incorporación de dispositivos digitales y herramientas de IA plantea nuevos retos educativos. Sarah Henkelmann-Hillebrand, responsable de educación en Epson Europe, reflexiona sobre cómo integrarlas con criterio pedag…",
       "image": null,
       "published": "2026-12-17T11:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a3947a3cfefe65",
-      "title": "Qué accesorio de PlayStation 5 regalar: opciones de controles, auriculares y PS VR2",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/17/que-accesorio-de-playstation-5-regalar-opciones-de-controles-auriculares-y-ps-vr2/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "DualSense, DualSense Edge, PULSE Elite, PULSE Explore y PS VR2: qué hace cada accesorio de PS5 y cuál conviene según cómo juegas.",
-      "image": "https://www.fayerwayer.com/resizer/v2/VXMBCY3QUBCCPFM4GFY4EUIT7M.jpg?auth=0350da461f8af1192d1d2731de47d2a97158252cd19c3f4211c7d9b86a268ea0&smart=true&width=1200&height=675",
-      "published": "2026-12-17T10:50:00+00:00",
       "score": null,
       "tags": []
     },
@@ -1373,18 +1385,6 @@
       "tags": []
     },
     {
-      "id": "b2bfca376ed73c",
-      "title": "Naruto, One Piece y Chainsaw Man en un solo fin de semana: la guía del Jump Festa",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/16/naruto-one-piece-y-chainsaw-man-en-un-solo-fin-de-semana-la-guia-del-jump-festa/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Horarios en México, Colombia, Perú, Chile y Argentina de los paneles de Jump Festa 2027: One Piece, Jujutsu Kaisen, Demon Slayer, Chainsaw Man y más.",
-      "image": "https://www.fayerwayer.com/resizer/v2/DH365ZAZJVDRDCU2R4TD2QK6FM.png?auth=1fa1cf161fcea1d759fdc3ca647596c3b8de477ad5674392cb82a5a5ad7fd1d1&smart=true&width=1200&height=675",
-      "published": "2026-12-16T22:04:24+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "b4d1d2ecce6214",
       "title": "Autocompara de Santander permite evaluar coberturas más allá del precio",
       "url": "https://expansion.mx/finanzas-personales/2026/12/16/autocompara-de-santander-permite-evaluar-coberturas",
@@ -1393,18 +1393,6 @@
       "summary": "Reunir las condiciones de un seguro de auto en una sola plataforma hace posible decidir con mayor información.",
       "image": "https://cdn-3.expansion.mx/dims4/default/c5e6cd4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fe6%2Fec%2F9b77a5d74c519dac213f68f17bdd%2Fautocompara-de-santander.jpg",
       "published": "2026-12-16T21:48:11+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "60443c55326fc6",
-      "title": "¿Cuánto es 93% menos de alucinaciones? Lo que Google dice (y no dice) de Gemini Notebook",
-      "url": "https://www.fayerwayer.com/internet/2026/12/16/cuanto-es-93-menos-de-alucinaciones-lo-que-google-dice-y-no-dice-de-gemini-notebook/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Gemini Notebook, el antes NotebookLM, estrena Gemini 4: 600 fuentes por cuaderno, más citas y un 93% menos de alucinaciones según Google.",
-      "image": "https://www.fayerwayer.com/resizer/v2/HQNJJXEOUNFI5KVZDGV3232K5I.jpg?auth=108a5b31eba7532a00e9729deb6e99941c01f338b11b0c8545a29d04061b3849&smart=true&width=1200&height=675",
-      "published": "2026-12-16T21:42:07+00:00",
       "score": null,
       "tags": []
     },
@@ -1445,18 +1433,6 @@
       "tags": []
     },
     {
-      "id": "6196ffadc3842d",
-      "title": "OpenAI, Google, Meta y otras empresas de IA enfrentan demanda en Estados Unidos",
-      "url": "https://www.altonivel.com.mx/openai-google-meta-demanda-ia-estados-unidos/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "Cuatro fiscales generales estatales acusan a compañías estadounidenses y chinas de priorizar la competencia por desarrollar modelos avanzados sobre la seguridad. The post OpenAI, Google, Meta y otras empresas de IA enfre…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/demanda-ia.webp",
-      "published": "2026-12-16T20:54:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "0e16ca86f7cf37",
       "title": "Pemex podrá refinar más petróleo del que producirá en 2027 y tendrá que buscar crudo fuera de sus pozos",
       "url": "https://expansion.mx/empresas/2026/12/16/pemex-capacidad-refinar-mas-petroleo-del-que-producira-2027",
@@ -1493,18 +1469,6 @@
       "tags": []
     },
     {
-      "id": "8c19432d88909e",
-      "title": "Dólar en México alcanza los 20 pesos, a un día de la reunión de Banxico",
-      "url": "https://www.altonivel.com.mx/dolar-en-mexico-alcanza-los-20-pesos-a-un-dia-de-la-reunion-de-banxico/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El peso mexicano acumula una depreciación de 18.7% desde su mínimo anual, en medio de las expectativas de tasas más altas en Estados Unidos. The post Dólar en México alcanza los 20 pesos, a un día de la reunión de Banxic…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2024/09/peso-dolar.png",
-      "published": "2026-12-16T20:27:36+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "abcd17e626468f",
       "title": "AMIS rechaza investigación de Comisión Nacional Antimonopolio; niega barreras de competencia en gastos médicos",
       "url": "https://expansion.mx/economia/2026/12/16/amis-rechaza-investigacion-de-comision-nacional-antimonopolio-niega-barreras-de-competencia-en-gastos-medicos",
@@ -1513,6 +1477,18 @@
       "summary": "Norma Alicia Rosas, directora general de la AMIS, dijo que existen cerca de 40 compañías que ofrecen gastos médicos y salud",
       "image": "https://cdn-3.expansion.mx/dims4/default/4a4569e/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1d%2Fff%2Fa83940ab4c24827abdc8efadc9f7%2Fnorma-alicia-rosas-amis-cna-seguros-de-gastos-medicos.jpeg",
       "published": "2026-12-16T20:14:36+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "d481184d09ca9f",
+      "title": "Buen Fin 2026 baja el ritmo online: ventas crecen 12.8% frente al 31% de 2025",
+      "url": "https://expansion.mx/tecnologia/2026/12/16/buen-fin-2026-ventas-online-crecimiento-desaceleracion",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "La maduración del comercio electrónico, la cautela de los consumidores y la competencia entre temporadas moderan el crecimiento de las ventas digitales en México.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/c65d2d2/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc5%2Fa1%2Fb48f330a41b0903d3eedfbe6b385%2Fbuen-fin-2026-desaceleracion-ventas-online-mexico.jpeg",
+      "published": "2026-12-16T19:30:12+00:00",
       "score": null,
       "tags": []
     },
@@ -1529,6 +1505,18 @@
       "tags": []
     },
     {
+      "id": "f9b2bde42274db",
+      "title": "¿Por qué Avengers: Doomsday no tendrá IMAX? Dune 3 se queda con las salas y cambia el juego en Hollywood",
+      "url": "https://expansion.mx/tendencias/2026/12/16/avengers-doomsday-se-estrena-sin-imax-en-mexico",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Mientras la entrega final de la saga de Dune acapara todas las salas IMAX, Marvel Studios apostó por su propio formato a gran escala: Infinity Vision.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/5680840/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcc%2Fea%2F3e731ada4b44a426b59fbee995ff%2Favengers-doomsday-y-dune-3-funciones-imax.jpg",
+      "published": "2026-12-16T19:06:53+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "c50bfb558d2c6d",
       "title": "\"Cuando nos vean por la calle, por favor pasen de largo\": Encarna, con discapacidad visual, reivindica el respeto a los perros guía",
       "url": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
@@ -1537,6 +1525,30 @@
       "summary": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en Girona, llevaba más de cinco años…",
       "image": "https://i.blogs.es/332485/perro-guia/1024_2000.jpeg",
       "published": "2026-12-16T19:01:56+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "05535f74111a7d",
+      "title": "México va por una rebanada del negocio de los chips en Arizona",
+      "url": "https://expansion.mx/economia/2026/12/16/mexico-negocio-chips-arizona",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Marcelo Ebrard encabezó en Phoenix la firma de un convenio que prevé identificar proveedores y formar técnicos para la industria de semiconductores.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/5802ac9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F44%2Ff5%2F082390ae422ca9ccf040c9f98835%2Fmarcelo-ebrard-mexico-arizona-semiconductores.jpeg",
+      "published": "2026-12-16T18:44:33+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "411f18459b1765",
+      "title": "Pago del aguinaldo 2026: cuándo es el último día para recibir el depósito según la LFT",
+      "url": "https://expansion.mx/finanzas-personales/2026/12/16/fecha-limite-pago-aguinaldo-2026",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El aguinaldo de 2026 puede calcularse incluso antes de que llegue diciembre con los días que ya trabajaste y tu salario diario.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/39e6ef9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc5%2F7d%2F53c7b9824b76b8196f9544c3e7ab%2Ffecha-limite-pago-aguinaldo.jpg",
+      "published": "2026-12-16T18:33:29+00:00",
       "score": null,
       "tags": []
     },
@@ -2113,18 +2125,6 @@
       "summary": "Este checklist te ayuda a llevar un caso a supervisión con lo necesario y sin datos que identifiquen al consultante: una pregunta que nombre una decisión, el fragmento de sesión…",
       "image": null,
       "published": "2026-12-07T16:27:50+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a8879c6c81cb71",
-      "title": "Cómo parecer inteligente sin decir nada",
-      "url": "https://www.psyciencia.com/como-parecer-inteligente-sin-decir-nada/",
-      "source": "Psyciencia",
-      "category": "psicologia",
-      "summary": "En 2015, el comediante Will Stephen subió a un escenario de TEDx y habló durante seis minutos sin decir absolutamente nada. Igual lo aplaudieron. Su charla, How to sound smart…",
-      "image": null,
-      "published": "2026-12-07T16:09:01+00:00",
       "score": null,
       "tags": []
     },

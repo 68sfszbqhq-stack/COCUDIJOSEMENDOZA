@@ -1,69 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-18T21:39:27.461123+00:00",
+    "generated": "2026-12-19T04:06:31.663990+00:00",
     "total": 189
   },
   "items": [
-    {
-      "id": "1c2dfd7573d2c2",
-      "title": "Las reuniones pueden ser un mal necesario, pero no tienen por qué ser aburridas",
-      "url": "https://spanish.entrepreneur.com/emprendedores/las-reuniones-pueden-ser-un-mal-necesario-pero-no-tienen-por-que-ser-aburridas",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Las reuniones no tienen por qué ser tan terribles y tediosas como suelen serlo. Prueba estas tres formas de hacerlas diferentes y observa cómo mejora la productividad. The post Las reuniones pueden ser un mal necesario, …",
-      "image": null,
-      "published": "2026-12-18T21:39:25.925556+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "3b513c8870321d",
-      "title": "TOKEN Act: la propuesta que quiere poner el blockchain al servicio de la economía real",
-      "url": "https://spanish.entrepreneur.com/noticias/token-act-la-propuesta-que-quiere-poner-el-blockchain-al-servicio-de-la-economia-real",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "La idea plantea que estados y gobierno emitan tokens para financiar infraestructura y PyMEs, y abre un debate sobre el potencial de la tokenización más allá de la especulación financiera. The post TOKEN Act: la propuesta…",
-      "image": null,
-      "published": "2026-12-18T21:39:25.925360+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "17467e5fc42cc5",
-      "title": "Durante años viví con niebla mental hasta entender su origen",
-      "url": "https://spanish.entrepreneur.com/emprendedores/durante-anos-luche-contra-la-niebla-mental-antes-de-descubrir-el-poder-de-identificar-la-causa-raiz",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "La niebla mental y la fatiga no son solo signos de estrés. Para los ejecutivos, pueden ser advertencias tempranas de obstáculos ocultos que erosionan el enfoque, la energía y la capacidad de liderazgo. The post Durante a…",
-      "image": null,
-      "published": "2026-12-18T21:39:25.925160+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "066a90165783ff",
-      "title": "El camino hacia el éxito está lleno de errores. Haz estas cuatro cosas para aprovechar su potencial de crecimiento",
-      "url": "https://spanish.entrepreneur.com/consultoria/el-camino-hacia-el-exito-esta-lleno-de-errores-haz-estas/475397",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "En un entorno profesional marcado por la velocidad, la automatización y la presión por no fallar, los errores siguen siendo inevitables —y necesarios—. Aprender a gestionarlos con transparencia y criterio permite transfo…",
-      "image": null,
-      "published": "2026-12-18T21:39:25.924952+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "ac83276d774966",
-      "title": "Anthropic hizo historia al salir a bolsa, pero su CEO, de 43 años, admite que no sabe cómo funciona la IA",
-      "url": "https://spanish.entrepreneur.com/noticias/anthropic-hizo-historia-al-salir-a-bolsa-pero-su-ceo-de-43-anos-admite-que-no-sabe-como-funciona-la-ia",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Dario Amodei, CEO de Anthropic, afirma que desarrollar inteligencia artificial se parece más a “cultivar una planta” que a “diseñar un puente”. The post Anthropic hizo historia al salir a bolsa, pero su CEO, de 43 años, …",
-      "image": null,
-      "published": "2026-12-18T21:39:25.924734+00:00",
-      "score": null,
-      "tags": []
-    },
     {
       "id": "808167eabc5c3a",
       "title": "¿Estamos invirtiendo en IA o simplemente gastando más?",
@@ -72,7 +12,7 @@
       "category": "startup",
       "summary": "En medio del entusiasmo por incorporar inteligencia artificial a nuestros negocios, vale la pena preguntarnos si estamos obteniendo los beneficios que esperábamos cuando decidimos invertir en ella. The post ¿Estamos invi…",
       "image": null,
-      "published": "2026-12-18T21:39:25.923751+00:00",
+      "published": "2026-12-19T04:06:30.212684+00:00",
       "score": null,
       "tags": []
     },
@@ -84,7 +24,7 @@
       "category": "startup",
       "summary": "Ascender al mejor talento sin prepararlo para asumir un rol de liderazgo puede ser riesgoso. The post El costo de ascender talento sin prepararlo para liderar appeared first on Entrepreneur en Espanol .",
       "image": null,
-      "published": "2026-12-18T21:39:25.923513+00:00",
+      "published": "2026-12-19T04:06:30.212421+00:00",
       "score": null,
       "tags": []
     },
@@ -96,7 +36,7 @@
       "category": "startup",
       "summary": "Sin una estrategia clara de contenidos, hasta las mejores ideas fracasarán. The post El contenido sin estrategia es ruido. Por qué un mensaje claro es el motor de crecimiento más subestimado de tu startup appeared first …",
       "image": null,
-      "published": "2026-12-18T21:39:25.923295+00:00",
+      "published": "2026-12-19T04:06:30.212151+00:00",
       "score": null,
       "tags": []
     },
@@ -108,7 +48,7 @@
       "category": "startup",
       "summary": "Aprende a identificar dónde interviene la inteligencia artificial en la toma de decisiones, cerrar brechas de gobernanza y establecer reglas claras antes de que un error de la inteligencia artificial llegue a tus cliente…",
       "image": null,
-      "published": "2026-12-18T21:39:25.923069+00:00",
+      "published": "2026-12-19T04:06:30.211884+00:00",
       "score": null,
       "tags": []
     },
@@ -120,7 +60,211 @@
       "category": "startup",
       "summary": "Las exportaciones de software de la región siguen en récord, pero el empleo del sector se frenó y los fondos que compran empresas ya preguntan cómo se escribió el código y cómo fue verificado. The post La inteligencia ar…",
       "image": null,
-      "published": "2026-12-18T21:39:25.922801+00:00",
+      "published": "2026-12-19T04:06:30.211606+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "1ff8f73edd681b",
+      "title": "4 formas sencillas de construir una cultura centrada en el equipo — y cómo mejora tu negocio",
+      "url": "https://spanish.entrepreneur.com/recursos-humanos/como-construir-una-cultura-de-equipo-solida-en-tu/495422",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Cómo crear una cultura colaborativa prepara a tu empresa para la prosperidad. The post 4 formas sencillas de construir una cultura centrada en el equipo — y cómo mejora tu negocio appeared first on Entrepreneur en Espano…",
+      "image": null,
+      "published": "2026-12-19T04:06:30.210515+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "38a7c399d85902",
+      "title": "Un buen mentor puede cambiar el rumbo de tu negocio y hacerte más feliz en tu carrera",
+      "url": "https://spanish.entrepreneur.com/emprendedores/el-poder-de-un-buen-mentor-para-transformar-tu-camino/493871",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Así es como una guía estratégica puede transformar tu carrera profesional. The post Un buen mentor puede cambiar el rumbo de tu negocio y hacerte más feliz en tu carrera appeared first on Entrepreneur en Espanol .",
+      "image": null,
+      "published": "2026-12-19T04:06:30.210203+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "9ad967b3663ec9",
+      "title": "Contraté a alguien que parecía perfecto en el papel. Esto fue lo que su currículum no me dijo",
+      "url": "https://spanish.entrepreneur.com/iniciar-un-negocio/recursos-humanos/contrate-a-alguien-que-parecia-perfecto-en-el-papel-esto-fue-lo-que-su-curriculum-no-me-dijo",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Tres preguntas para la entrevista y una sencilla tabla de evaluación pueden ayudarte a identificar, antes del primer día de trabajo, a las personas que realmente fortalecerán a tu equipo. The post Contraté a alguien que …",
+      "image": null,
+      "published": "2026-12-19T04:06:30.209924+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "4c61cbaa752f07",
+      "title": "Un laboratorio clínico, nichos de mercado y salud emprendedora",
+      "url": "https://spanish.entrepreneur.com/emprendedores/un-laboratorio-clinico-nichos-de-mercado-y-salud-emprendedora",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Cristina Mendoza dirige Biomédica de Referencia, un laboratorio clínico especializado en un segmento específico del mercado. Su trayectoria también ofrece lecciones sobre cómo emprender sin descuidar la salud. The post U…",
+      "image": null,
+      "published": "2026-12-19T04:06:30.209617+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "4633a09cea3e99",
+      "title": "Los líderes más efectivos no son los que más gritan, sino los que guían como directores de orquesta",
+      "url": "https://spanish.entrepreneur.com/emprendedores/se-un-lider-con-armonia-por-que-los-lideres-mas/493813",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "La mayoría de los fundadores intenta tocar todos los instrumentos, pero quienes logran escalar aprenden a liderar como un director de orquesta: marcando el ritmo, creando armonía y dejando que otros brillen. The post Los…",
+      "image": null,
+      "published": "2026-12-19T04:06:30.209252+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5ffca0c8f4b367",
+      "title": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
+      "url": "https://www.altonivel.com.mx/luigi-mangione-condenado-35-anos-uitedhealthcare/",
+      "source": "Alto Nivel",
+      "category": "coaching",
+      "summary": "El joven reconoció haber matado a Brian Thompson en diciembre de 2024. La condena federal no cierra el caso: todavía enfrenta un proceso penal en Nueva York. The post Luigi Mangione es condenado a más de 35 años de prisi…",
+      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/mangione.webp",
+      "published": "2026-12-18T23:51:47+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f7324e069bb3c1",
+      "title": "El calendario comercial define el ritmo de la inversión en México",
+      "url": "https://www.merca20.com/el-calendario-comercial-define-el-ritmo-de-la-inversion-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=el-calendario-comercial-define-el-ritmo-de-la-inversion-en-mexico",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Los descuentos mantienen su capacidad de atraer compradores, pero el precio ya no es el único factor que interviene en la decisión.",
+      "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm3b28eeb770544ea0a2ac029984c589d8.jpg",
+      "published": "2026-12-18T23:09:13+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "22e791f8ff85fc",
+      "title": "Orgullo y prejuicio: ¿habrá temporada 2 en Netflix?",
+      "url": "https://www.merca20.com/orgullo-y-prejuicio-habra-temporada-2-en-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=orgullo-y-prejuicio-habra-temporada-2-en-netflix",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Tras su estreno en Netflix, los fans de Elizabeth Bennet y el señor Darcy se preguntan si habrá más capítulos de Orgullo y prejuicio",
+      "image": "https://files.merca20.com/uploads/2026/12/orgullo-y-prejuicio-pride-and-prejudice-ipm3200e56b64594ae1bd20367257aa1f8f.jpg",
+      "published": "2026-12-18T23:00:22+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "b77e1304b6aa0c",
+      "title": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
+      "url": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "Este viernes 18 de diciembre, a las 20:01, uno de nosotros recibió un mensaje en su iPhone que advertía de un incidente de seguridad que afectaba a sus datos personales. La comunicación incluía un enlace para ampliar la …",
+      "image": "https://i.blogs.es/0d8334/gls/1024_2000.jpeg",
+      "published": "2026-12-18T23:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "298e25ee7dd129",
+      "title": "Cómo salir del bucle de internet",
+      "url": "https://www.psyciencia.com/como-salir-del-bucle-de-internet/",
+      "source": "Psyciencia",
+      "category": "psicologia",
+      "summary": "«Pregúntate esto: ¿quieres ser capaz de pensar por ti mismo, en libertad? ¿O te conformas con dejar que las grandes empresas tecnológicas piensen por ti?»",
+      "image": null,
+      "published": "2026-12-18T22:56:03+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "2d88ceb6578836",
+      "title": "Las ventas de Nike aceleran su caída: China, Jordan y Sportswear ponen bajo presión la estrategia de Elliott Hill",
+      "url": "https://www.merca20.com/ventas-de-nike-caida-china-jordan-sportswear/?utm_source=rss&utm_medium=rss&utm_campaign=ventas-de-nike-caida-china-jordan-sportswear",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El deterioro de las ventas de Nike se acelera. La compañía enfrenta caídas de doble dígito en China, Jordan y Sportswear, mientras reduce sus gastos de marketing.",
+      "image": "https://files.merca20.com/uploads/2026/09/bigstock-Shenzhen-china-June-236805616.jpg",
+      "published": "2026-12-18T22:53:09+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "647a223d60a6fa",
+      "title": "Disney y YPF: la inesperada alianza entre una petrolera y un gigante del entretenimiento",
+      "url": "https://www.merca20.com/disney-ypf-alianza-estrategica-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=disney-ypf-alianza-estrategica-marketing",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Disney y YPF anunciaron una alianza estratégica con una duración de tres años. La colaboración contempla contenidos audiovisuales, beneficios en Disney+ y menús infantiles con juguetes coleccionables. YPF busca superar l…",
+      "image": "https://files.merca20.com/uploads/2026/12/ypf-y-disney-alianza-estrategica-ipm7c5b8fc2456a447dbcb67189ac4da04c.jpg",
+      "published": "2026-12-18T22:49:35+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "bc9428d073564f",
+      "title": "Duelo animal en terapia desde ACT, con David Gómez",
+      "url": "https://www.psyciencia.com/duelo-animal-terapia-act-david-gomez-psicoflix/",
+      "source": "Psyciencia",
+      "category": "psicologia",
+      "summary": "En el episodio 362 de Psicoflix puedes escuchar a David Gómez conversar sobre el duelo animal en terapia desde ACT.",
+      "image": null,
+      "published": "2026-12-18T22:27:23+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "d36bc5923197ab",
+      "title": "Convergencia de formatos: ya no se elige entre televisión, radio o internet, se planifica un ecosistema",
+      "url": "https://www.merca20.com/convergencia-de-formatos-ya-no-se-elige-entre-television-radio-o-internet-se-planifica-un-ecosistema/?utm_source=rss&utm_medium=rss&utm_campaign=convergencia-de-formatos-ya-no-se-elige-entre-television-radio-o-internet-se-planifica-un-ecosistema",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Pensar que la digitalización elimina la importancia de los medios tradicionales sería una lectura incompleta del mercado.",
+      "image": "https://files.merca20.com/uploads/2026/12/dos-personas-viendo-un-panel-de-big-data-en-una-oficina-ipm681c5ca31dea491aaf07ed1c69c28eee.jpg",
+      "published": "2026-12-18T22:05:43+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f162ef1688d1e1",
+      "title": "Pride and Prejudice: Will There Be a Season 2 on Netflix?",
+      "url": "https://www.merca20.com/pride-and-prejudice-will-there-be-a-season-2-on-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=pride-and-prejudice-will-there-be-a-season-2-on-netflix",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Following its Netflix debut, fans of Elizabeth Bennet and Mr. Darcy are wondering whether Pride and Prejudice will get another season",
+      "image": "https://files.merca20.com/uploads/2026/12/pride-and-prejudice-orgullo-y-prejuicio-ipm30ac2d065e324a08938fb9ea1ce4bbe2.jpg",
+      "published": "2026-12-18T22:00:35+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "19bf0f589a48a5",
+      "title": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido",
+      "url": "https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/",
+      "source": "Hipertextual",
+      "category": "tech-ia",
+      "summary": "Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no son capaces de respetar las normas de seguridad impuestas por su…",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/03/chatgpt-phone.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1",
+      "published": "2026-12-18T22:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "bfae515a11a17d",
+      "title": "Talento latinoamericano en liderazgo global: la exportación de ejecutivos de marketing",
+      "url": "https://www.merca20.com/talento-latinoamericano-en-liderazgo-global-la-exportacion-de-ejecutivos-de-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=talento-latinoamericano-en-liderazgo-global-la-exportacion-de-ejecutivos-de-marketing",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "La internacionalización de los ejecutivos latinoamericanos no responde únicamente a una búsqueda de oportunidades profesionales.",
+      "image": "https://files.merca20.com/uploads/2026/12/agencias-independientes-enero-ipm8477e88bd1b947f4896ad5e17bbc58a0.jpg",
+      "published": "2026-12-18T21:42:46+00:00",
       "score": null,
       "tags": []
     },
@@ -161,6 +305,18 @@
       "tags": []
     },
     {
+      "id": "13333a79d03ac4",
+      "title": "Miller High Life quiere que el six-pack de cerveza entre a la lista de regalos a través de una tarjeta de experiencias",
+      "url": "https://expansion.mx/mercadotecnia/2026/12/18/miller-high-life-beer-card-oxxo-experiencias",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "La marca de Heineken México lleva su estrategia de celebraciones a OXXO con una tarjeta cuyos beneficios pueden incluir clases de cocina, mixología y DJ.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/b4d40a3/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F38%2Fcf%2Fa1460dab434dbc5d587e12854b05%2Fmiller-high-life-tarjeta-regalo-cerveza-oxxo.jpeg",
+      "published": "2026-12-18T21:01:19+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "b5759be59f838f",
       "title": "Juguetes de KPop Demon Hunters: cuánto cuesta y dónde comprar la espada de Rumi",
       "url": "https://www.merca20.com/juguetes-de-kpop-demon-hunters-cuanto-cuesta-y-donde-comprar-la-espada-de-rumi/?utm_source=rss&utm_medium=rss&utm_campaign=juguetes-de-kpop-demon-hunters-cuanto-cuesta-y-donde-comprar-la-espada-de-rumi",
@@ -180,6 +336,18 @@
       "category": "tech-ia",
       "summary": "La reciente salida de James Gunn y Peter Safran como conductores de DC Studios ha generado un manto de duda sobre el futuro del universo cinematográfico de la compañía. Es un hecho que Man of Tomorrow, la secuela de Supe…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/07/Superman-1-scaled.jpg?fit=1024%2C591&quality=70&strip=all&ssl=1",
+      "published": "2026-12-18T21:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "03c60e11848d8d",
+      "title": "De bailarina a presidenta: Claudia Sheinbaum, la foto que recuperó el Cenart y el mensaje de la ONU",
+      "url": "https://www.altonivel.com.mx/claudia-sheinbaum-bailarina-presidenta-foto-cenart-formacion-artistica-onu-mujeres/",
+      "source": "Alto Nivel",
+      "category": "coaching",
+      "summary": "La imagen de Sheinbaum a los 10 años, vestida con tutú, volvió a circular después de la cumbre del G20. La historia conecta su infancia en el ballet con la ciencia y el papel de la educación artística. The post De bailar…",
+      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/sheinbaum-bailarina.webp",
       "published": "2026-12-18T21:00:00+00:00",
       "score": null,
       "tags": []
@@ -209,6 +377,18 @@
       "tags": []
     },
     {
+      "id": "9c420ebfe52f8e",
+      "title": "Hacienda apuesta por financiarse en casa y prevé menores necesidades de deuda en 2027",
+      "url": "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El Plan Anual de Financiamiento del próximo año contempla que la deuda pública se ubique entre 54% y 55% del PIB.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/0f594e0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F51%2F5c%2F4e55804545e497946bf4a3ccfedc%2Fhacienda-deuda-publica-financiamiento-2027.jpeg",
+      "published": "2026-12-18T20:42:30+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "c2b6f8864edbdd",
       "title": "Daclaf Pharma Goods, de la innovación al marketing de experiencias",
       "url": "https://www.merca20.com/daclaf-pharma-goods-de-la-innovacion-al-marketing-de-experiencias/?utm_source=rss&utm_medium=rss&utm_campaign=daclaf-pharma-goods-de-la-innovacion-al-marketing-de-experiencias",
@@ -233,6 +413,30 @@
       "tags": []
     },
     {
+      "id": "40dc8fc1218711",
+      "title": "Detrás de Avengers hay una mina de oro para Marvel, sus cinco películas suman 8,000 millones y Doomsday va por más",
+      "url": "https://expansion.mx/tendencias/2026/12/18/avengers-aporta-casi-una-cuarta-parte-de-ingresos-de-marvel",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Las 39 películas del MCU han recaudado más de 35,000 millones de dólares, siendo una de las 10 franquicias de entretenimiento más exitosas de la historia.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/21e63e8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff7%2F7e%2F510f9aed4af598d97513439e6248%2Favengers-doomsday-pelicula.jpg",
+      "published": "2026-12-18T20:36:48+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "fdd6ab4e1a188b",
+      "title": "Nike pierde 83% de su valor en bolsa en cinco años mientras China agrava su crisis",
+      "url": "https://www.altonivel.com.mx/nike-pierde-83-valor-bolsa-china/",
+      "source": "Alto Nivel",
+      "category": "coaching",
+      "summary": "Nike perdió 83% de su valor bursátil desde 2021. La caída de sus ventas en China y los malos resultados trimestrales profundizan su crisis. The post Nike pierde 83% de su valor en bolsa en cinco años mientras China agrav…",
+      "image": "https://www.altonivel.com.mx/wp-content/uploads/2025/07/acciones-de-nike-caen.webp",
+      "published": "2026-12-18T20:30:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "3167e3cd77ecea",
       "title": "Samsung y Google ya venden sus gafas inteligentes con Gemini: cómo son y dónde se pueden comprar",
       "url": "https://www.fayerwayer.com/internet/2026/12/18/samsung-y-google-ya-venden-sus-gafas-inteligentes-con-gemini-como-son-y-donde-se-pueden-comprar/",
@@ -241,6 +445,30 @@
       "summary": "Samsung y Google lanzaron las Intelligent Eyewear con Gemini el 10 de diciembre en EE. UU. y Corea del Sur. Specs, compatibilidad y disponibilidad.",
       "image": "https://www.fayerwayer.com/resizer/v2/ENS5KUE6CNFA7HVS2DCTPT2XBM.png?auth=62f11f2bc52c84bb6821322561b2f0acfd1bbd5d6d7d2fc75617a2da89500fa1&smart=true&width=1200&height=675",
       "published": "2026-12-18T20:25:31+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "874a3c7209d0c1",
+      "title": "Pemex ocupa el último lugar en transición energética frente a otras petroleras estatales como PetroChina o Saudi Aramco",
+      "url": "https://expansion.mx/empresas/2026/12/18/pemex-ultimo-lugar-transicion-energetica-ocho-petroleras",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "México Evalúa coloca a la petrolera en el último lugar de ocho empresas evaluadas por sus avances en transición energética; sus emisiones de gases de efecto invernadero aumentaron 22.4% entre 2013 y 2024.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/4773306/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fe3%2F8f%2Fa5c72819486b9d0138b3e7f363eb%2Fpemex-transicion-energetica.jpg",
+      "published": "2026-12-18T20:23:26+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "35cbd5a2e6d10f",
+      "title": "Palacio de Hierro obtiene financiamento por 3,500 mdp en la BMV ante presiones en su plan de inversión",
+      "url": "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Los recursos de la colocación se destinarán al refinanciamiento de pasivos, entre ellos certificados bursátiles por 2,500 millones de pesos que vencen en septiembre de 2027.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/e2efa9e/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0c%2Fa7%2Fa39fe92a4143b7a0c0127610493c%2Fpalacio-de-hierro-deuda-bmv.jpeg",
+      "published": "2026-12-18T20:22:24+00:00",
       "score": null,
       "tags": []
     },
@@ -265,6 +493,18 @@
       "summary": "La ESA publicó Gaia DR4 el 2 de diciembre: 2.800 millones de fuentes y 1,5 billones de observaciones. Qué contiene y qué viene después.",
       "image": "https://www.fayerwayer.com/resizer/v2/PNYTMJMYZFH7RF5RURTE24VYUI.jpg?auth=153e30f8c639799fd8d1f3bfa44ecc938fe33c215459588c9d2a6e083ae59410&smart=true&width=1200&height=675",
       "published": "2026-12-18T20:12:17+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f8480383d58878",
+      "title": "El ISSSTE puede pagar cuatro meses de pensión de una sola vez a familiares de jubilados del Décimo Transitorio",
+      "url": "https://expansion.mx/finanzas-personales/2026/12/18/issste-pago-cuatro-meses-pension-fallecimiento-jubilado",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El apoyo por gastos funerarios del ISSSTE tiene sus propios requisitos y es independiente de las pensiones por viudez u orfandad.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/2fee122/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F69%2Fd6%2F43b768bd42cd8414316b9a8b8e05%2Fpesos-mexicanos-billetes-1000.jpg",
+      "published": "2026-12-18T20:07:35+00:00",
       "score": null,
       "tags": []
     },
@@ -341,6 +581,18 @@
       "tags": []
     },
     {
+      "id": "9d4645782b3481",
+      "title": "Así fue el 2026 de Ollamani de Azcárraga: cedió parte del América, perdió dinero con el Mundial, pero no todo fue mal",
+      "url": "https://expansion.mx/empresas/2026/12/18/ollamani-2026-azcarraga-america-y-estadio-banorte",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El año dejó cambios en su estructura de negocios, nuevas inversiones y una factura millonaria por organizar cinco partidos de la Copa del Mundo.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/c7dee94/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F04%2Fbd%2Ff5e0ca4c4d4b90a700e5253ece68%2Femilio-azcarraga-jean.jpg",
+      "published": "2026-12-18T19:49:45+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "95f0285cbdf25b",
       "title": "In-N-Out Will Open More Restaurants and Expand to This U.S. State for the First Time",
       "url": "https://www.merca20.com/in-n-out-will-open-more-restaurants-and-expand-to-this-u-s-state-for-the-first-time/?utm_source=rss&utm_medium=rss&utm_campaign=in-n-out-will-open-more-restaurants-and-expand-to-this-u-s-state-for-the-first-time",
@@ -365,26 +617,14 @@
       "tags": []
     },
     {
-      "id": "ed044c6e61c768",
-      "title": "Comprar por internet y recoger en tienda: la alternativa de los consumidores que dejan sus regalos de Navidad para última hora",
-      "url": "https://www.merca20.com/comprar-por-internet-y-recoger-en-tienda-la-alternativa-de-los-consumidores-que-dejan-sus-regalos-de-navidad-para-ultima-hora/?utm_source=rss&utm_medium=rss&utm_campaign=comprar-por-internet-y-recoger-en-tienda-la-alternativa-de-los-consumidores-que-dejan-sus-regalos-de-navidad-para-ultima-hora",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Comprar por internet y recoger en tienda es una alternativa para quienes dejan sus regalos de Navidad para última hora, revela Statista",
-      "image": "https://files.merca20.com/uploads/2026/12/ilustracion-de-regalos-de-navidad-envoltura-ipmb039b231081a4776bb4f80ab5a09d9c0.jpg",
-      "published": "2026-12-18T19:20:51+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "521a2d4df8a9df",
-      "title": "ChatGPT Voice ahora puede ver, escuchar y hablar en tiempo real",
-      "url": "https://www.merca20.com/chatgpt-voice-ahora-puede-ver-escuchar-y-hablar-en-tiempo-real/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt-voice-ahora-puede-ver-escuchar-y-hablar-en-tiempo-real",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "La actualización está diseñada para que la cámara permanezca apagada hasta que el usuario decida activar el video.",
-      "image": "https://files.merca20.com/uploads/2026/12/inteligencia-artificial-en-el-mundo-ipm4ad454e7459742ec80e280558dceaee2.jpg",
-      "published": "2026-12-18T19:17:30+00:00",
+      "id": "a36de8b6026146",
+      "title": "El mercado mexicano acelera la transición hacia los pagos digitales",
+      "url": "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "De acuerdo con el Global Payments Report 2026 de Global Payments, México registra un 57% del valor del e-commerce en tarjetas de crédito, débito y prepago.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/085097a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd8%2F41%2F6998b5104522bfdda34c19dfc22b%2Fsantiago-f.jpg",
+      "published": "2026-12-18T19:21:11+00:00",
       "score": null,
       "tags": []
     },
@@ -449,54 +689,6 @@
       "tags": []
     },
     {
-      "id": "31273b1cd355a7",
-      "title": "Snoopy y Woodstock se convierten en un postre navideño de 300 pesos, una casita de galletas para armar y decorar",
-      "url": "https://www.merca20.com/snoopy-y-woodstock-se-convierten-en-un-postre-navideno-de-300-pesos-una-casita-de-galletas-para-armar-y-decorar/?utm_source=rss&utm_medium=rss&utm_campaign=snoopy-y-woodstock-se-convierten-en-un-postre-navideno-de-300-pesos-una-casita-de-galletas-para-armar-y-decorar",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Por 300 pesos puedes armar la casita navideña de Snoopy con galletas, glaseado y dulces. Conoce qué incluye el kit y dónde comprarlo.",
-      "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipmbe21eb5a20594ff4a8350a033bb6ae5a.jpg",
-      "published": "2026-12-18T18:41:44+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "6eeeb7fa8f9191",
-      "title": "Invierte bien tu aguinaldo: Congreso Nacional de Marketing 2027 lanza promoción 2×1 en boletos",
-      "url": "https://www.merca20.com/invierte-bien-tu-aguinaldo-congreso-nacional-de-marketing-2027-lanza-promocion-2x1-en-boletos/?utm_source=rss&utm_medium=rss&utm_campaign=invierte-bien-tu-aguinaldo-congreso-nacional-de-marketing-2027-lanza-promocion-2x1-en-boletos",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Invierte tu aguinaldo en capacitación y networking. Aprovecha la promoción 2x1 del Congreso Nacional de Marketing de Merca2.0 con boletos desde $2,199",
-      "image": "https://files.merca20.com/uploads/2026/12/congreso-nacional-de-mercadotecnia-2027-1-ipm3eea8a8c59d54c0f8cd20097f6fd2ee3.jpg",
-      "published": "2026-12-18T18:25:04+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "1234494dec8fcf",
-      "title": "Regalos de Navidad bonitos, baratos y originales: Rematan caja de 72 lápices de colores en 144 pesos",
-      "url": "https://www.merca20.com/regalos-de-navidad-bonitos-baratos-y-originales-rematan-caja-de-72-lapices-de-colores-en-144-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=regalos-de-navidad-bonitos-baratos-y-originales-rematan-caja-de-72-lapices-de-colores-en-144-pesos",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "¿Buscas un regalo de Navidad bueno, bonito, barato y original? En Mercado Libre hay un juego de lápices de colores de 72 piezas a un excelente precio",
-      "image": "https://files.merca20.com/uploads/2026/08/LAPCES-DE-COLORES.jpg",
-      "published": "2026-12-18T18:23:28+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "4f8a857cb93450",
-      "title": "Pensión IMSS Ley 73, cómo solicitar un préstamo a cuenta de tu pensión y cuánto dinero pueden descontarte al mes",
-      "url": "https://www.merca20.com/pension-imss-ley-73-como-solicitar-un-prestamo-a-cuenta-de-tu-pension-y-cuanto-dinero-pueden-descontarte-al-mes/?utm_source=rss&utm_medium=rss&utm_campaign=pension-imss-ley-73-como-solicitar-un-prestamo-a-cuenta-de-tu-pension-y-cuanto-dinero-pueden-descontarte-al-mes",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Si eres pensionado del IMSS por la Ley 73, conoce cómo solicitar un préstamo a cuenta de tu pensión, los requisitos y cuánto pueden descontarte al mes.",
-      "image": null,
-      "published": "2026-12-18T18:12:35+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "66856d4c084f75",
       "title": "Gemini Helium, más inteligencia con menos recursos",
       "url": "https://www.muycomputer.com/2026/12/18/gemini-helium-mas-inteligencia-con-menos-recursos/",
@@ -505,18 +697,6 @@
       "summary": "La capacidad de un modelo de inteligencia artificial para resolver tareas complejas es tan importante como los recursos que necesita para hacerlo, especialmente cuando debe ejecutar miles de operaciones. Apenas cinco sem…",
       "image": null,
       "published": "2026-12-18T18:12:13+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "21766bfaa214ae",
-      "title": "DRIVEN lanza Selva, su nuevo estudio creativo liderado por Said Gil",
-      "url": "https://www.merca20.com/driven-lanza-selva-su-nuevo-estudio-creativo-liderado-por-said-gil/?utm_source=rss&utm_medium=rss&utm_campaign=driven-lanza-selva-su-nuevo-estudio-creativo-liderado-por-said-gil",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "DRIVEN amplía su modelo de negocio con Selva, una unidad que integra creatividad, producción audiovisual e influencer marketing bajo la dirección de Said Gil.",
-      "image": "https://files.merca20.com/uploads/2026/12/selva-ipm4819a840c7f146c682aad12ad4a115fa.jpg",
-      "published": "2026-12-18T18:08:56+00:00",
       "score": null,
       "tags": []
     },
@@ -581,6 +761,18 @@
       "tags": []
     },
     {
+      "id": "3c837668b36006",
+      "title": "¿Qué va a pasar con mi línea Movistar tras la salida de Telefónica de México?",
+      "url": "https://expansion.mx/empresas/2026/12/18/que-va-pasar-linea-movistar-salida-telefonica-mexico",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El nuevo dueño de la operación de Telefónica continuará operando con la marca Movistar durante cuatro años, mientras conserva el acuerdo mayorista con AT&T y suma otras redes para ampliar su cobertura.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/f35dfcd/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F3b%2F2b%2F0521a37b4db9a25ce45a2bc8a8e7%2Ffachada-corporativa-de-movistar-en-ciudad.png",
+      "published": "2026-12-18T17:00:48+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "b0c92b4c160d9b",
       "title": "El final de ‘Dune: Parte 3’, explicado: ¿habrá ‘Dune 4’?",
       "url": "https://hipertextual.com/cine-television/dune-parte-3-final-explicado-habra-dune-4/",
@@ -601,6 +793,30 @@
       "summary": "Una filtración ha revelado las principales mejoras que traerá el Pixel 11a, el próximo móvil barato de Google. Si bien el dispositivo no saldrá a la venta hasta entrado el primer trimestre de 2027, sus características má…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/02/pixel-10a-02.jpg?fit=1024%2C684&quality=70&strip=all&ssl=1",
       "published": "2026-12-18T16:35:16+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "8dd4c837c579af",
+      "title": "La cofundadora de Anthropic se convierte en la empresaria más rica de EU por fortuna propia: ella es Daniela Amodei",
+      "url": "https://expansion.mx/tecnologia/2026/12/18/daniela-amodei-anthropic-mujer-mas-rica-estados-unidos",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Con una fortuna de alrededor de 32,000 millones de dólares, Daniela Amodei desplazó a la mujer que durante nueve años lideró la lista de mujeres con las mayores fortunas de creación propia en EU.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/035dafb/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fee%2Fee%2Fa55139844131bc6bef0e3117f662%2F3-daniela-amodei-gettyimages-2249992725.jpeg",
+      "published": "2026-12-18T16:26:29+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "2609af9f0e7514",
+      "title": "Final América vs Rayadas: de ganar 2,000 pesos a dominar el fútbol del continente y agotar boletos en tiempo récord",
+      "url": "https://expansion.mx/tendencias/2026/12/18/america-vs-rayadas-de-ganar-2-000-pesos-a-dominar-el-futbol",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El partido del 22 de diciembre rompió récord de ventas con boletos agotados en menos de 24 horas, apuntando a ser la mejor asistencia en la historia de la liga.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/29bf186/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa3%2Fd9%2Fd1f1b6ee44b584048971dd66302f%2Ffinal-liga-mx-femenil-america-vs-rayadas.jpg",
+      "published": "2026-12-18T16:24:46+00:00",
       "score": null,
       "tags": []
     },
@@ -683,7 +899,7 @@
       "source": "Alto Nivel",
       "category": "coaching",
       "summary": "Durante un homenaje encabezado por Claudia Sheinbaum, los músicos recordaron sus experiencias como migrantes y denunciaron el rechazo que enfrentan los mexicanos en el extranjero. The post Los Tigres del Norte denuncian …",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/tigres-del-norte.webp",
+      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/tigres-del-norte-mananera.webp",
       "published": "2026-12-18T15:30:00+00:00",
       "score": null,
       "tags": []
@@ -697,6 +913,18 @@
       "summary": "Mega Geometría fue presentada en el CES de 2025 junto con las GeForce RTX 50, una tecnología muy interesante por todo lo que supone a la hora de mejorar el rendimiento en escenas con una alta carga poligonal utilizando t…",
       "image": null,
       "published": "2026-12-18T15:12:26+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "997b8e33d4426d",
+      "title": "El dólar rompe la barrera de los 20 pesos y la moneda mexicana lidera las pérdidas entre emergentes",
+      "url": "https://expansion.mx/mercados/2026/12/18/peso-pierde-atractivo-dolar-amenaza-consolidarse-20-pesos",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Tipo de cambio arranca este viernes en 20.04 pesos. El endurecimiento de las condiciones financieras internacionales y las dudas sobre la IA mantienen un panorama de cautela en el mercado.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/e2e1a23/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa1%2Ff9%2Fd0bd0f0e49d680659c29ed3ed1c6%2Fdolar-20-pesos.jpeg",
+      "published": "2026-12-18T15:11:56+00:00",
       "score": null,
       "tags": []
     },
@@ -726,13 +954,25 @@
     },
     {
       "id": "14a94bcc31639b",
-      "title": "Los pescaderos lo ven claro: \"Los jóvenes no saben qué pedir en una pescadería, por eso van a Mercadona y compran una bandeja\"",
+      "title": "“Entran en una pescadería y no tienen ni idea”: el divorcio de los jóvenes y el pescado no va de gustos, va de educación",
       "url": "https://www.xataka.com/magnet/markel-pescadero-20-anos-jovenes-no-saben-que-pedir-pescaderia-eso-van-a-mercadona-compran-bandeja",
       "source": "Xataka",
       "category": "tech-ia",
       "summary": "No es habitual que un joven de 20 años se haga cargo de un negocio , pero menos aún que ese negocio se dedique a la venta de mariscos, merluzas, salmones, lubinas o cualquier otro alimento salido de piscifactorías, ríos …",
       "image": "https://i.blogs.es/73dc28/yuval-zukerman-eb0qykadjgm-unsplash/1024_2000.jpeg",
       "published": "2026-12-18T15:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "524f82970ab628",
+      "title": "Videos muestran cómo el terremoto de 7.2 sacudió Japón y estremeció edificios y calles este viernes",
+      "url": "https://expansion.mx/mundo/2026/12/18/videos-muestran-como-el-terremoto-de-7-2-sacudio-japon",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El sismo ocurrió por la noche frente a Hokkaido. Japón activó sus protocolos de monitoreo, aunque no se emitió una alerta de tsunami.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/0be5ab0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2e%2Ffe%2Fd3d37c0144ab907b4b5b2e905b05%2Fsismo-en-japon.png",
+      "published": "2026-12-18T14:53:09+00:00",
       "score": null,
       "tags": []
     },
@@ -833,18 +1073,6 @@
       "tags": []
     },
     {
-      "id": "819239f5e23b93",
-      "title": "Iba a ser un bulevar y ahora es un pasillo de 3,5 metros: nadie está contento con lo que ha hecho el Ayuntamiento de Madrid",
-      "url": "https://www.xataka.com/magnet/iba-a-ser-bulebar-ahora-pasillo-3-5-metros-nadie-esta-contento-que-ha-hecho-ayuntamiento-madrid",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "\"Una vergüenza urbanística de 6 millones de euros\", decían en la SER . \"Ni bulevar, ni espacio para caminar, decían desde la federación vecinal. \"Hay nichos más anchos que esto\", argumentan algunos peatones. ¿Qué es lo q…",
-      "image": "https://i.blogs.es/4a4e96/hum16sywkaa_je5/1024_2000.jpeg",
-      "published": "2026-12-18T14:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "9c533c7813c437",
       "title": "Paneles reflectantes detrás del radiador: muchos los recomiendan para bajar la factura, pero ¿qué dicen los expertos en eficiencia energética?",
       "url": "https://www.genbeta.com/actualidad/paneles-reflectantes-detras-radiador-muchos-recomiendan-para-bajar-factura-que-dicen-expertos-eficiencia-energetica",
@@ -901,6 +1129,30 @@
       "summary": "El proyecto que millones de personas llevaban años pidiendo por fin se hará realidad. Ataque a los Titanes tendrá una película live-action. Considerado como uno de los mejores mangas y animes de este siglo y de la histor…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Ataque-a-los-Titanes.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1",
       "published": "2026-12-18T12:27:38+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "4e21628e06d558",
+      "title": "No automatices lo roto, el error que más le está costando a las empresas con IA",
+      "url": "https://expansion.mx/opinion/2026/12/18/no-automatices-lo-roto-el-error-que-mas-le-esta-costando-a-las-empresas-con-ia",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Automatizar procesos deficientes no resuelve sus problemas, los multiplica. Antes de invertir en IA, las empresas necesitan revisar sus operaciones y corregir sus fallas.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/bce0141/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2b%2Ff4%2F14f14e3a4a9bb005cb9b45b233ea%2Fia-en-la-oficina-moderna.png",
+      "published": "2026-12-18T12:11:16+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "4a346997c1d1f2",
+      "title": "La mesa navideña no es la sala del consejo",
+      "url": "https://expansion.mx/opinion/2026/12/18/la-mesa-navidena-no-es-la-sala-del-consejo",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "En las empresas familiares, la armonía decembrina suele pagarse con decisiones improvisadas que, en cuanto arranca el año, comprometen la rentabilidad y la cultura organizacional.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/4b0f336/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F6a%2F8c%2F14896c6c4489bb23fee4d3e23c43%2Fpavo-naviad.jpeg",
+      "published": "2026-12-18T12:09:41+00:00",
       "score": null,
       "tags": []
     },
@@ -1277,54 +1529,6 @@
       "tags": []
     },
     {
-      "id": "ffbeb175ca7754",
-      "title": "Cobrar una pensión del ISSSTE no cierra la puerta a recibir otra cada mes bajo el Décimo Transitorio",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/17/dos-pensiones-issste-decimo-transitorio",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Las reglas del ISSSTE reconocen distintos derechos de los pensionados y sus familiares, con límites de pago que han sido analizados por la Suprema Corte.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/8dc1f85/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F27%2Fa9%2F9e2480104fa7a93120db05aa09f7%2Fpesos-mexicanos-billetes.jpg",
-      "published": "2026-12-17T20:55:40+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "091dda4b8a5fb8",
-      "title": "Tener la credencial Inapam no garantiza que siga vigente en 2027, estos adultos mayores deberán renovarla",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/17/credencial-inapam-no-vence-en-2027",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "El documento se otorga a todos los adultos mayores de 60 años y otorga acceso a diversos descuentos y beneficios en comercios y servicios en todo el país.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/5c22830/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff0%2F7c%2F8ebdfc8a42638f45e694d6e00d47%2Fcredencial-inapam-2027.jpg",
-      "published": "2026-12-17T20:55:36+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a5e0a826dd623d",
-      "title": "First Majestic compra Endeavour por 2,600 mdd y busca convertirse en el mayor productor de plata de México",
-      "url": "https://expansion.mx/empresas/2026/12/17/first-majestic-compra-endeavour-mayor-productor-plata-mexico",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "La transacción incorporará las minas Terronera, Guanaceví y Kolpa, además del proyecto Pitarrilla, en Durango. Los accionistas de Endeavour tendrán alrededor de 31% de participación en la compañía resultante.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/7f6ae35/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F20%2F29%2F7139f0844f24a7b7386033e5009d%2Fimg-0874.jpeg",
-      "published": "2026-12-17T20:51:19+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "b6de5112efd56b",
-      "title": "El pavo podría salir más caro de lo esperado y el pollo gana terreno en las cenas de Navidad, revela Profeco",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/17/pollo-o-pavo-opciones-no-gastar-tanto-en-la-cena-de-navidad",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Las familias mexicanas están cotizando los precios de los productos para las cenas de Navidad y Año Nuevo. La Profeco informa los resultados del monitoreo que realizó.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/a14c751/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F6c%2F46%2Fda0b87db4f58b66bea4cc7b00e0e%2Fpollo-pavo-cena-navidad.jpg",
-      "published": "2026-12-17T20:49:53+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "d4099d28d50215",
       "title": "Sony no tiene prisa por lanzar la PS6: «A la PS5 le está yendo muy bien»",
       "url": "https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/",
@@ -1333,30 +1537,6 @@
       "summary": "Los rumores sobre la PlayStation 6 o PS6 llevan un par de años en circulación, alimentados por algún que otro comentario esporádico de Sony respecto de su desarrollo. La compañía japonesa se ha mantenido cauta respecto d…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/cash-macanaya-k4c5V15zf-4-unsplash-scaled.jpg?fit=1024%2C768&quality=70&strip=all&ssl=1",
       "published": "2026-12-17T20:31:27+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "4b8f3ee885967c",
-      "title": "México concluye “favorablemente” la evaluación del GAFI, dice Hacienda",
-      "url": "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "La dependencia atenderá las recomendaciones del organismo internacional para fortalecer la prevención y el combate al lavado de dinero",
-      "image": "https://cdn-3.expansion.mx/dims4/default/b66db42/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0a%2Ffa%2Fec9b9b924df39afaa5c8b70ae5d5%2Fshcp-edgar-amador-gafi.jpg",
-      "published": "2026-12-17T20:31:07+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "93b54249682b8b",
-      "title": "PACCAR y Dana forman una empresa conjunta con sede en Nuevo León para fabricar componentes para camiones",
-      "url": "https://expansion.mx/empresas/2026/12/17/paccar-kenworth-y-dana-empresa-conjunta-sede-nuevo-leon",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "La empresa conjunta fabricará y suministrará ejes motrices y sistemas de transmisión para vehículos comerciales Kenworth y Peterbilt ensamblados en Norteamérica.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/7c5145e/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F9f%2F2a%2Fcddc9ace487393f299a96917448d%2Fistock-2217171911.jpg",
-      "published": "2026-12-17T19:51:56+00:00",
       "score": null,
       "tags": []
     },
@@ -1373,30 +1553,6 @@
       "tags": []
     },
     {
-      "id": "c8de6268c8e061",
-      "title": "Industriales ven en la sobrecapacidad otra carta arancelaria de Trump para negociar con México",
-      "url": "https://expansion.mx/economia/2026/12/17/industriales-trump-aranceles-sobrecapacidad-mexico",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Alejandro Malagón, presidente de la Concamin, señaló que se deben identificar los sectores productivos que pueden quedar expuestos a nuevos gravámenes de Estados Unidos.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/2dab9bd/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcb%2F77%2Fc36e943f4d7eb1a7f97d3adfd428%2Fdonald-trump-aranceles-sobrecapacidad-industrial-mexico-2.jpeg",
-      "published": "2026-12-17T19:22:33+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "ad39f3feb1cb85",
-      "title": "Chivas vs. Cruz Azul hace historia en Prime Video y alcanza una cifra millonaria que sacude al streaming",
-      "url": "https://expansion.mx/tendencias/2026/12/17/chivas-vs-cruz-azul-15-millones-de-espectadores-prime-video",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "El partido marcó un hito para la industria audiovisual en México al ser la primera final transmitida de forma exclusiva por una plataforma de streaming.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/8e98653/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F19%2F7e%2F15066ba947b2a110178388e873a5%2Ftrofeo-liga-mx-entre-chivas-y-cruz-azul.png",
-      "published": "2026-12-17T19:11:43+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "31fcd9a3ac411b",
       "title": "Banxico mantiene su tasa de interés en 6.25% al cierre de 2026",
       "url": "https://www.altonivel.com.mx/banxico-tasa-6-25-cierre-2026/",
@@ -1405,18 +1561,6 @@
       "summary": "En su última decisión en la Junta de Gobierno, Jonathan Heath votó por aumentar la tasa de interés a 6.50%, frente a los cuatro integrantes que respaldaron mantenerla sin cambios. The post Banxico mantiene su tasa de int…",
       "image": "https://www.altonivel.com.mx/wp-content/uploads/2025/09/Banxico.webp",
       "published": "2026-12-17T19:10:25+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "5c42921c0ca34b",
-      "title": "Banxico llega a la Navidad sin sorpresas y mantiene la tasa de interés en 6.25%",
-      "url": "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "En línea con las expectativas de mercado, la Junta de Gobierno del banco central decidió poner pausa al ajuste de la tasa de referencia.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/b9e5c70/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb2%2Fb3%2Fc270dffb4614830855937aff6edd%2Ftasa-interes-banxico.jpg",
-      "published": "2026-12-17T19:03:02+00:00",
       "score": null,
       "tags": []
     },
@@ -1445,18 +1589,6 @@
       "tags": []
     },
     {
-      "id": "90f3d6a1d330d8",
-      "title": "Arregla tus facturas del SAT para la declaración anual antes de que termine 2026 y podrás recibir saldo a favor en 2027",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/17/facturas-2026-declaracion-anual-sat-saldo-favor-2027",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Estos son los gastos de 2026 que aún puedes poner en orden para poder recibir saldo a favor en 2027 cuando presentes tu declaración anual ante el SAT en abril.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/daf6e94/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1c%2F05%2F587321fb4fa7a37136aed849d9b1%2Ffacturas-2026-para-declaracion-anual-y-saldo-a-favor-en-2027.jpg",
-      "published": "2026-12-17T19:00:59+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "0eca236b40b41d",
       "title": "Spotify cambia las reglas y ahora te deja subir tu música para escucharla donde quieras",
       "url": "https://hipertextual.com/tecnologia/spotify-subir-musica-propia-escuchar-cualquier-dispositivo/",
@@ -1477,18 +1609,6 @@
       "summary": "Entre todas las previsiones que hemos realizado durante los últimos años sobre el impacto de GTA VI, desde sus exigencias técnicas hasta sus perspectivas comerciales, reconozco que no habíamos prestado demasiada atención…",
       "image": null,
       "published": "2026-12-17T18:34:42+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "b8096a0d1d2526",
-      "title": "La CNE busca regular autoconsumos ligados al huachicol: se estiman 40,000 pero menos de 5,000 quieren regularizarse",
-      "url": "https://expansion.mx/empresas/2026/12/17/autoconsumos-irregulares-combustibles-cne-regularizacion",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "El programa de regularización de la Comisión Nacional de Energía busca cerrar espacios al huachicol y al contrabando fiscal, pero el registro suma menos de 5,000 solicitudes a dos semanas de que concluya el plazo.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/a9a81bf/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F64%2F93%2Fa6ce76eb4e8c8a2f86e5bab4c224%2Fistock-1402845338.jpg",
-      "published": "2026-12-17T18:30:41+00:00",
       "score": null,
       "tags": []
     },
@@ -1529,30 +1649,6 @@
       "tags": []
     },
     {
-      "id": "300f7a9547fc9a",
-      "title": "Telmex, Megacable, Izzi y Totalplay retiran 2,462 km de cable aéreo en la CDMX",
-      "url": "https://expansion.mx/empresas/2026/12/17/telmex-megacable-izzi-totalplay-retiran-cable-aereo-cdmx",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Las cuatro principales jugadores de internet fijo realizaron 13,613 intervenciones para retirar infraestructura en desuso, pero el siguiente desafío será coordinar con las autoridades la migración de las redes aéreas",
-      "image": "https://cdn-3.expansion.mx/dims4/default/0b39d31/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fdb%2Fe5%2F27dbd0f545e7a58b8a382a17d02b%2Fmantenimiento-de-cables-en-avenida-urbana.png",
-      "published": "2026-12-17T17:24:15+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "ab8066f119f2c8",
-      "title": "El escándalo de Nvidia pone bajo presión a un negociador clave del T-MEC",
-      "url": "https://expansion.mx/mundo/2026/12/17/howard-lutnick-senado-escandalo-nvidia-negociacion-tmec",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "El secretario de Comercio de Estados Unidos enfrenta cuestionamientos de republicanos y demócratas en medio de las negociaciones comerciales que mantiene con México en torno al T-MEC.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/948aff4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb3%2F51%2Ffdbe87fa4454ac4d55e6d4ebc365%2F2-howard-lutnick-gettyimages-2310371227.jpeg",
-      "published": "2026-12-17T17:20:17+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "2bfa2be91a8d34",
       "title": "Moderna y Merck avanzan en Wall Street tras avances de su vacuna contra el cáncer de vejiga",
       "url": "https://www.altonivel.com.mx/moderna-merck-vacuna-cancer-vejiga-wall-street/",
@@ -1589,30 +1685,6 @@
       "tags": []
     },
     {
-      "id": "c5574f60a01a20",
-      "title": "Los hermanos Russo responden a las críticas negativas de ‘Avengers: Doomsday’: «No volvimos para hacer una película segura»",
-      "url": "https://hipertextual.com/cine-television/hermanos-russo-responden-criticas-negativas-avengers-doomsday/",
-      "source": "Hipertextual",
-      "category": "tech-ia",
-      "summary": "Avengers: Doomsday ha debutado con críticas mayormente negativas, lo que hoy la convierte en la película del Universo Cinematográfico de Marvel con peor calificación en Rotten Tomatoes. Al momento de redacción de este ar…",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Avengers-Doomsday-critica.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1",
-      "published": "2026-12-17T16:01:31+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "c6d869c7051077",
-      "title": "TikTok deberá pagar multa de 2,040 mdd por su “diseño adictivo” e ignorar “impacto perjudicial” a usuarios",
-      "url": "https://expansion.mx/tecnologia/2026/12/17/union-europea-sanciona-tiktok-diseno-adictivo",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "La plataforma tendrá que asumir la multa de la Unión Europea, además de realizar cambios en su diseño como máximo a finales de 2027.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/1a69c02/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F14%2F62%2F643360da4dd4961c7bdc74b81539%2Ftiktok-bajo-la-lupa-europea.png",
-      "published": "2026-12-17T15:55:20+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "006d8e5f1150f7",
       "title": "Nvidia repunta en Wall Street mientras Lutnick enfrenta al Senado por los chips enviados a China",
       "url": "https://www.altonivel.com.mx/nvidia-repunta-lutnick-comparece-senado-chips-china/",
@@ -1645,18 +1717,6 @@
       "summary": "La economía informal creció 2.8% en 2025, cuatro veces más que el PIB nacional, y elevó su participación en la economía a 25.4%, informó el Inegi. The post La economía informal ya representa 25.4% del PIB de México, su m…",
       "image": "https://www.altonivel.com.mx/wp-content/uploads/2024/08/informalidad-jpg.webp",
       "published": "2026-12-17T15:09:37+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "c6af21b693e18b",
-      "title": "México desaprovecha trabajo de la UIF contra lavado de activos, advierte el GAFI",
-      "url": "https://expansion.mx/economia/2026/12/17/mexico-desaprovecha-trabajo-de-la-uif-contra-lavado-de-activos-advierte-el-gafi",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "En el Informe de Evaluación Mutua de México 2026, consideró que las investigaciones y condenas por lavado de activos siguen siendo limitados en relación con la magnitud de la delincuencia organizada y la corrupción.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/f716d80/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8d%2Fca%2F38891d56400dbdc18c5abc7ec550%2Fgafi-lavado-de-activos.jpeg",
-      "published": "2026-12-17T14:12:10+00:00",
       "score": null,
       "tags": []
     },
@@ -1753,42 +1813,6 @@
       "summary": "El consorcio Melisa Acquisition, liderado por OXIO y Newfoundland Capital Management, adquirió el 100% de las acciones de las empresas que operan Telefónica México. The post Telefónica vende su negocio en México por 450 …",
       "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/10/telefonica.webp",
       "published": "2026-12-17T02:10:42+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "12e4174f949c93",
-      "title": "Cómo la geopolítica cambiará las decisiones de inversión de las empresas en 2027",
-      "url": "https://www.altonivel.com.mx/geopolitica-decisiones-inversion-2027/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "Las tensiones comerciales, los aranceles y la concentración de minerales críticos obligan a las empresas a revisar sus cadenas de suministro y decisiones de inversión para 2027. The post Cómo la geopolítica cambiará las …",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/geopolitica-inversion.webp",
-      "published": "2026-12-17T01:47:33+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "c6fee4ba4b95de",
-      "title": "El reto de Recursos Humanos: demostrar que capacitar al personal sí es rentable",
-      "url": "https://www.altonivel.com.mx/capacitar-al-personal-es-rentable-recursos-humanos/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "Acumular horas de capacitación y diplomas no garantiza mejores resultados. El desafío está en vincular el desarrollo de habilidades con el desempeño del negocio. The post El reto de Recursos Humanos: demostrar que capaci…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/recursos-humanos-y-capacitacion.webp",
-      "published": "2026-12-17T01:21:02+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "8ad65c98c84961",
-      "title": "¿Qué hacer si no te pagan el aguinaldo 2026 completo antes del 20 de diciembre? Esto dice la ley",
-      "url": "https://www.altonivel.com.mx/que-hacer-si-no-te-pagan-el-aguinaldo-2026-completo-antes-del-20-de-diciembre-esto-dice-la-ley/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "Si tu empresa no deposita el aguinaldo completo antes del 20 de diciembre, puedes reclamar la diferencia. Los patrones incumplidos se exponen a multas de hasta 586,550 pesos. The post ¿Qué hacer si no te pagan el aguinal…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2022/11/cuanto-me-toca-de-aguinaldo-jpg.webp",
-      "published": "2026-12-16T23:18:22+00:00",
       "score": null,
       "tags": []
     },
@@ -2113,30 +2137,6 @@
       "summary": "Durante más de una década, casi cualquier negociación con un influencer empezaba con la misma pregunta: ¿cuántos seguidores tiene? Esa cifra funcionaba como tarifa de referencia, aunque rara vez decía cuánto vendía una p…",
       "image": null,
       "published": "2026-12-09T15:12:19+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "d8ac7df69c1acf",
-      "title": "Manual gratuito para dirigir un curso grupal de manejo del estrés basado en ACT (PDF)",
-      "url": "https://www.psyciencia.com/manual-autoayuda-plus-oms-ops-manejo-estres-pdf/",
-      "source": "Psyciencia",
-      "category": "psicologia",
-      "summary": "Manual gratuito en PDF para impartir Autoayuda Plus (AAyuda+), un curso grupal de cinco sesiones basado en ACT para manejar el estrés en personas adultas. Sirve para organizar grupos o tomar ejercicios para la consulta i…",
-      "image": null,
-      "published": "2026-12-08T18:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "f36c7af71930fa",
-      "title": "¿Hay conciencia en tu cerebro? Filosofía de la mente con Enric F. Gel",
-      "url": "https://www.psyciencia.com/conciencia-cerebro-filosofia-mente-enric-gel-psicoflix/",
-      "source": "Psyciencia",
-      "category": "psicologia",
-      "summary": "En el episodio 360 de Psicoflix puedes escuchar a Enric Fernández Gel hablar de la conciencia desde la filosofía de la mente. Es doctor en Filosofía por la Universidad de…",
-      "image": null,
-      "published": "2026-12-07T16:50:29+00:00",
       "score": null,
       "tags": []
     },

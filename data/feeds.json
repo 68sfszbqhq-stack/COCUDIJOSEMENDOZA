@@ -1,9 +1,345 @@
 {
   "meta": {
-    "generated": "2026-12-20T03:53:06.666685+00:00",
-    "total": 178
+    "generated": "2026-12-20T11:43:26.055353+00:00",
+    "total": 188
   },
   "items": [
+    {
+      "id": "808167eabc5c3a",
+      "title": "¿Estamos invirtiendo en IA o simplemente gastando más?",
+      "url": "https://spanish.entrepreneur.com/emprendedores/estamos-invirtiendo-en-ia-o-simplemente-gastando-mas",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "En medio del entusiasmo por incorporar inteligencia artificial a nuestros negocios, vale la pena preguntarnos si estamos obteniendo los beneficios que esperábamos cuando decidimos invertir en ella. The post ¿Estamos invi…",
+      "image": null,
+      "published": "2026-12-20T11:43:24.548120+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f143273db01182",
+      "title": "El costo de ascender talento sin prepararlo para liderar",
+      "url": "https://spanish.entrepreneur.com/emprendedores/el-costo-de-ascender-talento-sin-prepararlo-para-liderar",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Ascender al mejor talento sin prepararlo para asumir un rol de liderazgo puede ser riesgoso. The post El costo de ascender talento sin prepararlo para liderar appeared first on Entrepreneur en Espanol .",
+      "image": null,
+      "published": "2026-12-20T11:43:24.547761+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "a0b0ee87004a25",
+      "title": "El contenido sin estrategia es ruido. Por qué un mensaje claro es el motor de crecimiento más subestimado de tu startup",
+      "url": "https://spanish.entrepreneur.com/marketing/por-que-un-mensaje-claro-es-la-palanca-de-crecimiento-mas/493514",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Sin una estrategia clara de contenidos, hasta las mejores ideas fracasarán. The post El contenido sin estrategia es ruido. Por qué un mensaje claro es el motor de crecimiento más subestimado de tu startup appeared first …",
+      "image": null,
+      "published": "2026-12-20T11:43:24.547424+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "9d5e9a68919162",
+      "title": "La luna de miel con la IA terminó. Esto es lo que los líderes deben hacer ahora",
+      "url": "https://spanish.entrepreneur.com/emprendedores/productividad/la-luna-de-miel-con-la-ia-termino-esto-es-lo-que-los-lideres-deben-hacer-ahora",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Aprende a identificar dónde interviene la inteligencia artificial en la toma de decisiones, cerrar brechas de gobernanza y establecer reglas claras antes de que un error de la inteligencia artificial llegue a tus cliente…",
+      "image": null,
+      "published": "2026-12-20T11:43:24.547000+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "05698b829c51a9",
+      "title": "La inteligencia artificial podría cambiar el modelo de exportación tecnológica",
+      "url": "https://spanish.entrepreneur.com/tecnologia/la-inteligencia-artificial-podria-cambiar-el-modelo-de-exportacion-tecnologica",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Las exportaciones de software de la región siguen en récord, pero el empleo del sector se frenó y los fondos que compran empresas ya preguntan cómo se escribió el código y cómo fue verificado. The post La inteligencia ar…",
+      "image": null,
+      "published": "2026-12-20T11:43:24.546625+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "1ff8f73edd681b",
+      "title": "4 formas sencillas de construir una cultura centrada en el equipo — y cómo mejora tu negocio",
+      "url": "https://spanish.entrepreneur.com/recursos-humanos/como-construir-una-cultura-de-equipo-solida-en-tu/495422",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Cómo crear una cultura colaborativa prepara a tu empresa para la prosperidad. The post 4 formas sencillas de construir una cultura centrada en el equipo — y cómo mejora tu negocio appeared first on Entrepreneur en Espano…",
+      "image": null,
+      "published": "2026-12-20T11:43:24.545279+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "38a7c399d85902",
+      "title": "Un buen mentor puede cambiar el rumbo de tu negocio y hacerte más feliz en tu carrera",
+      "url": "https://spanish.entrepreneur.com/emprendedores/el-poder-de-un-buen-mentor-para-transformar-tu-camino/493871",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Así es como una guía estratégica puede transformar tu carrera profesional. The post Un buen mentor puede cambiar el rumbo de tu negocio y hacerte más feliz en tu carrera appeared first on Entrepreneur en Espanol .",
+      "image": null,
+      "published": "2026-12-20T11:43:24.544865+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "9ad967b3663ec9",
+      "title": "Contraté a alguien que parecía perfecto en el papel. Esto fue lo que su currículum no me dijo",
+      "url": "https://spanish.entrepreneur.com/iniciar-un-negocio/recursos-humanos/contrate-a-alguien-que-parecia-perfecto-en-el-papel-esto-fue-lo-que-su-curriculum-no-me-dijo",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Tres preguntas para la entrevista y una sencilla tabla de evaluación pueden ayudarte a identificar, antes del primer día de trabajo, a las personas que realmente fortalecerán a tu equipo. The post Contraté a alguien que …",
+      "image": null,
+      "published": "2026-12-20T11:43:24.544490+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "4c61cbaa752f07",
+      "title": "Un laboratorio clínico, nichos de mercado y salud emprendedora",
+      "url": "https://spanish.entrepreneur.com/emprendedores/un-laboratorio-clinico-nichos-de-mercado-y-salud-emprendedora",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Cristina Mendoza dirige Biomédica de Referencia, un laboratorio clínico especializado en un segmento específico del mercado. Su trayectoria también ofrece lecciones sobre cómo emprender sin descuidar la salud. The post U…",
+      "image": null,
+      "published": "2026-12-20T11:43:24.544063+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "4633a09cea3e99",
+      "title": "Los líderes más efectivos no son los que más gritan, sino los que guían como directores de orquesta",
+      "url": "https://spanish.entrepreneur.com/emprendedores/se-un-lider-con-armonia-por-que-los-lideres-mas/493813",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "La mayoría de los fundadores intenta tocar todos los instrumentos, pero quienes logran escalar aprenden a liderar como un director de orquesta: marcando el ritmo, creando armonía y dejando que otros brillen. The post Los…",
+      "image": null,
+      "published": "2026-12-20T11:43:24.543616+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ecf5988c139525",
+      "title": "La importante reflexión de Joaquín Sabina en 1996: \"Yo soy un pobre con dinero. La riqueza no se improvisa, eso viene de generaciones y de hábitos\"",
+      "url": "https://www.genbeta.com/protagonista/importante-reflexion-joaquin-sabina-1996-yo-soy-pobre-dinero-riqueza-no-se-improvisa-eso-viene-generaciones-habitos",
+      "source": "Genbeta",
+      "category": "tech-ia",
+      "summary": "Corría 1996 cuando, en un programa chileno, a Joaquín Sabina le hicieron una de esas preguntas que muchos nos hacemos sobre artistas que triunfan: qué pasa cuando pasas de ser un joven pobre a un hombre rico. Y la respue…",
+      "image": "https://i.blogs.es/1b0cc0/sabina/1024_2000.jpeg",
+      "published": "2026-12-20T11:01:14+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "33603446e38e60",
+      "title": "Dime qué tienes contratado en Movistar y te diré cuánto te subirá en enero",
+      "url": "https://www.xataka.com/telecomunicaciones/dime-que-tienes-contratado-movistar-te-dire-cuanto-te-subira-enero",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "Si eres cliente de Movistar, probablemente te habrás enterado ya de que el precio de sus tarifas volverá a subir en 2027 . Concretamente, a partir del 13 de enero. Lo que quizá no sabes en qué cantidad exacta se traduce …",
+      "image": "https://i.blogs.es/f235bf/tienda-movistar-alcala/1024_2000.jpeg",
+      "published": "2026-12-20T11:01:13+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "e0d7c04209e378",
+      "title": "Cómo pasar tus libros de Calibre a cualquier Kindle sin utilizar Amazon",
+      "url": "https://hipertextual.com/guias/pasar-libros-kindle-calibre-amazon/",
+      "source": "Hipertextual",
+      "category": "tech-ia",
+      "summary": "Durante años, los dispositivos de lectura Kindle de Amazon han sido el referente en la lectura de libros electrónicos. Por su precio, calidad, amplio catálogo y, además, la facilidad para enviar libros de tu ordenador a …",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/09/Kindle.jpg?fit=1024%2C689&quality=70&strip=all&ssl=1",
+      "published": "2026-12-20T11:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "66a4648b0b9cd5",
+      "title": "Evolución del trazado de rayos: la tecnología que diferenció el gaming en PC del gaming en consola",
+      "url": "https://www.muycomputer.com/2026/12/20/evolucion-del-trazado-de-rayos-la-tecnologia-que-diferencio-el-gaming-en-pc-del-gaming-en-consola/",
+      "source": "Muycomputer",
+      "category": "tech-ia",
+      "summary": "El trazado de rayos no es una tecnología nueva. No me voy a remontar a la fecha histórica del nacimiento de esta tecnología porque, francamente, no tiene interés en un artículo como este. Me voy a ir a la fecha en la que…",
+      "image": null,
+      "published": "2026-12-20T10:52:36+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5fb4d840b206c7",
+      "title": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+      "url": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "Esta madrugada, el puerto de Gijón era un apocalipsis de lluvia, oleaje y llamas. El temporal, con fuertes olas, arrancó aproximadamente 60 metros del espaldón de hormigón del dique norte de El Musel, como detalla La Nue…",
+      "image": "https://i.blogs.es/dd5f02/dominik-sostmann-nplyvfeyp8i-unsplash/1024_2000.jpeg",
+      "published": "2026-12-20T10:44:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f8866c3d51a721",
+      "title": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+      "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "Europa quiere ponerse al día en inteligencia artificial y la nube y ya tiene en su hoja de ruta construir megacentros de datos en su territorio y el paso siguiente es desarrollar una plataforma de software soberana, abie…",
+      "image": "https://i.blogs.es/91ebf8/nube-europea-de-datos-cuanticos/1024_2000.jpeg",
+      "published": "2026-12-20T10:31:12+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "e0900187a6d0dd",
+      "title": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
+      "url": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "En 1987, John Knoll le hizo una foto a su novia, Jennifer , en una playa de Bora Bora. Con ella hacía demostraciones de lo que estaba creando con su hermano Thomas, un programa llamado 'Photoshop'. Está considerada la pr…",
+      "image": "https://i.blogs.es/dfec47/magnific_una-figura-diminuta-llega-a-la-orilla-y_ljfp9twgv9/1024_2000.jpeg",
+      "published": "2026-12-20T10:01:10+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "edc4c65df0add5",
+      "title": "Abel Marín, abogado de herencias: “El error más común al hacer un testamento es ir a la notaría y rellenar una plantilla estándar”",
+      "url": "https://www.genbeta.com/actualidad/abel-marin-abogado-herencias-error-comun-al-hacer-testamento-ir-a-notaria-rellenar-plantilla-estandar",
+      "source": "Genbeta",
+      "category": "tech-ia",
+      "summary": "David y Pilar son hermanos y sus padres tienen dos viviendas. Una está valorada en 200.000 euros y la otra en medio millón. Si sus padres quieren dejarles un piso a cada uno y que ambos reciban el mismo importe de la her…",
+      "image": "https://i.blogs.es/adea9a/herencia/1024_2000.jpeg",
+      "published": "2026-12-20T10:01:10+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "30f23a2b064ecf",
+      "title": "Una de las herramientas más populares para ejecutar otros sistemas en tu PC está a punto de desaparecer",
+      "url": "https://hipertextual.com/software/virtualbox-fin-oracle-alternativas/",
+      "source": "Hipertextual",
+      "category": "tech-ia",
+      "summary": "VirtualBox podría estar llegando a su fin. El popular programa de virtualización estaría a punto de desaparecer luego de que Oracle abandonara su desarrollo. Aunque la empresa no ha hecho un anuncio oficial, la salida de…",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/oracle-virtualbox.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1",
+      "published": "2026-12-20T10:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "276a4d8d322727",
+      "title": "Cuánto cuesta calentar una habitación con una estufa en Europa, en un mapa",
+      "url": "https://www.xataka.com/energia/cuanto-cuesta-calentar-habitacion-estufa-europa-mapa",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "La premisa de este mapa es tan sencilla como impactante en cuanto a resultados... de hecho, casi tan impactante como la factura de la luz que llega cuando enciendes una estufa en el norte de Suecia (atendiendo a este map…",
+      "image": "https://i.blogs.es/b0c59e/calentar/1024_2000.jpeg",
+      "published": "2026-12-20T09:01:09+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "bc8354574dc81e",
+      "title": "Santiago Niño Becerra, economista: “El consumo aguantó porque los hogares españoles gastaron lo que antes guardaban, convencidos de que la subida de precios sería pasajera”",
+      "url": "https://www.genbeta.com/actualidad/santiago-nino-becerra-economista-consumo-aguanto-porque-hogares-espanoles-gastaron-que-antes-guardaban-convencidos-que-subida-precios-seria-pasajera",
+      "source": "Genbeta",
+      "category": "tech-ia",
+      "summary": "En 2024, por cada 100 euros de renta disponible, los hogares españoles ahorraban de media 12,80 euros. Al año siguiente esa cantidad se redujo a 11,90 euros y, según las estimaciones del último informe de BBVA Research ,…",
+      "image": "https://i.blogs.es/7acc51/santiago-nino-becerra/1024_2000.jpeg",
+      "published": "2026-12-20T09:01:09+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "28db961f8960e7",
+      "title": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
+      "url": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/",
+      "source": "Hipertextual",
+      "category": "tech-ia",
+      "summary": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por é…",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/graduados.jpg?fit=1024%2C658&quality=70&strip=all&ssl=1",
+      "published": "2026-12-20T09:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "d3eb33d947f580",
+      "title": "Hyundai Ioniq 9, paisajes",
+      "url": "https://www.muycomputer.com/2026/12/20/hyundai-ioniq-9-paisajes/",
+      "source": "Muycomputer",
+      "category": "tech-ia",
+      "summary": "I’m just about a moonlight mile on down the road The Rolling Stones (Sticky Fingers, 1971) Carlos está sentado sobre la hierba. Se ha alejado del bullicio del campamento scout antes de que empezara el ajetreo de la mañan…",
+      "image": null,
+      "published": "2026-12-20T08:02:48+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "3aaa7bc72a38e8",
+      "title": "María de Lluc, nutricionista: «Creemos que el pan engorda y la gente se come una tortita de arroz pensando que es más saludable»",
+      "url": "https://www.genbeta.com/actualidad/maria-lluc-nutricionista-creemos-que-pan-engorda-gente-se-come-tortita-arroz-pensando-que-saludable",
+      "source": "Genbeta",
+      "category": "tech-ia",
+      "summary": "Durante años, María de Lluc encadenó dietas que la llevaron a obsesionarse con su peso y experimentar el efecto rebote. Ahora, como dietista-nutricionista, cuestiona algunas de las decisiones que tomamos cuando queremos …",
+      "image": "https://i.blogs.es/8b4118/pan-engorda/1024_2000.jpeg",
+      "published": "2026-12-20T08:01:10+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "03d35512587031",
+      "title": "Así puedes utilizar Gemini para crear documentos desde cero",
+      "url": "https://hipertextual.com/guias/crear-documentos-con-gemini-gratis-editar-guardar-compartir/",
+      "source": "Hipertextual",
+      "category": "tech-ia",
+      "summary": "Gemini está en todas partes. Si por todas partes entendemos los productos y servicios de Google. Alguno se salva, de momento, pero la IA de Google está ya presente en su buscador, con el modo IA, en Drive, Chat, Gmail, D…",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Google-Gemini-Crear-Documentos-PDF-Word-Excel.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1",
+      "published": "2026-12-20T08:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "248a82bef4de42",
+      "title": "He probado unos auriculares que traducen conversaciones, llamadas y vídeos",
+      "url": "https://www.educaciontrespuntocero.com/tecnologia/timekettle-livetalk-opiniones-auriculares-traductores/",
+      "source": "Educación 3.0",
+      "category": "educacion",
+      "summary": "Los Timekettle LiveTalk prometen traducir conversaciones en 54 idiomas, interpretar llamadas y hasta ayudarnos a entender vídeos. Pero ¿hasta qué punto cumplen lo que prometen?",
+      "image": null,
+      "published": "2026-12-20T08:00:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ef8aace5134866",
+      "title": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+      "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "Red.es, la empresa pública dependiente de la secretaría de Estado de Digitalización e IA y responsable, entre otras cosas, de los dominios de la web \".es\" ha confirmado en las últimas horas un acceso no autorizado. Según…",
+      "image": "https://i.blogs.es/18da78/ciberataque-al-portal-red.es/1024_2000.jpeg",
+      "published": "2026-12-20T07:02:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "eb63c8dce132d4",
+      "title": "Canarias busca electricidad a 3.000 metros bajo tierra: Tenerife ya ha encontrado fluidos a 150 grados",
+      "url": "https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados",
+      "source": "Xataka",
+      "category": "tech-ia",
+      "summary": "En España tenemos sol, tenemos viento y tenemos el calor del subsuelo. Canarias está realizando avances muy significativos en la exploración de sus recursos geotérmicos , una tecnología que aprovecha las altas temperatur…",
+      "image": "https://i.blogs.es/501268/zinah-insignia-kzd9uqhamju-unsplash/1024_2000.jpeg",
+      "published": "2026-12-20T07:01:10+00:00",
+      "score": null,
+      "tags": []
+    },
     {
       "id": "242f6a9a2e7812",
       "title": "De la cafetería de tu colonia a Sephora, la estrategia de marketing que convierte los obsequios en una herramienta de fidelización",
@@ -521,18 +857,6 @@
       "tags": []
     },
     {
-      "id": "cd9c1e74f741aa",
-      "title": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
-      "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la barrera de entrada ca…",
-      "image": "https://i.blogs.es/5c8edf/fotos-y-videos-de-ia-navidad/1024_2000.jpeg",
-      "published": "2026-12-19T15:01:10+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "b839cc51ff85ed",
       "title": "Los diez personajes de ‘Avengers: Doomsday’ que debes tener presentes antes de ver la película",
       "url": "https://hipertextual.com/cine-television/los-diez-personajes-de-avengers-doomsday-que-debes-tener-presentes-antes-de-ver-la-pelicula/",
@@ -557,42 +881,6 @@
       "tags": []
     },
     {
-      "id": "43e4cfa153d1a4",
-      "title": "La UE prohibirá en 2027 vender champús, geles y otros cosméticos con aclarado que contengan ciertos microplásticos",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/ue-prohibira-2027-vender-champus-geles-otros-cosmeticos-aclarado-que-contengan-ciertos-microplasticos",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "Año nuevo, leyes nuevas. Desde el 17 de octubre de 2027, en la Unión Europea no podrán venderse cosméticos que se aclaran con agua si contienen determinados microplásticos añadidos a propósito. Porque ese día entra en vi…",
-      "image": "https://i.blogs.es/f08e10/lavarrr/1024_2000.jpeg",
-      "published": "2026-12-19T14:45:17+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "e7864cba8d192f",
-      "title": "He probado la cámara del Huawei Mate 90 Pro Max: uno de los mejores zooms que he visto, para quien sepa lo que busca",
-      "url": "https://www.xataka.com/analisis/he-probado-camara-huawei-mate-90-pro-max-uno-mejores-zooms-que-he-visto-para-quien-sepa-que-busca",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "¿Qué le exigimos a la cámara de un teléfono móvil? La pregunta parece sencilla de resolver: una serie de especificaciones, una serie de avances técnicos, una serie de soluciones de software que nos faciliten la forma de …",
-      "image": "https://i.blogs.es/c31415/huawei-mate-90/1024_2000.jpeg",
-      "published": "2026-12-19T14:31:10+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "9e1e94394595d5",
-      "title": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
-      "url": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "A la Estación Espacial Internacional (EEI) le quedan pocos años operativa . En principio, su encendido final de reentrada se llevará a cabo a finales de 2030, aunque ya se ha hablado de una posible prórroga. Sea como sea…",
-      "image": "https://i.blogs.es/b40cc3/starlab/1024_2000.jpeg",
-      "published": "2026-12-19T14:01:14+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "52f2abbb1c1420",
       "title": "Una joven de 23 años exigió una indemnización de 2.600 euros a su jefa por ponerla a preparar café, atender a proveedores y limpiar los baños sin darle de alta, pero un tribunal argentino solo le concedió 30 euros al rechazar su despido",
       "url": "https://www.genbeta.com/actualidad/joven-exigio-indemnizacion-55-mil-pesos-2-676-euros-a-su-jefa-ponerla-a-preparar-cafe-atender-a-proveedores-limpiar-banos-seguro-tribunal-solo-le-concedio-31-euros",
@@ -601,30 +889,6 @@
       "summary": "Preparar cafés, pero también servir mesas, echar una mano en la cocina y limpiar los baños durante un mes en una cafetería de Bariloche, en la Patagonia argentina. Una joven barista de 23 años hacía todo esto sin estar d…",
       "image": "https://i.blogs.es/81a697/louis-hansel-cqvs_kltib4-unsplash/1024_2000.jpeg",
       "published": "2026-12-19T14:01:14+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "7cf8a4ccb5fc10",
-      "title": "León quiere fabricar 140.000 toneladas de metanol verde al año. Para conseguirlo ha fichado a una empresa de Bill Gates",
-      "url": "https://www.xataka.com/energia/leon-quiere-fabricar-140-000-toneladas-metanol-verde-al-ano-para-conseguirlo-ha-fichado-a-empresa-bill-gates",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "El hidrógeno verde tiene un gran potencial a la hora de descarbonizar sectores industriales y esos medios de transporte que son más difíciles de electrificar. Sin embargo, también presenta un desafío y es que producirlo …",
-      "image": "https://i.blogs.es/5a81fc/captura-de-pantalla-2026-12-15-a-las-20.48.17/1024_2000.png",
-      "published": "2026-12-19T13:33:10+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "027cb30d7e0bbd",
-      "title": "El gran tesoro de China no son sus robots ni sus astilleros militares: está bajo sus pies y \"hay reservas para miles de años\"",
-      "url": "https://www.xataka.com/materiales/gran-tesoro-china-no-sus-robots-sus-astilleros-militares-esta-sus-pies-hay-reservas-para-miles-anos",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "No es ningún secreto que China tiene la investigación, la inversión y la unión entre lo público y lo privado para desarrollar e implementar casi cualquier tecnología y esto tiene resultados tangibles de sobra conocidos: …",
-      "image": "https://i.blogs.es/b1cf5a/pexels-volker-braun-2149703592-32325794/1024_2000.jpeg",
-      "published": "2026-12-19T13:03:09+00:00",
       "score": null,
       "tags": []
     },
@@ -649,18 +913,6 @@
       "summary": "Los cinco fracasos de taquilla del 2026 dejan claro un punto. A pesar de que el año es uno de los más exitosos de la década, todavía hay señales del complicado lustro pasado. Como se recordará, la mezcla entre el parón o…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Fracasos-taquilkla.jpg?fit=1024%2C819&quality=70&strip=all&ssl=1",
       "published": "2026-12-19T13:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "e545b0ad16362e",
-      "title": "El Wrapped de Spotify es solo el síntoma de algo: ya solo sabemos explicarnos a través de los datos de consumo",
-      "url": "https://www.xataka.com/streaming/wrapped-spotify-solo-sintoma-algo-solo-sabemos-explicarnos-a-traves-datos-consumo",
-      "source": "Xataka",
-      "category": "tech-ia",
-      "summary": "Más allá de Mariah Carey o llorar con Emma Thompson en ‘ Love Actually ’, las Navidades, y desde hace ya un tiempo todo el mes de diciembre, nos trae nuevas tradiciones . Los rituales festivos van cambiando pero hay uno …",
-      "image": "https://i.blogs.es/9dd29d/spotify-wrapped-alt/1024_2000.jpeg",
-      "published": "2026-12-19T12:33:11+00:00",
       "score": null,
       "tags": []
     },
@@ -1073,18 +1325,6 @@
       "tags": []
     },
     {
-      "id": "b85a24c3ff93d2",
-      "title": "David Corenswet cree que la secuela ‘Man of Tomorrow’ será mucho mejor que ‘Superman’: el motivo",
-      "url": "https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela-mejor-que-superman/",
-      "source": "Hipertextual",
-      "category": "tech-ia",
-      "summary": "La reciente salida de James Gunn y Peter Safran como conductores de DC Studios ha generado un manto de duda sobre el futuro del universo cinematográfico de la compañía. Es un hecho que Man of Tomorrow, la secuela de Supe…",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/07/Superman-1-scaled.jpg?fit=1024%2C591&quality=70&strip=all&ssl=1",
-      "published": "2026-12-18T21:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "03c60e11848d8d",
       "title": "De bailarina a presidenta: Claudia Sheinbaum, la foto que recuperó el Cenart y el mensaje de la ONU",
       "url": "https://www.altonivel.com.mx/claudia-sheinbaum-bailarina-presidenta-foto-cenart-formacion-artistica-onu-mujeres/",
@@ -1181,42 +1421,6 @@
       "tags": []
     },
     {
-      "id": "521e96639d0a6e",
-      "title": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación",
-      "url": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/",
-      "source": "Hipertextual",
-      "category": "tech-ia",
-      "summary": "Claude quiere que dejes de escribir con el teclado y comiences a usar tu voz para redactar mensajes, correos y documentos. Anthropic lanzó una nueva función para la app de escritorio que permite convertir voz a texto en …",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/claude-voz-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
-      "published": "2026-12-18T19:55:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "7f6bcc27ec5751",
-      "title": "Pilar Rubio, 48 años, sobre su infancia en un pueblo de Madrid: «Es el mejor sitio para crecer, se podía jugar en la calle. A mis hijos los criaré en las afueras»",
-      "url": "https://www.genbeta.com/actualidad/pilar-rubio-48-anos-su-infancia-pueblo-madrid-mejor-sitio-para-crecer-se-podia-jugar-calle-a-mis-hijos-criare-afueras",
-      "source": "Genbeta",
-      "category": "tech-ia",
-      "summary": "Mucho antes de convertirse en una de las reporteras más conocidas de la televisión española, Pilar Rubio jugaba a dar clase en casa. Sentaba a su hermano en un pupitre y ella hacía de profesora. Por aquel entonces vivía …",
-      "image": "https://i.blogs.es/42df1a/pilar-rubio/1024_2000.jpeg",
-      "published": "2026-12-18T19:01:09+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "92ad0f0739a401",
-      "title": "Microsoft cometió un grave error con Windows 10 y dejó sin antivirus a miles de ordenadores",
-      "url": "https://hipertextual.com/software/microsoft-defender-fallo-antivirus-windows-10-pc-antiguos/",
-      "source": "Hipertextual",
-      "category": "tech-ia",
-      "summary": "Microsoft dejó sin antivirus a muchos ordenadores con Windows 10 debido a un fallo en una actualización. El problema provocó que Microsoft Defender dejara de funcionar en equipos con procesadores Intel de generaciones an…",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/01/windows-10-portada.jpg?fit=1024%2C681&quality=70&strip=all&ssl=1",
-      "published": "2026-12-18T18:54:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "c0e8ea96b002a3",
       "title": "La cuarta página de Google ya no es para todos",
       "url": "https://www.muycomputer.com/2026/12/18/la-cuarta-pagina-de-google-ya-no-es-para-todos/",
@@ -1241,30 +1445,6 @@
       "tags": []
     },
     {
-      "id": "6c250242434dce",
-      "title": "Willem Dafoe, actor, 71 años: “Nunca soy más feliz que cuando friego los platos y después pongo a dormir a los animales de mi granja”",
-      "url": "https://www.genbeta.com/actualidad/willem-dafoe-actor-71-anos-nunca-soy-feliz-que-cuando-friego-platos-despues-pongo-a-dormir-a-animales-mi-granja",
-      "source": "Genbeta",
-      "category": "tech-ia",
-      "summary": "Cuando empieza a anochecer en la granja que Willem Dafoe tiene en Italia, las cabras y las ovejas corren hacia el actor para que les abra la puerta del recinto en el que pasan la noche. Durante el día están en el campo, …",
-      "image": "https://i.blogs.es/eda8e1/willem-dafoe/1024_2000.jpeg",
-      "published": "2026-12-18T18:01:08+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "b77f3b23be05a4",
-      "title": "¿Tiene ‘Dune: Parte 3’ escena post-créditos?",
-      "url": "https://hipertextual.com/cine-television/tiene-dune-parte-3-escena-post-creditos/",
-      "source": "Hipertextual",
-      "category": "tech-ia",
-      "summary": "Por fin se ha estrenado en cines Dune: Parte 3. La saga de Denis Villeneuve ha llegado a su tercera entrega, que adapta el segundo libro de la franquicia escrita por Frank Herbert: El Mesías de Dune. Pero los fans, sabed…",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Tolkien-58.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1",
-      "published": "2026-12-18T17:48:01+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "bcf0642c9fa808",
       "title": "El superpeso queda muy atrás: Dólar en México supera los 20.10 pesos tras alza de tasas en Japón",
       "url": "https://www.altonivel.com.mx/dolar-mexico-supera-20-10-pesos-tasas-japon/",
@@ -1273,18 +1453,6 @@
       "summary": "El aumento de tasas del Banco de Japón acelera el desmantelamiento del carry trade, una estrategia que durante años favoreció al peso mexicano por su diferencial de tasas de interés. The post El superpeso queda muy atrás…",
       "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/peso-yen.webp",
       "published": "2026-12-18T16:23:49+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "cc6150c52cd106",
-      "title": "Enrique y Manuela, 40 años pastoreando cabras en la montaña de Lugo: «El único día que no salieron de la corte fue cuando se casó la sobrina»",
-      "url": "https://www.genbeta.com/laboral/enrique-manuela-40-anos-pastoreando-cabras-montana-lugo-unico-dia-que-no-salieron-corte-fue-cuando-se-caso-sobrina",
-      "source": "Genbeta",
-      "category": "tech-ia",
-      "summary": "Cuando Enrique Arango y Manuela Gómez se conocieron en Lugo hace cuatro décadas, poco imaginaba ella que acabaría viviendo en Solleiros, una aldea del municipio de Baleira en la que apenas hay dos casas. A Manuela le dab…",
-      "image": "https://i.blogs.es/e776ca/cabras-pastores/1024_2000.jpeg",
-      "published": "2026-12-18T16:01:10+00:00",
       "score": null,
       "tags": []
     },
@@ -1321,18 +1489,6 @@
       "summary": "Mega Geometría fue presentada en el CES de 2025 junto con las GeForce RTX 50, una tecnología muy interesante por todo lo que supone a la hora de mejorar el rendimiento en escenas con una alta carga poligonal utilizando t…",
       "image": null,
       "published": "2026-12-18T15:12:26+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "20b6db4e7c41e2",
-      "title": "La asociación de guardias civiles de Tráfico denuncia que les han propuesto un bonus más por poner multas que por hacer controles",
-      "url": "https://www.genbeta.com/actualidad/asociacion-guardias-civiles-trafico-denuncia-que-les-han-propuesto-bonus-poner-multas-que-hacer-controles",
-      "source": "Genbeta",
-      "category": "tech-ia",
-      "summary": "El pasado 12 de noviembre, las asociaciones profesionales de la Guardia Civil se reunieron con la Jefatura de la Agrupación de Tráfico para estudiar una modificación del sistema que determina parte del sueldo de los agen…",
-      "image": "https://i.blogs.es/4a0216/guardia-civil/1024_2000.jpeg",
-      "published": "2026-12-18T15:01:11+00:00",
       "score": null,
       "tags": []
     },
@@ -1409,18 +1565,6 @@
       "tags": []
     },
     {
-      "id": "4a9eccb85fbe65",
-      "title": "Si la actualización de Windows 11 falla al 99%, tendrás que reinstalar el sistema",
-      "url": "https://www.muycomputer.com/2026/12/18/si-la-actualizacion-de-windows-11-falla-al-99-tendras-que-reinstalar-el-sistema/",
-      "source": "Muycomputer",
-      "category": "tech-ia",
-      "summary": "Teniendo en cuenta el historial de Microsoft, era imposible terminar el año sin fallos y la última actualización de Windows 11 tiene el suyo propio. Y no pequeño. El más reciente es un problema conocido que afecta a las …",
-      "image": null,
-      "published": "2026-12-18T11:38:10+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "b9e23b3aaa9d06",
       "title": "¿Cómo reducir la presión por regalar en Navidad y evitar el estrés de las compras?",
       "url": "https://www.infocop.es/como-reducir-la-presion-por-regalar-en-navidad-y-evitar-que-las-compras-se-conviertan-en-una-fuente-de-estres/",
@@ -1429,18 +1573,6 @@
       "summary": "La presión social por realizar regalos, satisfacer las expectativas de los seres queridos y organizar celebraciones especiales durante las fiestas navideñas puede llevar a muchas personas a asumir gastos que superan sus …",
       "image": null,
       "published": "2026-12-18T10:17:41+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "24a289fb809d3d",
-      "title": "Sony: El lanzamiento de PS6 se retrasará mientras la PS5 siga vendiéndose al ritmo actual",
-      "url": "https://www.muycomputer.com/2026/12/18/sony-el-lanzamiento-de-ps6-se-retrasara-mientras-la-ps5-siga-vendiendose-al-ritmo-actual/",
-      "source": "Muycomputer",
-      "category": "tech-ia",
-      "summary": "El lanzamiento de PS6 se va a retrasar. Así lo ha dejado entrever el CEO de Sony Group, Hiroki Totoki, en una entrevista con inversores. Simplemente, la PS5 se sigue vendiendo lo suficientemente bien después de seis años…",
-      "image": null,
-      "published": "2026-12-18T10:17:34+00:00",
       "score": null,
       "tags": []
     },
@@ -1765,18 +1897,6 @@
       "summary": "La carta a los Reyes Magos, un catálogo de juguetes o un presupuesto con fichas pueden enseñar a los menores a ahorrar o consumir de forma responsable, como propone la docente Elisa Gómez.",
       "image": null,
       "published": "2026-12-16T13:11:19+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "f03a071e9c20f9",
-      "title": "Cómo rotular vídeos educativos para explicar contenidos sin distraer al alumnado",
-      "url": "https://www.educaciontrespuntocero.com/recursos/rotular-un-video-de-practicas-echowave/",
-      "source": "Educación 3.0",
-      "category": "educacion",
-      "summary": "Herramientas como EchoWave son muy útiles para editar vídeo tutoriales educativos ya que permite rotularlos de forma rápida y eficiente.",
-      "image": null,
-      "published": "2026-12-16T11:00:00+00:00",
       "score": null,
       "tags": []
     },

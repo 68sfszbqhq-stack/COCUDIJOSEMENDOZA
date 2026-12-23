@@ -1,57 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-22T22:47:14.483817+00:00",
-    "total": 188
+    "generated": "2026-12-23T04:59:41.609531+00:00",
+    "total": 163
   },
   "items": [
-    {
-      "id": "05698b829c51a9",
-      "title": "La inteligencia artificial podría cambiar el modelo de exportación tecnológica",
-      "url": "https://spanish.entrepreneur.com/tecnologia/la-inteligencia-artificial-podria-cambiar-el-modelo-de-exportacion-tecnologica",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Las exportaciones de software de la región siguen en récord, pero el empleo del sector se frenó y los fondos que compran empresas ya preguntan cómo se escribió el código y cómo fue verificado. The post La inteligencia ar…",
-      "image": null,
-      "published": "2026-12-22T22:47:12.984594+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "1ff8f73edd681b",
-      "title": "4 formas sencillas de construir una cultura centrada en el equipo — y cómo mejora tu negocio",
-      "url": "https://spanish.entrepreneur.com/recursos-humanos/como-construir-una-cultura-de-equipo-solida-en-tu/495422",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Cómo crear una cultura colaborativa prepara a tu empresa para la prosperidad. The post 4 formas sencillas de construir una cultura centrada en el equipo — y cómo mejora tu negocio appeared first on Entrepreneur en Espano…",
-      "image": null,
-      "published": "2026-12-22T22:47:12.984285+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "38a7c399d85902",
-      "title": "Un buen mentor puede cambiar el rumbo de tu negocio y hacerte más feliz en tu carrera",
-      "url": "https://spanish.entrepreneur.com/emprendedores/el-poder-de-un-buen-mentor-para-transformar-tu-camino/493871",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Así es como una guía estratégica puede transformar tu carrera profesional. The post Un buen mentor puede cambiar el rumbo de tu negocio y hacerte más feliz en tu carrera appeared first on Entrepreneur en Espanol .",
-      "image": null,
-      "published": "2026-12-22T22:47:12.983996+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "9ad967b3663ec9",
-      "title": "Contraté a alguien que parecía perfecto en el papel. Esto fue lo que su currículum no me dijo",
-      "url": "https://spanish.entrepreneur.com/iniciar-un-negocio/recursos-humanos/contrate-a-alguien-que-parecia-perfecto-en-el-papel-esto-fue-lo-que-su-curriculum-no-me-dijo",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Tres preguntas para la entrevista y una sencilla tabla de evaluación pueden ayudarte a identificar, antes del primer día de trabajo, a las personas que realmente fortalecerán a tu equipo. The post Contraté a alguien que …",
-      "image": null,
-      "published": "2026-12-22T22:47:12.983721+00:00",
-      "score": null,
-      "tags": []
-    },
     {
       "id": "4c61cbaa752f07",
       "title": "Un laboratorio clínico, nichos de mercado y salud emprendedora",
@@ -60,7 +12,7 @@
       "category": "startup",
       "summary": "Cristina Mendoza dirige Biomédica de Referencia, un laboratorio clínico especializado en un segmento específico del mercado. Su trayectoria también ofrece lecciones sobre cómo emprender sin descuidar la salud. The post U…",
       "image": null,
-      "published": "2026-12-22T22:47:12.983387+00:00",
+      "published": "2026-12-23T04:59:40.120783+00:00",
       "score": null,
       "tags": []
     },
@@ -72,7 +24,7 @@
       "category": "startup",
       "summary": "La mayoría de los fundadores intenta tocar todos los instrumentos, pero quienes logran escalar aprenden a liderar como un director de orquesta: marcando el ritmo, creando armonía y dejando que otros brillen. The post Los…",
       "image": null,
-      "published": "2026-12-22T22:47:12.982221+00:00",
+      "published": "2026-12-23T04:59:40.120554+00:00",
       "score": null,
       "tags": []
     },
@@ -84,7 +36,7 @@
       "category": "startup",
       "summary": "El narcisismo excesivo puede ser muy destructivo; aquí te explicamos cómo saber con certeza si tu jefe o CEO es un verdadero narcisista. The post 5 señales claras de que trabajas para un narcisista appeared first on Entr…",
       "image": null,
-      "published": "2026-12-22T22:47:12.981919+00:00",
+      "published": "2026-12-23T04:59:40.120301+00:00",
       "score": null,
       "tags": []
     },
@@ -96,7 +48,7 @@
       "category": "startup",
       "summary": "La inteligencia artificial es una herramienta extraordinaria, pero también representa una amenaza para la seguridad sin precedentes. Estas son algunas medidas para proteger tu empresa antes de que se convierta en noticia…",
       "image": null,
-      "published": "2026-12-22T22:47:12.981622+00:00",
+      "published": "2026-12-23T04:59:40.120043+00:00",
       "score": null,
       "tags": []
     },
@@ -108,7 +60,7 @@
       "category": "startup",
       "summary": "Las empresas de inteligencia artificial hoy están dispuestas a pagar grandes sumas por acceder al código y los datos de otras compañías. Pero el verdadero valor podría estar en su historial operativo, una fuente de conoc…",
       "image": null,
-      "published": "2026-12-22T22:47:12.981303+00:00",
+      "published": "2026-12-23T04:59:40.119763+00:00",
       "score": null,
       "tags": []
     },
@@ -120,31 +72,343 @@
       "category": "startup",
       "summary": "La constancia, la disciplina y la atención al detalle son esos pequeños factores que moldean cada área del éxito. The post Tus hábitos están hablando. Esto es lo que dicen de ti appeared first on Entrepreneur en Espanol …",
       "image": null,
-      "published": "2026-12-22T22:47:12.980968+00:00",
+      "published": "2026-12-23T04:59:40.118683+00:00",
       "score": null,
       "tags": []
     },
     {
-      "id": "352fdd3ed083cc",
-      "title": "Así será el marketing 2027 frente a una sociedad cada vez más polarizada",
-      "url": "https://www.merca20.com/asi-sera-el-marketing-2027-frente-a-una-sociedad-cada-vez-mas-polarizada/?utm_source=rss&utm_medium=rss&utm_campaign=asi-sera-el-marketing-2027-frente-a-una-sociedad-cada-vez-mas-polarizada",
-      "source": "Merca 2.0",
+      "id": "a733c4512476c5",
+      "title": "Adopta este pequeño hábito para convertir a tu equipo en una máquina de innovación",
+      "url": "https://spanish.entrepreneur.com/emprendedores/adopta-este-pequeno-habito-para-convertir-a-tu-equipo-en-una-maquina-de-innovacion",
+      "source": "Entrepreneur ES",
       "category": "startup",
-      "summary": "Las marcas necesitarán establecer criterios para participar en conversaciones públicas, distinguir entre tendencias pasajeras y cambios sociales relevantes, y evitar utilizar causas colectivas como simples recursos publi…",
-      "image": "https://files.merca20.com/uploads/2026/12/marketing-ipme78271121ac0413cb29dd1f523136c7b.jpg",
-      "published": "2026-12-22T22:24:04+00:00",
+      "summary": "El activo más valioso de cualquier empresa no es un producto, una base de datos o siquiera una estrategia brillante. The post Adopta este pequeño hábito para convertir a tu equipo en una máquina de innovación appeared fi…",
+      "image": null,
+      "published": "2026-12-23T04:59:40.118439+00:00",
       "score": null,
       "tags": []
     },
     {
-      "id": "869ff6be01b379",
-      "title": "¿Cuál es el color de la suerte para 2027, según el feng shui?",
-      "url": "https://www.merca20.com/cual-es-el-color-de-la-suerte-para-2027-segun-el-feng-shui/?utm_source=rss&utm_medium=rss&utm_campaign=cual-es-el-color-de-la-suerte-para-2027-segun-el-feng-shui",
+      "id": "ddeb5a45269d3c",
+      "title": "La IA no te está quitando el trabajo, está impidiendo que consigas uno",
+      "url": "https://spanish.entrepreneur.com/noticias/la-ia-no-te-esta-quitando-el-trabajo-esta-impidiendo-que-consigas-uno",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Empresas como ServiceNow y Waste Management revelan que se están dejando de contratar a miles de personas sin hacer mucho ruido. The post La IA no te está quitando el trabajo, está impidiendo que consigas uno appeared fi…",
+      "image": null,
+      "published": "2026-12-23T04:59:40.118196+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f9856852050f3f",
+      "title": "El papel de la IA en los sistemas de salud que buscan operar sin interrupciones",
+      "url": "https://spanish.entrepreneur.com/emprendedores/el-papel-de-la-ia-en-los-sistemas-de-salud-que-buscan-operar-sin-interrupciones",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Un hospital nunca se detiene. Quirófanos, cuidados intensivos, ventilación, equipos de diagnóstico, refrigeración de medicamentos y servidores médicos trabajan a la vez, las 24 horas, ¿qué papel cumpliría la inteligencia…",
+      "image": null,
+      "published": "2026-12-23T04:59:40.117933+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "756946a6828c7d",
+      "title": "5 poderosas lecciones para ayudar a los líderes a navegar la disrupción",
+      "url": "https://spanish.entrepreneur.com/emprendedores/5-poderosas-lecciones-para-ayudar-a-los-lideres-a-navegar-la-disrupcion",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Estas son las cinco lecciones que he aprendido al guiar a una de las empresas más consolidadas del mundo cripto a través de la transformación, la regulación y el crecimiento. The post 5 poderosas lecciones para ayudar a …",
+      "image": null,
+      "published": "2026-12-23T04:59:40.117610+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "83d6421e3ace3e",
+      "title": "7 Marketing Mistakes Companies Should Avoid, No Matter How Much They Spend on Advertising",
+      "url": "https://www.merca20.com/7-marketing-mistakes-companies-should-avoid-no-matter-how-much-they-spend-on-advertising/?utm_source=rss&utm_medium=rss&utm_campaign=7-marketing-mistakes-companies-should-avoid-no-matter-how-much-they-spend-on-advertising",
       "source": "Merca 2.0",
       "category": "startup",
-      "summary": "De acuerdo con el feng shui, el color de la suerte para 2027 está relacionado con el año de la Cabra de Fuego",
-      "image": "https://files.merca20.com/uploads/2026/12/color-de-la-suerte-ipm7211de8bb2d84aabbffdba733e11507d.jpg",
-      "published": "2026-12-22T22:00:21+00:00",
+      "summary": "Discover seven of the worst marketing mistakes, why they can hurt business performance, and how to avoid them through strategic planning.",
+      "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm305ff2841bf04d159bcc8a2805b6069e.jpg",
+      "published": "2026-12-23T04:54:23+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "1242ea8df8603d",
+      "title": "From McDonald’s to the NFL, How the Grinch Went From Stealing Christmas to Becoming a Holiday Marketing Icon",
+      "url": "https://www.merca20.com/from-mcdonalds-to-the-nfl-how-the-grinch-went-from-stealing-christmas-to-becoming-a-holiday-marketing-icon/?utm_source=rss&utm_medium=rss&utm_campaign=from-mcdonalds-to-the-nfl-how-the-grinch-went-from-stealing-christmas-to-becoming-a-holiday-marketing-icon",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Discover why the Grinch has become a Christmas marketing favorite and how McDonald’s, Hershey’s, Primark, and the NFL capitalize on his popularity.",
+      "image": "https://files.merca20.com/uploads/2026/12/de-las-guerreras-k-pop-a-naruto-pasando-por-el-grinch-asi-conquisto-mcdonald-s-a-ipm80d0f5d759eb4dbebabe7a3236197ec6.jpg",
+      "published": "2026-12-23T04:40:29+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "58f94f0a4706d6",
+      "title": "5 things you can do with AI this Christmas, from animating family photos to preparing Christmas Eve dinner",
+      "url": "https://www.merca20.com/5-things-you-can-do-with-ai-this-christmas-from-animating-family-photos-to-preparing-christmas-eve-dinner/?utm_source=rss&utm_medium=rss&utm_campaign=5-things-you-can-do-with-ai-this-christmas-from-animating-family-photos-to-preparing-christmas-eve-dinner",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Discover five things you can do with artificial intelligence this Christmas 2026 and how to make the most of features available in ChatGPT and Gemini.",
+      "image": null,
+      "published": "2026-12-23T04:27:13+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ecafb295afdaf8",
+      "title": "¿Cuál es el último iPhone? Los modelos de 2026 y cuál te conviene según lo que buscas",
+      "url": "https://www.fayerwayer.com/moviles/2026/12/23/cual-es-el-ultimo-iphone-los-modelos-de-2026-y-cual-te-conviene-segun-lo-que-buscas/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "El iPhone 18 Pro y 18 Pro Max son los últimos en llegar, junto al iPhone Duo plegable. Repasamos la línea actual y qué modelo conviene a cada uso.",
+      "image": "https://www.fayerwayer.com/resizer/v2/RO3FZNOTGZG2TLUXYOYSF7RVFE.png?auth=7f393fb79a5f106f2a50206f5d2a5d27b2d26ceaea4261520fd94d3d033e3e18&smart=true&width=1200&height=675",
+      "published": "2026-12-23T03:49:51+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "e2ac15ee2934cd",
+      "title": "Xuper TV y Magis TV en diciembre de 2026: Dónde las bloquearon, qué riesgos tienen y qué alternativas legales hay",
+      "url": "https://www.fayerwayer.com/internet/2026/12/23/xuper-tv-y-magis-tv-en-diciembre-de-2026-donde-las-bloquearon-que-riesgos-tienen-y-que-alternativas-legales-hay/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Ecuador bloqueó 137 sitios piratas, incluidos Magis TV y Xuper TV. Qué se sabe, los riesgos de usarlas y alternativas legales y gratuitas.",
+      "image": "https://www.fayerwayer.com/resizer/v2/5DIDBGWS7BCJTJE3DZ3K5FXO7E.jpg?auth=4f43a7fc6c91743bebf6dee554f86852e231a6bd1a7af46e268175be4d018b31&smart=true&width=1200&height=675",
+      "published": "2026-12-23T03:35:53+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ee3f04d11ef818",
+      "title": "Quién es Scott Eastwood, el hijo actor de Clint Eastwood: Su carrera y las películas que ha hecho",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/quien-es-scott-eastwood-el-hijo-actor-de-clint-eastwood-su-carrera-y-las-peliculas-que-ha-hecho/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Scott Eastwood, hijo de Clint Eastwood, debutó en 2006 con su padre y ha actuado en Fast X, Pacific Rim y The Outpost. Su carrera, en resumen.",
+      "image": "https://www.fayerwayer.com/resizer/v2/C3C2HFU4VBDNHPD5ICAEW63NZE.png?auth=366f314b26373ac4d397a9e895ca31d350949d03725d30322cb603072599bc4f&smart=true&width=1200&height=675",
+      "published": "2026-12-23T03:29:07+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "005fb361b83afc",
+      "title": "Así prueba Sony la PS5: Cámaras de frío y calor, caídas, polvo, humo de cigarrillo y descargas eléctricas",
+      "url": "https://www.fayerwayer.com/internet/2026/12/23/asi-prueba-sony-la-ps5-camaras-de-frio-y-calor-caidas-polvo-humo-de-cigarrillo-y-descargas-electricas/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Así se prueba la PS5 en la planta de Sony en Kisarazu: cámaras de temperatura, caídas, polvo, humo de cigarrillo y descargas estáticas.",
+      "image": "https://www.fayerwayer.com/resizer/v2/RAKZVWPEYFGFFPNEUWCFKFIE7U.png?auth=ca0747d26b0449964367b5e2c99178ba69ebd03cbc3d444376c89c44cab78cda&smart=true&width=1200&height=675",
+      "published": "2026-12-23T03:15:35+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f1c63c7c9e05b5",
+      "title": "Las mejores películas de Clint Eastwood: 10 títulos para recordarlo, de los westerns a “Gran Torino”",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/las-mejores-peliculas-de-clint-eastwood-10-titulos-para-recordarlo-de-los-westerns-a-gran-torino/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Diez películas esenciales de Clint Eastwood, en orden cronológico: westerns, Harry el sucio, Sin perdón, Million Dollar Baby y Gran Torino.",
+      "image": "https://www.fayerwayer.com/resizer/v2/ARP7SZVC2BALLJ7QBHPFD346XM.jpg?auth=05d6b5027b5c448be7f8a266899ffa4b9af89ede2186801693a1087f44ed2706&smart=true&width=1200&height=675",
+      "published": "2026-12-23T02:57:49+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5b15344e4cefca",
+      "title": "¿Cuántos Óscar ganó Clint Eastwood? Sus premios, sus nominaciones y las películas que se los dieron",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/cuantos-oscar-gano-clint-eastwood-sus-premios-sus-nominaciones-y-las-peliculas-que-se-los-dieron/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Cuatro estatuillas competitivas por “Sin perdón” y “Million Dollar Baby”, más un premio honorario. El detalle de lo que ganó y de lo que no.",
+      "image": "https://www.fayerwayer.com/resizer/v2/B6GBDV6LHZC57CULXVGWILNLQY.png?auth=1f7c3690cf5513d6369bfa76677e2a6dd3943b85b214b7f5bbc16825d7180049&smart=true&width=1200&height=675",
+      "published": "2026-12-23T02:44:12+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "2a5a6e28cd5a16",
+      "title": "¿De qué murió Clint Eastwood? Lo que se sabe de la causa de su muerte y de sus últimos meses",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/de-que-murio-clint-eastwood-lo-que-se-sabe-de-la-causa-de-su-muerte-y-de-sus-ultimos-meses/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Clint Eastwood murió a los 96 años. Qué dijo el comunicado, dónde ocurrió y qué datos aún no se conocen.",
+      "image": "https://www.fayerwayer.com/resizer/v2/RA3FNHZZFNFRNEOHAGMT32YEUU.png?auth=c3a35c00d36f81dcd99b0f7b3d0531b0d57bf269d1fc1fa40fbab7919c6cee1a&smart=true&width=1200&height=675",
+      "published": "2026-12-23T02:32:55+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f22761fd3588c8",
+      "title": "Clint Eastwood Dies at 96: Cause of Death, Net Worth and Hollywood Legacy",
+      "url": "https://www.merca20.com/clint-eastwood-dies-at-96-cause-of-death-net-worth-and-hollywood-legacy/?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-dies-at-96-cause-of-death-net-worth-and-hollywood-legacy",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Clint Eastwood, the legendary American actor and filmmaker, has died at the age of 96",
+      "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
+      "published": "2026-12-23T02:29:01+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "dfdb10f899c4ed",
+      "title": "Maestro Roshi: Curiosidades del genio de las tortugas, de su verdadero nombre a la broma de los 300 años",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/maestro-roshi-curiosidades-del-genio-de-las-tortugas-de-su-verdadero-nombre-a-la-broma-de-los-300-anos/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Curiosidades del Maestro Roshi de Dragon Ball: sus nombres en Japón y Latinoamérica, su edad, su alias Jackie Chun y quiénes lo han doblado.",
+      "image": "https://www.fayerwayer.com/resizer/v2/UJOI3PX6QRHF5NTXLAV527ZZ7E.jpg?auth=0dc3210764b99046955cf70bfbdbd4c90d4bb19c9abe419600faa5183d8c511a&smart=true&width=1200&height=675",
+      "published": "2026-12-23T02:24:20+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "4964587399224d",
+      "title": "Murió Clint Eastwood: ¿de qué falleció y cuál era su fortuna?",
+      "url": "https://www.merca20.com/murio-clint-eastwood-de-que-fallecio-y-cual-era-su-fortuna/?utm_source=rss&utm_medium=rss&utm_campaign=murio-clint-eastwood-de-que-fallecio-y-cual-era-su-fortuna",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Clint Eastwood murió a los 96 años este martes 22 de diciembre de 2026 en su casa de Carmel, California.",
+      "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
+      "published": "2026-12-23T02:20:44+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "511f67f6cb10ac",
+      "title": "Muere Clint Eastwood a los 96 años: El vaquero, el policía y el director que marcó a Hollywood",
+      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/muere-clint-eastwood-a-los-96-anos-el-vaquero-el-policia-y-el-director-que-marco-a-hollywood/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Clint Eastwood murió a los 96 años. Repasamos su carrera, de Rawhide y el Hombre sin Nombre a sus Oscar como director, y su legado en el cine.",
+      "image": "https://www.fayerwayer.com/resizer/v2/JSW2KGZY2JBXRAPOHCMDXPHPBE.png?auth=48606d0df782f513d8bfcfdc2e7454f922a93ec69c13f6e511b18ea93019f6b6&smart=true&width=1200&height=675",
+      "published": "2026-12-23T02:15:27+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "c9d59cc8e4c400",
+      "title": "Alacena para cocina de la marca LOKOOY con 23% de descuento: tiene 5 niveles, luces LED, enchufes y espacio para microondas",
+      "url": "https://www.merca20.com/alacena-para-cocina-de-la-marca-lokooy-con-23-de-descuento-tiene-5-niveles-luces-led-enchufes-y-espacio-para-microondas/?utm_source=rss&utm_medium=rss&utm_campaign=alacena-para-cocina-de-la-marca-lokooy-con-23-de-descuento-tiene-5-niveles-luces-led-enchufes-y-espacio-para-microondas",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "La alacena para cocina de la marca LOKOOY es de utilidad para aprovechar mejor el espacio y hasta permite crear una estación de café en casa.",
+      "image": null,
+      "published": "2026-12-23T00:31:12+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "d7f4e6c4d36a4c",
+      "title": "LEGO de la Casita de Snoopy con 30% de descuento: incluye 964 piezas para construir y formar una figura única de colección",
+      "url": "https://www.merca20.com/lego-de-la-casita-de-snoopy-con-30-de-descuento-incluye-964-piezas-para-construir-y-formar-una-figura-unica-de-coleccion/?utm_source=rss&utm_medium=rss&utm_campaign=lego-de-la-casita-de-snoopy-con-30-de-descuento-incluye-964-piezas-para-construir-y-formar-una-figura-unica-de-coleccion",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El set de LEGO de la Casita de Snoopy contiene 964 piezas, lo que garantiza horas de entretenimiento para formar la pieza de colección.",
+      "image": null,
+      "published": "2026-12-23T00:31:09+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "1ad04048b3ca79",
+      "title": "Bluey y Bingo llegan a Amazon en un paquete de dos peluches: aprovecha para llevarte a casa las hermanas de la serie de Disney+ en una única compra",
+      "url": "https://www.merca20.com/bluey-y-bingo-llegan-a-amazon-en-un-paquete-de-dos-peluches-aprovecha-para-llevarte-a-casa-las-hermanas-de-la-serie-de-disney-en-una-unica-compra/?utm_source=rss&utm_medium=rss&utm_campaign=bluey-y-bingo-llegan-a-amazon-en-un-paquete-de-dos-peluches-aprovecha-para-llevarte-a-casa-las-hermanas-de-la-serie-de-disney-en-una-unica-compra",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El paquete de peluches de Bluey y Bingo permite adquirir en una misma compra a los dos protagonistas de la popular serie de Disney+.",
+      "image": null,
+      "published": "2026-12-23T00:31:06+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "037ebb8fcc9b9c",
+      "title": "Peluche interactivo de Spider-Man con 33% de descuento: aprovecha para comprar la figura de 30 centímetros que baila, gatea y reproduce canciones",
+      "url": "https://www.merca20.com/peluche-interactivo-de-spider-man-con-33-de-descuento-aprovecha-para-comprar-la-figura-de-30-centimetros-que-baila-gatea-y-reproduce-canciones/?utm_source=rss&utm_medium=rss&utm_campaign=peluche-interactivo-de-spider-man-con-33-de-descuento-aprovecha-para-comprar-la-figura-de-30-centimetros-que-baila-gatea-y-reproduce-canciones",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El peluche de Spider-Man combina la apariencia de una figura tradicional con funciones electrónicas que permiten interactuar con los niños.",
+      "image": null,
+      "published": "2026-12-23T00:31:04+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ff076edbd5d691",
+      "title": "Reloj deportivo Casio con 38% de descuento: así puedes aprovechar esta promoción y comprar el modelo con pantalla digital y batería que dura hasta 7 años",
+      "url": "https://www.merca20.com/reloj-deportivo-casio-con-38-de-descuento-asi-puedes-aprovechar-esta-promocion-y-comprar-el-modelo-con-pantalla-digital-y-bateria-que-dura-hasta-7-anos/?utm_source=rss&utm_medium=rss&utm_campaign=reloj-deportivo-casio-con-38-de-descuento-asi-puedes-aprovechar-esta-promocion-y-comprar-el-modelo-con-pantalla-digital-y-bateria-que-dura-hasta-7-anos",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El reloj deportivo modelo W-218HD-1AVCF de Casio destaca por su pantalla digital, su batería de larga duración y su correa de acero inoxidable.",
+      "image": null,
+      "published": "2026-12-23T00:31:01+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "03e67100b5fd01",
+      "title": "Amazon tiene una tarjeta de regalo de 1,000 pesos: es digital, instantánea y funciona para comprar miles de artículos por internet",
+      "url": "https://www.merca20.com/amazon-tiene-una-tarjeta-de-regalo-de-1000-pesos-es-digital-instantanea-y-funciona-para-comprar-miles-de-articulos-por-internet/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-tiene-una-tarjeta-de-regalo-de-1000-pesos-es-digital-instantanea-y-funciona-para-comprar-miles-de-articulos-por-internet",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "La tarjeta de regalo de Amazon puede tener el mismo emisor y receptor, por lo que incluso te la puedes mandar por correo electrónico a ti mismo.",
+      "image": null,
+      "published": "2026-12-23T00:30:58+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5222ffffc550dc",
+      "title": "Tenis adidas Barreda para mujer con 40% de descuento: son retro, cómodos y así los puedes conseguir con 680 pesos de ahorro",
+      "url": "https://www.merca20.com/tenis-adidas-barreda-para-mujer-con-40-de-descuento-son-retro-comodos-y-asi-los-puedes-conseguir-con-680-pesos-de-ahorro/?utm_source=rss&utm_medium=rss&utm_campaign=tenis-adidas-barreda-para-mujer-con-40-de-descuento-son-retro-comodos-y-asi-los-puedes-conseguir-con-680-pesos-de-ahorro",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Los tenis Barreda de adidas tienen una combinación de materiales sintéticos con gamuza y una suela de caucho para proporcionar agarre.",
+      "image": null,
+      "published": "2026-12-23T00:30:56+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "e54a9f448fdb95",
+      "title": "Tenis adidas VL Court Bold con 20% de descuento: así puedes aprovechar esta promoción para tener un calzado original con diseño retro",
+      "url": "https://www.merca20.com/tenis-adidas-vl-court-bold-con-20-de-descuento-asi-puedes-aprovechar-esta-promocion-para-tener-un-calzado-original-con-diseno-retro/?utm_source=rss&utm_medium=rss&utm_campaign=tenis-adidas-vl-court-bold-con-20-de-descuento-asi-puedes-aprovechar-esta-promocion-para-tener-un-calzado-original-con-diseno-retro",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Los tenis adidas VL Court Bold color verde para mujer se distinguen porque ofrecen una apariencia deportiva sin perder su carácter casual.",
+      "image": null,
+      "published": "2026-12-23T00:30:53+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5d71a709b9281f",
+      "title": "Tenis adidas Casual Run por menos de 900 pesos: así puedes comprar una de las últimas piezas con esta promoción",
+      "url": "https://www.merca20.com/tenis-adidas-casual-run-por-menos-de-900-pesos-asi-puedes-comprar-una-de-las-ultimas-piezas-con-esta-promocion/?utm_source=rss&utm_medium=rss&utm_campaign=tenis-adidas-casual-run-por-menos-de-900-pesos-asi-puedes-comprar-una-de-las-ultimas-piezas-con-esta-promocion",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Los tenis adidas Casual Run 70s 2.0 color violeta para mujer tienen 40% de descuento pero sólo quedan pocas piezas disponibles.",
+      "image": null,
+      "published": "2026-12-23T00:30:47+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "3af262185d4a8e",
+      "title": "Tenis Reebok para hombre y mujer con 35% de descuento: así puedes aprovechar esta promoción única y ahorrar 630 pesos",
+      "url": "https://www.merca20.com/tenis-reebok-para-hombre-y-mujer-con-35-de-descuento-asi-puedes-aprovechar-esta-promocion-unica-y-ahorrar-630-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=tenis-reebok-para-hombre-y-mujer-con-35-de-descuento-asi-puedes-aprovechar-esta-promocion-unica-y-ahorrar-630-pesos",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Los tenis Reebok unisex modelo 100263893 se pueden utilizar para realizar actividades deportivas o dentro de la vida cotidiana.",
+      "image": null,
+      "published": "2026-12-23T00:30:37+00:00",
       "score": null,
       "tags": []
     },
@@ -161,18 +425,6 @@
       "tags": []
     },
     {
-      "id": "1a48a6a60b3eee",
-      "title": "Cinemex lanza boletos a 45 pesos TODO el 24 de diciembre para celebrar la Nochebuena",
-      "url": "https://www.merca20.com/cinemex-lanza-boletos-a-45-pesos-todo-el-24-de-diciembre-para-celebrar-la-nochebuena/?utm_source=rss&utm_medium=rss&utm_campaign=cinemex-lanza-boletos-a-45-pesos-todo-el-24-de-diciembre-para-celebrar-la-nochebuena",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Si todavía buscas un plan para este 24 de diciembre, Cinemex tendrá una promoción especial para quienes quieran ir al cine antes de la cena de Navidad",
-      "image": "https://files.merca20.com/uploads/2026/12/personas-viendo-una-pelicula-en-una-sala-de-cine-ipmec01864487c943ccbdda95829e88a1c7.jpg",
-      "published": "2026-12-22T21:50:30+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "197886584c0b88",
       "title": "Google reconoce que su IA está cambiando internet para mal",
       "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/",
@@ -185,74 +437,14 @@
       "tags": []
     },
     {
-      "id": "03c5e978dd23e8",
-      "title": "Nasdaq cae 1% tras restricciones a exportaciones de chips; Dow Jones cierra plano",
-      "url": "https://www.altonivel.com.mx/nasdaq-cae-1-dow-jones-plano-restriccion-chips/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El Nasdaq encabezó las pérdidas en Wall Street, presionado por Nvidia y otras compañías tecnológicas tras la aprobación de nuevas restricciones estadounidenses a la exportación de chips. The post Nasdaq cae 1% tras restr…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2025/11/nasdaq-today.webp",
-      "published": "2026-12-22T21:24:53+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "9368b00775fb7b",
-      "title": "El Moro fortalece su presencia en Estados Unidos y lleva su tradición a nuevos mercados",
-      "url": "https://www.merca20.com/el-moro-fortalece-su-presencia-en-estados-unidos-y-lleva-su-tradicion-a-nuevos-mercados/?utm_source=rss&utm_medium=rss&utm_campaign=el-moro-fortalece-su-presencia-en-estados-unidos-y-lleva-su-tradicion-a-nuevos-mercados",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Con tres nuevas aperturas en California durante 2026, la histórica churrería mexicana fortalece su presencia en Estados Unidos y abre nuevas oportunidades de crecimiento internacional.",
-      "image": "https://files.merca20.com/uploads/2026/12/publireportaje-el-moro-ipm393852331886468da6e143942db26739.jpg",
-      "published": "2026-12-22T21:22:58+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "9cc61c2994a159",
-      "title": "¿Las marcas también compiten por su reputación dentro de la inteligencia artificial?",
-      "url": "https://www.merca20.com/las-marcas-tambien-compiten-por-su-reputacion-dentro-de-la-inteligencia-artificial/?utm_source=rss&utm_medium=rss&utm_campaign=las-marcas-tambien-compiten-por-su-reputacion-dentro-de-la-inteligencia-artificial",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Monitorear la reputación ya no debería limitarse a revisar menciones en medios, comentarios en redes sociales o resultados de Google.",
-      "image": "https://files.merca20.com/uploads/2026/12/reputacion-de-marca-ipm0f2b065545dc4161a7a2a3961bd292a9.jpg",
-      "published": "2026-12-22T21:07:39+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "6c74034691084b",
-      "title": "Mientras los mexicanos preparan la Navidad y Año Nuevo, los adultos mayores esperan el primer pago de la Pensión Bienestar de enero de 2027",
-      "url": "https://www.merca20.com/mientras-los-mexicanos-preparan-la-navidad-y-ano-nuevo-los-adultos-mayores-esperan-el-primer-pago-de-la-pension-bienestar-de-enero-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-preparan-la-navidad-y-ano-nuevo-los-adultos-mayores-esperan-el-primer-pago-de-la-pension-bienestar-de-enero-de-2027",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "El primer depósito de 2027 corresponderá al bimestre enero-febrero y llegará después de la última dispersión del año, que se realizó durante noviembre",
-      "image": "https://files.merca20.com/uploads/2026/12/pension-del-bienestar-enero-2027-ipmaf9ed87f2ded4a5c98aa5d3b896aae24.jpg",
-      "published": "2026-12-22T20:56:45+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "704826728355b5",
-      "title": "What Is the Lucky Color for 2027 According to Feng Shui?",
-      "url": "https://www.merca20.com/what-is-the-lucky-color-for-2027-according-to-feng-shui/?utm_source=rss&utm_medium=rss&utm_campaign=what-is-the-lucky-color-for-2027-according-to-feng-shui",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "According to Chinese culture and feng shui, the lucky color for 2027 is associated with the Year of the Fire Goat",
-      "image": "https://files.merca20.com/uploads/2026/12/color-de-la-suerte-ipm7211de8bb2d84aabbffdba733e11507d.jpg",
-      "published": "2026-12-22T20:51:40+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "3540c3211f558e",
-      "title": "Mientras los mexicanos preparan tortas de bacalao y pavo para el recalentado, los británicos incluyen salchichas envueltas en tocino en su cena navideña",
-      "url": "https://www.merca20.com/mientras-los-mexicanos-preparan-tortas-de-bacalao-y-pavo-para-el-recalentado-los-britanicos-incluyen-salchichas-envueltas-en-tocino-en-su-cena-navidena/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-preparan-tortas-de-bacalao-y-pavo-para-el-recalentado-los-britanicos-incluyen-salchichas-envueltas-en-tocino-en-su-cena-navidena",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "De acuerdo con el informe Holiday Season Shopping Trends 2026, elaborado por Statista, el 47% de los consumidores británicos encuestados planea consumir estas salchichas durante las celebraciones navideñas",
-      "image": "https://files.merca20.com/uploads/2026/12/cena-de-navidad-mexico-e-inglaterra-ipmb3f0ea1cea604025ab2222d7de5a4c44.jpg",
-      "published": "2026-12-22T20:50:54+00:00",
+      "id": "71b37cde7cecf4",
+      "title": "¿Necesitan hidratante los testículos? Lo que dice la ciencia sobre la piel íntima masculina",
+      "url": "https://www.fayerwayer.com/ciencia/2026/12/23/necesitan-hidratante-los-testiculos-lo-que-dice-la-ciencia-sobre-la-piel-intima-masculina/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Esto es lo que se sabe de esa piel y de cuándo hace falta una crema.",
+      "image": "https://www.fayerwayer.com/resizer/v2/EKUGLQJMVFE4FDFAC56IADS23M.jpg?auth=c28908f1341ff1295a6117037e4d4b46d32ab8f71e62d35b4cd83761b3eb4e91&smart=true&width=1200&height=675",
+      "published": "2026-12-22T21:30:00+00:00",
       "score": null,
       "tags": []
     },
@@ -269,18 +461,6 @@
       "tags": []
     },
     {
-      "id": "3e37379699df5f",
-      "title": "Lluvia de estrellas Úrsidas 2026: a qué hora verlas en México y dónde mirar",
-      "url": "https://www.merca20.com/lluvia-de-estrellas-ursidas-2026-a-que-hora-verlas-en-mexico-y-donde-mirar/?utm_source=rss&utm_medium=rss&utm_campaign=lluvia-de-estrellas-ursidas-2026-a-que-hora-verlas-en-mexico-y-donde-mirar",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "El fenómeno astronómico alcanzará su punto máximo este 22 de diciembre, aunque el brillo de la Luna podría dificultar su observación.",
-      "image": "https://files.merca20.com/uploads/2026/10/Lluvia-de-estrellas-Orionidas-2026-en-Mexico-fecha-y-desde-donde-ver-sin-telescopio-los-restos-del-cometa-Halley-.jpg",
-      "published": "2026-12-22T20:21:16+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "71d89d90f59c0e",
       "title": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
       "url": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
@@ -293,30 +473,6 @@
       "tags": []
     },
     {
-      "id": "fdfeed100faa54",
-      "title": "Xavier Miles, Memphis Football Player, Dies During Practice: What Happened?",
-      "url": "https://www.merca20.com/xavier-miles-memphis-football-player-dies-during-practice-what-happened/?utm_source=rss&utm_medium=rss&utm_campaign=xavier-miles-memphis-football-player-dies-during-practice-what-happened",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "The death of college football player Xavier Miles was confirmed by the Tigers' athletic department in a statement",
-      "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
-      "published": "2026-12-22T19:52:42+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "1d36e19b805add",
-      "title": "El Torito CDMX revela su menú navideño 2026: pozole, cerdo en salsa de ciruela y pasta italiana",
-      "url": "https://www.merca20.com/el-torito-cdmx-revela-su-menu-navideno-2026-pozole-cerdo-en-salsa-de-ciruela-y-pasta-italiana/?utm_source=rss&utm_medium=rss&utm_campaign=el-torito-cdmx-revela-su-menu-navideno-2026-pozole-cerdo-en-salsa-de-ciruela-y-pasta-italiana",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "El Torito prepara menús especiales para Navidad de 2026, con pozole, cerdo en salsa de ciruela, pasta italiana y otros platillos.",
-      "image": "https://files.merca20.com/uploads/2026/12/cena-de-navidad-mexico-chequia-ipm39bb30ba1c104e39ab8d2dfe272fd10e.jpg",
-      "published": "2026-12-22T19:35:42+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "f7baf70871c0c9",
       "title": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
       "url": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
@@ -325,18 +481,6 @@
       "summary": "Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a la carrera de los weara…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/moto-ai-pin.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "published": "2026-12-22T19:31:20+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "41630b8fea47e2",
-      "title": "El marketing cambia de escala y las microaudiencias toman protagonismo",
-      "url": "https://www.merca20.com/el-marketing-cambia-de-escala-y-las-microaudiencias-toman-protagonismo/?utm_source=rss&utm_medium=rss&utm_campaign=el-marketing-cambia-de-escala-y-las-microaudiencias-toman-protagonismo",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "El cambio responde a un entorno digital cada vez más fragmentado, donde la atención se distribuye entre plataformas, creadores y comunidades.",
-      "image": "https://files.merca20.com/uploads/2026/12/las-microaudiencias-toman-protagonismo-ipm5117b5b4a4b04dca8949af3b882076bc.jpg",
-      "published": "2026-12-22T19:22:37+00:00",
       "score": null,
       "tags": []
     },
@@ -389,42 +533,6 @@
       "tags": []
     },
     {
-      "id": "285974edf09a5b",
-      "title": "Xuper TV y Magis TV: Alerta por estafa con anuncios falsos y malware para robar claves bancarias",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/xuper-tv-y-magis-tv-alerta-por-estafa-con-anuncios-falsos-y-malware-para-robar-claves-bancarias/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Anuncios falsos de Xuper TV en redes instalan malware y roban claves bancarias. Cómo funciona la estafa y qué hacer si ya instalaste el APK.",
-      "image": "https://www.fayerwayer.com/resizer/v2/IP4TVJROVVDYRHGPPVFSHPMGFM.png?auth=82afa5bf1bb9d4ccbdfa35ca6acfc7be8670356cf5e5ba35afa50a8dc58bff1a&smart=true&width=1200&height=675",
-      "published": "2026-12-22T18:57:56+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "c4b1f6aa7e8b03",
-      "title": "Cyclops en Avengers: Doomsday: Qué pasa con el personaje de James Marsden (spoilers)",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/cyclops-en-avengers-doomsday-que-pasa-con-el-personaje-de-james-marsden-spoilers/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Qué pasa con Cyclops en Avengers: Doomsday, cómo es su escena más comentada y qué significa para el futuro de los X-Men. Con spoilers.",
-      "image": "https://www.fayerwayer.com/resizer/v2/NIASYP6KHRGUTOROIHDRW7G6SM.png?auth=e894e713ee5077fc30489e5fc9852560f042edf6a178946c39f50c45ebfc84e1&smart=true&width=1200&height=675",
-      "published": "2026-12-22T18:49:02+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "4f016390688b91",
-      "title": "Gucci Racing revela la fecha de presentación de su primer monoplaza de Fórmula 1 con Alpine",
-      "url": "https://www.merca20.com/gucci-racing-revela-la-fecha-de-presentacion-de-su-primer-monoplaza-de-formula-1-con-alpine/?utm_source=rss&utm_medium=rss&utm_campaign=gucci-racing-revela-la-fecha-de-presentacion-de-su-primer-monoplaza-de-formula-1-con-alpine",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Gucci llevará su estrategia de lujo al automovilismo con Alpine en la temporada 2027 de Fórmula 1",
-      "image": "https://files.merca20.com/uploads/2026/12/gucci-en-la-formula-1-2027-ipm8dfafadff06f421a87d953831fe669e4.jpg",
-      "published": "2026-12-22T18:48:12+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "e564a703def839",
       "title": "Ahora es Windows quien quiere jugar en PlayStation",
       "url": "https://www.muycomputer.com/2026/12/22/ahora-es-windows-quien-quiere-jugar-en-playstation/",
@@ -437,54 +545,6 @@
       "tags": []
     },
     {
-      "id": "429b70ab23a4a5",
-      "title": "Película de The Legend of Zelda: quién es quién en el reparto y qué se sabe del último papel de Sam Neill",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/pelicula-de-the-legend-of-zelda-quien-es-quien-en-el-reparto-y-que-se-sabe-del-ultimo-papel-de-sam-neill/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Link, Zelda, Ganondorf, Impa y una reina ya tienen rostro. El papel de Sam Neill, que murió en julio, es una joya.",
-      "image": "https://www.fayerwayer.com/resizer/v2/FRDGEQRXM5DJFOS5LNVNKQXAJM.png?auth=c48c47e812823280883ade2db8c7c5876c1fa49c7c96811a09c6961394daed74&smart=true&width=1200&height=675",
-      "published": "2026-12-22T18:34:15+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "07c7443d4b8430",
-      "title": "L’Oréal apuesta por el negocio de los tratamientos estéticos y las inyecciones antiedad",
-      "url": "https://www.merca20.com/loreal-apuesta-por-el-negocio-de-los-tratamientos-esteticos-y-las-inyecciones-antiedad/?utm_source=rss&utm_medium=rss&utm_campaign=loreal-apuesta-por-el-negocio-de-los-tratamientos-esteticos-y-las-inyecciones-antiedad",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Estas inversiones forman parte de una apuesta por diversificar las fuentes de crecimiento de L’Oréal y ampliar su presencia en un mercado donde los consumidores ya no limitan sus decisiones de belleza a los productos de …",
-      "image": "https://files.merca20.com/uploads/2026/12/industria-de-belleza-ipm203adf5f68d745919a8e94fb94bd07f7.jpg",
-      "published": "2026-12-22T18:29:45+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "27b7fe898edcd9",
-      "title": "LEGO lanza set de Lamine Yamal en México: precio y fecha de lanzamiento",
-      "url": "https://www.merca20.com/lego-lanza-set-de-lamine-yamal-en-mexico-precio-y-fecha-de-lanzamiento/?utm_source=rss&utm_medium=rss&utm_campaign=lego-lanza-set-de-lamine-yamal-en-mexico-precio-y-fecha-de-lanzamiento",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "El nuevo LEGO Editions incluye una minifigura del futbolista, detalles de su historia y estará disponible desde enero de 2027.",
-      "image": "https://files.merca20.com/uploads/2026/12/lego-lamine-yamal-ipmaf46fcefc5b94cc581422b3ac290494a.jpg",
-      "published": "2026-12-22T18:28:44+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "7232bbaaa68dc3",
-      "title": "¿Se pueden ver las Úrsidas desde Latinoamérica? Lo que debes saber de la última lluvia de meteoros de 2026",
-      "url": "https://www.fayerwayer.com/espacio/2026/12/22/se-pueden-ver-las-ursidas-desde-latinoamerica-lo-que-debes-saber-de-la-ultima-lluvia-de-meteoros-de-2026/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Las Úrsidas alcanzan su pico el 22 de diciembre de 2026. Cuántos meteoros esperar, por qué la Luna las opaca y desde dónde se ven.",
-      "image": "https://www.fayerwayer.com/resizer/v2/7U6QYG6SXZAS3I6727X5WA3RDU.jpg?auth=a537d869b73b5e6b33936507444b87888a2e6d3ba336d657218b6554829641a3&smart=true&width=1200&height=675",
-      "published": "2026-12-22T18:24:09+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "349a97a15f1d68",
       "title": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
       "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
@@ -493,42 +553,6 @@
       "summary": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA. Investigadores de la Universidad de California en Santa Cruz desarrollaron una técnica que permite ejecutar un mod…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/cerebro-humano-ia.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "published": "2026-12-22T18:20:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "c6f2a8d70b288a",
-      "title": "Se cayó Xbox Live hoy: No puedes iniciar sesión y la consola dice que no hay internet, pero el problema no es tu red",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/se-cayo-xbox-live-hoy-no-puedes-iniciar-sesion-y-la-consola-dice-que-no-hay-internet-pero-el-problema-no-es-tu-red/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Xbox Live tiene una caída de inicio de sesión desde esta mañana. A quién afecta, desde qué hora por país, qué dice Xbox y qué hacer mientras tanto.",
-      "image": "https://www.fayerwayer.com/resizer/v2/34WCPY24ONB2TMFHTA37JXDXUY.jpg?auth=387beaff70e69b22d0b88f50ed4bd764e7cfc4fb0f1585d9f7c57cf41cdda6c4&smart=true&width=1200&height=675",
-      "published": "2026-12-22T18:13:22+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "d408c1d156b8ca",
-      "title": "Michael Burry, inversionista de “La Gran Apuesta”, asegura que la burbuja de la IA ya estalló y anticipa sus efectos en 2027",
-      "url": "https://www.altonivel.com.mx/michael-burry-burbuja-ia-ya-estallo/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El inversionista que anticipó la crisis hipotecaria de 2008 considera que las valuaciones de las empresas de IA no resistirán las expectativas del mercado. The post Michael Burry, inversionista de “La Gran Apuesta”, aseg…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/BURRY-BURBUJA-IA.webp",
-      "published": "2026-12-22T18:01:37+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "34d175551a915c",
-      "title": "Dragon Ball Super: Beerus, episodio 12: empieza el Torneo de Champa, a qué hora y dónde verlo",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/dragon-ball-super-beerus-episodio-12-empieza-el-torneo-de-champa-a-que-hora-y-donde-verlo/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "El episodio 12 de Dragon Ball Super: Beerus llega el 27 de diciembre y abre el Torneo de Champa. Horario por país y dónde verlo.",
-      "image": "https://www.fayerwayer.com/resizer/v2/724GAGDGHZFPZIENM5L7YGRYQM.jpg?auth=bb49d36ab79aab6a355e40a57e4e5579deec578b931e6f37367ae831bf644512&smart=true&width=1200&height=675",
-      "published": "2026-12-22T17:59:46+00:00",
       "score": null,
       "tags": []
     },
@@ -557,18 +581,6 @@
       "tags": []
     },
     {
-      "id": "d47057fe0c0b84",
-      "title": "Opus 5.6, Astra o Gemini: en qué gana cada modelo y cómo ahorrar uso en Claude",
-      "url": "https://www.fayerwayer.com/internet/2026/12/22/opus-56-astra-o-gemini-en-que-gana-cada-modelo-y-como-ahorrar-uso-en-claude/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Claude Opus 5.6 lidera el índice de Artificial Analysis con 65 puntos. Qué dice Benjamín Cordero, dónde gana Gemini y cómo ahorrar uso.",
-      "image": "https://www.fayerwayer.com/resizer/v2/VNG3UXFW65CKXLCHDTOZQB6QYU.png?auth=d2446d68562a212da5a6ec13d6954482990ffb6abe3e20719ad0107c6cfcb443&smart=true&width=1200&height=675",
-      "published": "2026-12-22T17:31:26+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "b2a76676c99e4c",
       "title": "Disney recula: la escena poscréditos de ‘Avengers: Doomsday’ por fin se podrá ver en todos los cines",
       "url": "https://hipertextual.com/cine-television/escena-poscreditos-avengers-doomsday-llega-a-todo-el-mundo/",
@@ -577,18 +589,6 @@
       "summary": "Avengers: Doomsday no ha logrado la recepción en crítica esperada, aunque eso no le ha impedido dominar la taquilla global en los primeros días de proyección. Sin embargo, si algo enfadó a los fanáticos (más allá de los …",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/download.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1",
       "published": "2026-12-22T17:17:26+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "1970f2b5d9b688",
-      "title": "Epic Games afirma que la IA podría crear un juego del tamaño de GTA 6 en meses: Qué dijo y por qué hubo críticas",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/epic-games-afirma-que-la-ia-podria-crear-un-juego-del-tamano-de-gta-6-en-meses-que-dijo-y-por-que-hubo-criticas/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "El director de operaciones de Epic ligó su afirmación al nuevo modelo de OpenAI. Las demos virales y la respuesta de los jugadores dividen a la industria.",
-      "image": "https://www.fayerwayer.com/resizer/v2/QWDOL465NNFAJB2KNOP5UIZ3FA.jpg?auth=c13601bf185e7b1cfa6ad5c964bacfa3d0f8aa2b56d4df30ea7cf856cf242ee7&smart=true&width=1200&height=675",
-      "published": "2026-12-22T17:07:50+00:00",
       "score": null,
       "tags": []
     },
@@ -617,18 +617,6 @@
       "tags": []
     },
     {
-      "id": "923bc6817eea98",
-      "title": "Ciencia: Qué contaminó el río Mapocho y por qué los metales de una mina son un riesgo para la salud y el ecosistema",
-      "url": "https://www.fayerwayer.com/ciencia/2026/12/22/ciencia-que-contamino-el-rio-mapocho-y-por-que-los-metales-de-una-mina-son-un-riesgo-para-la-salud-y-el-ecosistema/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Los derrames de Los Bronces contaminaron el río Mapocho con metales. Por qué el manganeso y otros metales hacen daño, qué riesgos hay en el agua, los...",
-      "image": "https://www.fayerwayer.com/resizer/v2/UGZLCKYFG5DX3LNGDZ7KQU7GBM.png?auth=15aa0173f26230d3916f1b232d89eab831991c780c8676577b68c6b6d8623d9d&smart=true&width=1200&height=675",
-      "published": "2026-12-22T16:58:56+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "78a156da773c54",
       "title": "Apple y la publicación que nunca habría querido hacer",
       "url": "https://www.muycomputer.com/2026/12/22/apple-y-la-publicacion-que-nunca-habria-querido-hacer/",
@@ -641,18 +629,6 @@
       "tags": []
     },
     {
-      "id": "f070439c54c1eb",
-      "title": "¿En qué línea temporal está la película de Zelda? El tráiler mezcla elementos de varios juegos",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/en-que-linea-temporal-esta-la-pelicula-de-zelda-el-trailer-mezcla-elementos-de-varios-juegos/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "¿Por qué la película no encaja en una sola línea temporal?",
-      "image": "https://www.fayerwayer.com/resizer/v2/5UMTG73MXBH7VNNZJJXCIIIDAA.png?auth=7f379d52ed5ebb8533d834e222819037568a93868367bd2a70912690abd67fdb&smart=true&width=1200&height=675",
-      "published": "2026-12-22T16:40:04+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "9da0052f3999ae",
       "title": "En Málaga quieren levantar un hotel-rascacielos de 144 metros en pleno puerto. La justicia ha dicho no tan rápido",
       "url": "https://www.xataka.com/magnet/malaga-hay-quieren-levantar-hotel-rascacielos-140-metros-pleno-puerto-justicia-ha-dicho-no-rapido",
@@ -661,30 +637,6 @@
       "summary": "Aspira a ser un rascacielos de más de 140 metros de altura con un lujoso hotel que reinvente el skyline de Málaga, pero se arriesga a quedarse en un puñado de infografías resultonas. La Torre del Puerto acaba de recibir …",
       "image": "https://i.blogs.es/52b4d3/malaga/1024_2000.jpeg",
       "published": "2026-12-22T16:31:13+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "b7b23e601cb3bc",
-      "title": "Nvidia detona nuevas restricciones de Estados Unidos a las exportaciones de chips a China",
-      "url": "https://www.altonivel.com.mx/nvidia-detona-nuevas-restricciones-de-estados-unidos-a-las-exportaciones-de-chips-a-china/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El Congreso estadounidense aprobó nuevas restricciones a los semiconductores avanzados. Pekín amenaza con represalias y la Unión Europea rechaza el alcance extraterritorial de las medidas. The post Nvidia detona nuevas r…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2025/05/chips-china-estados-unidos.webp",
-      "published": "2026-12-22T16:27:47+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "80bdfb953fa1ab",
-      "title": "Primer tráiler de la película de The Legend of Zelda: Zora, Goron, Ganondorf y ¿Howard de The Big Bang Theory?",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/22/primer-trailer-de-la-pelicula-de-the-legend-of-zelda-zora-goron-ganondorf-y-howard-de-the-big-bang-theory/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Nintendo estrenó el primer tráiler de la película de The Legend of Zelda. Reparto, razas de Hyrule, qué juegos inspiran la cinta y cuándo se estrena.",
-      "image": "https://www.fayerwayer.com/resizer/v2/UNUDY6XDCBDRDAWPNZZL5YTSR4.png?auth=796d787ee8fb02739c14d06ebe1ccb8072aec0c00bee1762a3ccfba7ccb4e0f5&smart=true&width=1200&height=675",
-      "published": "2026-12-22T16:15:46+00:00",
       "score": null,
       "tags": []
     },
@@ -709,18 +661,6 @@
       "summary": "Durante décadas, la relación entre Google y quienes publicaban contenidos en Internet se ha sustentado en una suerte de pacto tácito: las páginas web permitían al buscador acceder a sus contenidos y este, a cambio, les p…",
       "image": null,
       "published": "2026-12-22T16:14:37+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "90a1f1123b62f9",
-      "title": "Entra en vigor la nueva Ley del IMSS-Bienestar: ¿qué cambia para los estados?",
-      "url": "https://www.altonivel.com.mx/ley-imss-bienestar-entra-en-vigor/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El IMSS-Bienestar determinará las aportaciones anuales de los estados y la Federación podrá cobrarse los adeudos de sus participaciones federales. The post Entra en vigor la nueva Ley del IMSS-Bienestar: ¿qué cambia para…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/08/imss-bienestar.webp",
-      "published": "2026-12-22T16:01:57+00:00",
       "score": null,
       "tags": []
     },
@@ -757,18 +697,6 @@
       "summary": "A tres días de Navidad, quienes tenían previsto dedicar parte de su tiempo libre a los videojuegos pueden encontrarse con un contratiempo. Xbox Live está sufriendo una caída que afecta al inicio de sesión y al juego onli…",
       "image": "https://i.blogs.es/134460/xbox-live/1024_2000.jpeg",
       "published": "2026-12-22T15:31:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "884242bb231fcf",
-      "title": "Familias mexicanas gastarán 6,385 pesos en la cena de Navidad; fiestas dejarán una derrama por 650,000 mdp",
-      "url": "https://www.altonivel.com.mx/cena-navidad-6385-pesos-derrama-650000-mdp/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "La CONCANACO estima una derrama nacional de 650,000 mdp por las fiestas decembrinas; en CDMX, preparar la cena de Navidad costará 6,385 pesos en promedio. The post Familias mexicanas gastarán 6,385 pesos en la cena de Na…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/cena-navidena.webp",
-      "published": "2026-12-22T15:29:34+00:00",
       "score": null,
       "tags": []
     },
@@ -877,6 +805,18 @@
       "summary": "Samsung acaba de anunciar el Exynos 2700, el chip que impulsará a los Galaxy S27 en algunos mercados. Los rumores y las filtraciones sobre el hardware llevan varios meses en circulación, pero sus características principa…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Exynos-2700-2.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "published": "2026-12-22T13:28:37+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "1c405c8b5ed27d",
+      "title": "¿Todavía sin regalo? Ideas tecnológicas para resolver la Navidad a última hora",
+      "url": "https://www.fayerwayer.com/internet/2026/12/23/todavia-sin-regalo-ideas-tecnologicas-para-resolver-la-navidad-a-ultima-hora/",
+      "source": "FayerWayer",
+      "category": "tech-ia",
+      "summary": "Audífonos, batería portátil, celulares, juegos en la nube, una freidora de aire y un notebook de menos de un kilo y más para resolver ese regalo pendiente.",
+      "image": "https://www.fayerwayer.com/resizer/v2/NRMML5UPDRBIDDHAZSKUTLGLX4.png?auth=6e19995f4d707428239ac964b8a401c7f1a78b46438af3459bfebec7c0592860&smart=true&width=1200&height=675",
+      "published": "2026-12-22T13:21:00+00:00",
       "score": null,
       "tags": []
     },
@@ -1109,66 +1049,6 @@
       "tags": []
     },
     {
-      "id": "aa38a036038eb3",
-      "title": "Navidad más allá de la comida: cómo afrontar las fiestas cuando se tiene un TCA",
-      "url": "https://www.infocop.es/navidad-mas-alla-de-la-comida-como-afrontar-las-fiestas-cuando-se-tiene-un-tca/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "Las celebraciones navideñas pueden ser una fuente de ansiedad, estrés y malestar psicológico para las personas con trastornos de la conducta alimentaria (TCA). La planificación de las celebraciones, el apoyo familiar y s…",
-      "image": null,
-      "published": "2026-12-22T05:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "ec1893af8b4e66",
-      "title": "Cuando la Navidad intensifica los sentimientos de soledad: claves para afrontar estas fiestas más allá de las expectativas sociales",
-      "url": "https://www.infocop.es/cuando-la-navidad-intensifica-los-sentimientos-de-soledad-claves-para-afrontar-estas-fiestas-mas-alla-de-las-expectativas-sociales/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "La Navidad suele asociarse con los encuentros y reuniones con amistades y familia, y con emociones positivas. Sin embargo, no todas las personas viven estas fechas de la misma manera ni disponen de las mismas circunstanc…",
-      "image": null,
-      "published": "2026-12-22T05:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "8a8d69a9fea988",
-      "title": "El 72% del profesorado atendido por el Defensor del Profesor presenta ansiedad, según ANPE",
-      "url": "https://www.infocop.es/el-72-del-profesorado-atendido-por-el-defensor-del-profesor-presenta-ansiedad-segun-anpe/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "Durante el curso 2025-2026, el servicio del Defensor del Profesor ha atendido un total de 2.402 casos de conflictividad que afectan a docentes, un 19,9% más que el curso anterior (,,,) La entrada El 72% del profesorado a…",
-      "image": null,
-      "published": "2026-12-22T05:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "e92cb46b7c5b24",
-      "title": "Siete estrategias para mejorar los resultados de la terapia cognitivo-conductual en el tratamiento de la depresión",
-      "url": "https://www.infocop.es/siete-estrategias-para-mejorar-los-resultados-de-la-terapia-cognitivo-conductual-en-el-tratamiento-de-la-depresion/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "Reducir los sesgos en la práctica clínica, aplicar la evidencia científica y evaluar sistemáticamente la evolución de cada paciente puede mejorar el tratamiento psicológico de la depresión. Además, personalizar las inter…",
-      "image": null,
-      "published": "2026-12-22T04:58:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "dd93eb51d232d8",
-      "title": "¿El recibo de luz te llega muy caro? Así puedes ahorrar energía en temporada navideña",
-      "url": "https://www.altonivel.com.mx/el-recibo-de-luz-te-llega-muy-caro-asi-puedes-ahorrar-energia-en-temporada-navidena/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "Te presentamos varias recomendaciones prácticas y efectivas para ahorrar luz durante esta temporada. The post ¿El recibo de luz te llega muy caro? Así puedes ahorrar energía en temporada navideña appeared first on Alto N…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2023/11/arboles-de-navidad-decorados-jpg.webp",
-      "published": "2026-12-22T02:46:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "edb09c205e7c74",
       "title": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
       "url": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
@@ -1181,18 +1061,6 @@
       "tags": []
     },
     {
-      "id": "6333e39a6ac590",
-      "title": "¿Será el cuarto año sin ‘Rally de Santa Claus’ en Wall Street? Esto podría pasar",
-      "url": "https://www.altonivel.com.mx/cuarto-ano-sin-rally-de-santa-claus-wall-street/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El S&P 500 acumula tres temporadas consecutivas sin el tradicional Santa Claus Rally. Si vuelve a fallar, será la cuarta vez que ocurre desde que hay registros históricos. The post ¿Será el cuarto año sin ‘Rally de Santa…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/rally-santa-claus-wall-street.webp",
-      "published": "2026-12-22T02:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "e01526c2e75387",
       "title": "Samsung Ads distingue a grandes marcas por su innovación en campañas de CTV",
       "url": "https://ilifebelt.com/samsung-ads-distingue-a-grandes-marcas-por-su-innovacion-en-campanas-de-ctv/2026/12/",
@@ -1201,18 +1069,6 @@
       "summary": "Una marca de consumo masivo, una de apuestas, una relojera de lujo, un grupo automotor y una agencia comparten desde este mes un mismo reconocimiento. PepsiCo, Caliente, Rolex, Stellantis y Publicis Groupe fueron disting…",
       "image": null,
       "published": "2026-12-22T01:50:08+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "feff616975455b",
-      "title": "¿Quién construye la autoridad intelectual de una empresa? El liderazgo ya no es individual, sino colectivo",
-      "url": "https://www.altonivel.com.mx/liderazgo-empresa-individual-colectivo/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El liderazgo de pensamiento evoluciona hacia un modelo en el que directivos, especialistas, clientes y académicos construyen juntos la autoridad intelectual de las empresas. The post ¿Quién construye la autoridad intelec…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/liderazgo-colectivo.webp",
-      "published": "2026-12-22T00:00:00+00:00",
       "score": null,
       "tags": []
     },
@@ -1325,18 +1181,6 @@
       "tags": []
     },
     {
-      "id": "ddaa642fea1fa1",
-      "title": "Dow Jones gana 225 puntos; S&P 500 y Nasdaq suman cuatro días al alza",
-      "url": "https://www.altonivel.com.mx/dow-jones-gana-225-puntos-spx-nasdaq-4-dias-alza/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "Wall Street cerró al alza por cuarta sesión consecutiva. El S&P 500 ganó 0.66%, mientras el Dow Jones avanzó 0.45% y el Nasdaq subió 0.52%. The post Dow Jones gana 225 puntos; S&P 500 y Nasdaq suman cuatro días al alza a…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2025/04/dow-jones-al-alza.webp",
-      "published": "2026-12-21T21:16:42+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "de8687df3813a0",
       "title": "Las finanzas personales también se planean durante las fiestas decembrinas",
       "url": "https://expansion.mx/finanzas-personales/2026/12/21/las-finanzas-personales-tambien-se-planean",
@@ -1357,18 +1201,6 @@
       "summary": "La carrera por llevar GTA 6 a PC antes del lanzamiento oficial sigue en pie y decenas de entusiastas ya han lanzado versiones que pueden ejecutar el juego en ordenadores. Si bien existe la opción de esperar unos meses a …",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2023/12/gta-6-2-scaled.jpg?fit=1024%2C698&quality=70&strip=all&ssl=1",
       "published": "2026-12-21T20:15:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "7104dad16e6b39",
-      "title": "OpenAI afirma resolver otro enigma matemático, semanas después de Anthropic",
-      "url": "https://www.altonivel.com.mx/openai-resuelve-problema-matematico-semanas-anthropic/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "OpenAI presentó una demostración de 900 páginas para resolver un problema matemático abierto desde hace seis décadas. El anuncio llega después de una afirmación similar de Anthropic. The post OpenAI afirma resolver otro …",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/open-ai-enigma.webp",
-      "published": "2026-12-21T20:10:00+00:00",
       "score": null,
       "tags": []
     },
@@ -1429,18 +1261,6 @@
       "summary": "En un directo difundido, Mounir Nasraoui comentaba el caso de algunos futbolistas y cómo gastaban el dinero que ganaban. Tomó como ejemplo a su hijo. “Comprarle una casa a su madre, comprarle una casa a su padre, comprar…",
       "image": "https://i.blogs.es/46ed11/mounir-nasraoui-y-lamine-yamal/1024_2000.jpeg",
       "published": "2026-12-21T19:01:15+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "adaba8d5c77908",
-      "title": "Anthropic debuta en el Nasdaq-100 y finaliza su racha de seis sesiones al alza",
-      "url": "https://www.altonivel.com.mx/anthropic-cae-nasdaq-100-toma-ganancias/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "La empresa creadora de Claude perdió terreno en bolsa tras alcanzar una capitalización de 2 billones de dólares. Los inversionistas aprovecharon el rally previo para tomar ganancias. The post Anthropic debuta en el Nasda…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/11/anthropic-salida-a-bolsa-nasdaq.webp",
-      "published": "2026-12-21T18:37:01+00:00",
       "score": null,
       "tags": []
     },
@@ -1553,18 +1373,6 @@
       "tags": []
     },
     {
-      "id": "14d25fd6d7aca1",
-      "title": "Tras el Mundial, México apunta a consolidarse entre los cinco destinos más visitados del mundo en 2027",
-      "url": "https://www.altonivel.com.mx/mexico-top-cinco-destinos-mundo-2027/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "México busca aprovechar el impulso del Mundial, la llegada de nuevas inversiones y el crecimiento de su infraestructura hotelera para convertirse en uno de los cinco destinos más visitados del mundo. The post Tras el Mun…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/10/turismo-mexico-agosto-2026-viajeros-gasto-inegi.webp",
-      "published": "2026-12-21T15:48:37+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "fbe125bf87196b",
       "title": "(Recurso) De valores a acción comprometida: un plan de acción para esta semana",
       "url": "https://www.psyciencia.com/recurso-de-valores-a-accion-comprometida/",
@@ -1585,18 +1393,6 @@
       "summary": "Avengers: Doomsday ha sido una decepción mayúscula para la crítica especializada, aunque aun así se espera que reviente la taquilla a nivel mundial. Pese a que la recepción del público ha sido más cálida que la de la pre…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Avengers-Secret-Wars-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "published": "2026-12-21T15:10:07+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "1a3e57d0388340",
-      "title": "Gusano barrenador deja pérdidas millonarias a ganaderos mexicanos al cierre de 2026",
-      "url": "https://www.altonivel.com.mx/perdidas-gusano-barrenador-ganaderos-mexicanos-2026/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "La crisis por el gusano barrenador dejó pérdidas millonarias a los ganaderos mexicanos. Aunque Chihuahua reactivó sus exportaciones, la recuperación avanza lentamente. The post Gusano barrenador deja pérdidas millonarias…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/gusano-barrenador.webp",
-      "published": "2026-12-21T15:02:54+00:00",
       "score": null,
       "tags": []
     },
@@ -1697,54 +1493,6 @@
       "tags": []
     },
     {
-      "id": "eb7154d8dfc3d2",
-      "title": "Duelo en Navidad: cómo afrontar las fiestas cuando falta un ser querido",
-      "url": "https://www.infocop.es/duelo-en-navidad-como-afrontar-las-fiestas-cuando-falta-un-ser-querido/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "Las fiestas navideñas pueden intensificar el sentimiento de pérdida y el dolor asociado al duelo, sobre todo, cuando son las primeras tras el fallecimiento de un ser querido. Respetar las propias emociones, adaptar las c…",
-      "image": null,
-      "published": "2026-12-21T05:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "dc65bea132db56",
-      "title": "Cáncer infantil: cuidar la salud mental también forma parte del tratamiento",
-      "url": "https://www.infocop.es/cancer-infantil-cuidar-la-salud-mental-tambien-forma-parte-del-tratamiento/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "Con motivo del Día Nacional del Niño con Cáncer, que se conmemora cada 21 de diciembre en España, es importante recordar que cuidar la salud mental también forma parte del tratamiento. Las necesidades psicológicas de los…",
-      "image": null,
-      "published": "2026-12-21T05:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "6deb591d706bae",
-      "title": "Entra en vigor el Real Decreto que regula la acreditación del Profesorado Permanente Laboral por la ANECA",
-      "url": "https://www.infocop.es/el-20-de-diciembre-entra-en-vigor-el-nuevo-real-decreto-que-regula-la-acreditacion-del-profesorado-permanente-laboral-por-aneca/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "El próximo 20 de diciembre de 2026, entra en vigor la nueva normativa que regula el procedimiento para la acreditación del Profesorado Permanente Laboral (PPL) por parte de la ANECA (...) La entrada Entra en vigor el Rea…",
-      "image": null,
-      "published": "2026-12-21T05:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "1016608feb03ac",
-      "title": "Sanidad publica una guía para abordar el malestar psicológico sin recurrir a la medicalización",
-      "url": "https://www.infocop.es/sanidad-publica-una-guia-para-abordar-el-malestar-psicologico-sin-recurrir-a-la-medicalizacion/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "No todo malestar psicológico constituye un trastorno mental ni requiere necesariamente un tratamiento farmacológico o psicoterapéutico (...) La entrada Sanidad publica una guía para abordar el malestar psicológico sin re…",
-      "image": null,
-      "published": "2026-12-21T04:58:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "7c16e7ae6bb13c",
       "title": "Rutas, GPS y tesoros escondidos: así aprenden Historia en un instituto de Burgos",
       "url": "https://www.educaciontrespuntocero.com/experiencias/proyecto-educativo-de-geocaching/",
@@ -1769,18 +1517,6 @@
       "tags": []
     },
     {
-      "id": "f34a47ba459a15",
-      "title": "Comercio agéntico: ¿qué pasará con las compras impulsivas cuando la IA decida por nosotros?",
-      "url": "https://www.altonivel.com.mx/comercio-agentico-ia-compras-impulsivas/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El comercio agéntico promete hacer más eficientes las compras, pero también amenaza algunos de los mecanismos que durante décadas han impulsado el consumo. The post Comercio agéntico: ¿qué pasará con las compras impulsiv…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/11/Comercio-agentico.webp",
-      "published": "2026-12-19T16:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "eee12bae2d752d",
       "title": "Chistes y adivinanzas de Navidad para niños",
       "url": "https://www.educaciontrespuntocero.com/recursos/chistes-y-adivinanzas-de-navidad-para-ninos/",
@@ -1801,18 +1537,6 @@
       "summary": "Aprender a vivir con calma, humildemente o apreciando lo imperfecto de la vida son algunos de los aprendizajes que se pueden adquirir con estos ensayos basados en los conceptos más populares ligados a la filosofía japone…",
       "image": null,
       "published": "2026-12-19T08:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "5ffca0c8f4b367",
-      "title": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
-      "url": "https://www.altonivel.com.mx/luigi-mangione-condenado-35-anos-uitedhealthcare/",
-      "source": "Alto Nivel",
-      "category": "coaching",
-      "summary": "El joven reconoció haber matado a Brian Thompson en diciembre de 2024. La condena federal no cierra el caso: todavía enfrenta un proceso penal en Nueva York. The post Luigi Mangione es condenado a más de 35 años de prisi…",
-      "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/mangione.webp",
-      "published": "2026-12-18T23:51:47+00:00",
       "score": null,
       "tags": []
     },
@@ -1877,18 +1601,6 @@
       "tags": []
     },
     {
-      "id": "b9e23b3aaa9d06",
-      "title": "¿Cómo reducir la presión por regalar en Navidad y evitar el estrés de las compras?",
-      "url": "https://www.infocop.es/como-reducir-la-presion-por-regalar-en-navidad-y-evitar-que-las-compras-se-conviertan-en-una-fuente-de-estres/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "La presión social por realizar regalos, satisfacer las expectativas de los seres queridos y organizar celebraciones especiales durante las fiestas navideñas puede llevar a muchas personas a asumir gastos que superan sus …",
-      "image": null,
-      "published": "2026-12-18T10:17:41+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "557a8a03699a10",
       "title": "¿Quieres que tus hijos estudien en el extranjero? Estos destinos se adaptan a diferentes objetivos idiomáticos y académicos",
       "url": "https://www.educaciontrespuntocero.com/familias/estudiar-en-el-extranjero-paises/",
@@ -1897,18 +1609,6 @@
       "summary": "Perfeccionar un idioma o conocer otro modelo formativo son dos motivos por los que muchas familias animan a sus hijos a cursar parte de sus estudios en países como Reino Unido o Canadá.",
       "image": null,
       "published": "2026-12-18T10:00:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "5f335c00469dff",
-      "title": "El 19,2% de las mujeres con discapacidad severa ha sufrido violencia física o sexual por parte de su pareja",
-      "url": "https://www.infocop.es/el-192-de-las-mujeres-con-discapacidad-severa-ha-sufrido-violencia-fisica-o-sexual-por-parte-de-su-pareja/",
-      "source": "Infocop",
-      "category": "psicologia",
-      "summary": "Las mujeres con discapacidad presentan una mayor exposición a determinadas formas de violencia física, sexual, psicológica y económica, así como una mayor vulnerabilidad a sufrir sus consecuencias (...) La entrada El 19,…",
-      "image": null,
-      "published": "2026-12-18T05:00:00+00:00",
       "score": null,
       "tags": []
     },

@@ -1,57 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-24T22:32:29.210179+00:00",
-    "total": 189
+    "generated": "2026-12-25T04:52:52.580176+00:00",
+    "total": 179
   },
   "items": [
-    {
-      "id": "7597696d336c3b",
-      "title": "Nos ofrecieron $200,000 dólares por nuestro código. Lo que realmente querían era nuestro historial",
-      "url": "https://spanish.entrepreneur.com/emprendedores/nos-ofrecieron-200000-dolares-por-nuestro-codigo-lo-que-realmente-querian-era-nuestro-historial",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Las empresas de inteligencia artificial hoy están dispuestas a pagar grandes sumas por acceder al código y los datos de otras compañías. Pero el verdadero valor podría estar en su historial operativo, una fuente de conoc…",
-      "image": null,
-      "published": "2026-12-24T22:32:27.738823+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "84d7923aabf643",
-      "title": "Tus hábitos están hablando. Esto es lo que dicen de ti",
-      "url": "https://spanish.entrepreneur.com/emprendedores/tus-habitos-estan-hablando-esto-es-lo-que-dicen-de-ti",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "La constancia, la disciplina y la atención al detalle son esos pequeños factores que moldean cada área del éxito. The post Tus hábitos están hablando. Esto es lo que dicen de ti appeared first on Entrepreneur en Espanol …",
-      "image": null,
-      "published": "2026-12-24T22:32:27.738539+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a733c4512476c5",
-      "title": "Adopta este pequeño hábito para convertir a tu equipo en una máquina de innovación",
-      "url": "https://spanish.entrepreneur.com/emprendedores/adopta-este-pequeno-habito-para-convertir-a-tu-equipo-en-una-maquina-de-innovacion",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "El activo más valioso de cualquier empresa no es un producto, una base de datos o siquiera una estrategia brillante. The post Adopta este pequeño hábito para convertir a tu equipo en una máquina de innovación appeared fi…",
-      "image": null,
-      "published": "2026-12-24T22:32:27.738271+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "ddeb5a45269d3c",
-      "title": "La IA no te está quitando el trabajo, está impidiendo que consigas uno",
-      "url": "https://spanish.entrepreneur.com/noticias/la-ia-no-te-esta-quitando-el-trabajo-esta-impidiendo-que-consigas-uno",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Empresas como ServiceNow y Waste Management revelan que se están dejando de contratar a miles de personas sin hacer mucho ruido. The post La IA no te está quitando el trabajo, está impidiendo que consigas uno appeared fi…",
-      "image": null,
-      "published": "2026-12-24T22:32:27.738005+00:00",
-      "score": null,
-      "tags": []
-    },
     {
       "id": "f9856852050f3f",
       "title": "El papel de la IA en los sistemas de salud que buscan operar sin interrupciones",
@@ -60,7 +12,7 @@
       "category": "startup",
       "summary": "Un hospital nunca se detiene. Quirófanos, cuidados intensivos, ventilación, equipos de diagnóstico, refrigeración de medicamentos y servidores médicos trabajan a la vez, las 24 horas, ¿qué papel cumpliría la inteligencia…",
       "image": null,
-      "published": "2026-12-24T22:32:27.737714+00:00",
+      "published": "2026-12-25T04:52:51.074985+00:00",
       "score": null,
       "tags": []
     },
@@ -72,7 +24,7 @@
       "category": "startup",
       "summary": "Estas son las cinco lecciones que he aprendido al guiar a una de las empresas más consolidadas del mundo cripto a través de la transformación, la regulación y el crecimiento. The post 5 poderosas lecciones para ayudar a …",
       "image": null,
-      "published": "2026-12-24T22:32:27.736485+00:00",
+      "published": "2026-12-25T04:52:51.074536+00:00",
       "score": null,
       "tags": []
     },
@@ -84,7 +36,7 @@
       "category": "startup",
       "summary": "Las personas realmente son las que hacen o deshacen una startup. Incluso el proyecto más prometedor con una idea brillante puede desmoronarse por conflictos internos. The post La mayoría de las startups no fracasan por f…",
       "image": null,
-      "published": "2026-12-24T22:32:27.736197+00:00",
+      "published": "2026-12-25T04:52:51.074039+00:00",
       "score": null,
       "tags": []
     },
@@ -96,7 +48,7 @@
       "category": "startup",
       "summary": "Hay un factor en particular que tiene una gran influencia en las posibilidades de que alguien se convierta en emprendedor. The post ¿Por qué algunas personas emprenden y otras no? Un estudio con 10 millones de fundadores…",
       "image": null,
-      "published": "2026-12-24T22:32:27.735892+00:00",
+      "published": "2026-12-25T04:52:51.073588+00:00",
       "score": null,
       "tags": []
     },
@@ -108,7 +60,7 @@
       "category": "startup",
       "summary": "Los podcasts se siguen multiplicando, pero el éxito no. Los ajustes correctos pueden hacer que el tuyo destaque. The post Podcast: la estrategia de contenido popular que todos están usando… pero pocos hacen bien appeared…",
       "image": null,
-      "published": "2026-12-24T22:32:27.735570+00:00",
+      "published": "2026-12-25T04:52:51.073068+00:00",
       "score": null,
       "tags": []
     },
@@ -120,7 +72,187 @@
       "category": "startup",
       "summary": "Una simple pregunta puede evitar que las comparaciones te impidan disfrutar de los logros que tanto te han costado. The post Cómo dejar de compararte con los demás y disfrutar de tu éxito appeared first on Entrepreneur e…",
       "image": null,
-      "published": "2026-12-24T22:32:27.735247+00:00",
+      "published": "2026-12-25T04:52:51.071771+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "87f291835da64c",
+      "title": "Las 7 cosas que hago cada diciembre para preparar mi negocio para el año que viene",
+      "url": "https://spanish.entrepreneur.com/emprendedores/las-7-cosas-que-hago-cada-diciembre-para-preparar-mi-negocio-para-el-ano-que-viene",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Desde revisar las proyecciones hasta enviar regalos, esta rutina me ayuda a poner la mirada en el futuro. The post Las 7 cosas que hago cada diciembre para preparar mi negocio para el año que viene appeared first on Entr…",
+      "image": null,
+      "published": "2026-12-25T04:52:51.071312+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "dc7c96c060b512",
+      "title": "Cómo la generosidad en el liderazgo impulsa el éxito empresarial",
+      "url": "https://spanish.entrepreneur.com/consultoria/asi-fue-como-la-generosidad-en-el-liderazgo-impulso-el/480184",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "No hay mejor momento que el presente para pensar más en los demás que en uno mismo. Da generosamente en todo lo que hagas: tiempo, energía, entusiasmo, atención y apoyo financiero. Tu empresa, clientes, comunidad y equip…",
+      "image": null,
+      "published": "2026-12-25T04:52:51.070842+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "e8df8a996a3fb0",
+      "title": "La velocidad en los negocios está sobrevalorada. Esto es lo que da resultados a largo plazo",
+      "url": "https://spanish.entrepreneur.com/noticias/la-velocidad-en-los-negocios-esta-sobrevalorada-esto-es-lo-que-da-resultados-a-largo-plazo",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Resistirse a la prisa puede ser la mejor manera de llegar a tiempo. The post La velocidad en los negocios está sobrevalorada. Esto es lo que da resultados a largo plazo appeared first on Entrepreneur en Espanol .",
+      "image": null,
+      "published": "2026-12-25T04:52:51.070367+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "5fe3bbb0de127e",
+      "title": "Es hora de salir de tu zona de confort: cómo pasar a espacios más amplios y expandir tus horizontes profesionales",
+      "url": "https://spanish.entrepreneur.com/emprendedores/es-hora-de-salir-de-tu-zona-de-confort-como-pasar-a/480371",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Un espacio más amplio brinda una elección: permanecer en un ambiente seguro y limitado, o adaptarse a zonas más amplias y avanzar. The post Es hora de salir de tu zona de confort: cómo pasar a espacios más amplios y expa…",
+      "image": null,
+      "published": "2026-12-25T04:52:51.069859+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "2fc05c378d92ce",
+      "title": "Where is Santa Claus right now? How to track his journey live with Google and find out when he’ll arrive in your country on December 24, 2026",
+      "url": "https://www.merca20.com/where-is-santa-claus-right-now-how-to-track-his-journey-live-with-google-and-find-out-when-hell-arrive-in-your-country-on-december-24-2026/?utm_source=rss&utm_medium=rss&utm_campaign=where-is-santa-claus-right-now-how-to-track-his-journey-live-with-google-and-find-out-when-hell-arrive-in-your-country-on-december-24-2026",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Where is Santa Claus today, December 24, 2026? Follow his journey in real time with Google Santa Tracker and find out when he might arrive at your home.",
+      "image": null,
+      "published": "2026-12-25T04:27:20+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "0f93d9bfffdf15",
+      "title": "Mientras el 24 de diciembre celebramos Nochebuena, el 25 es Navidad y estas son las diferencias, incluso en tu salario triple por ley",
+      "url": "https://www.merca20.com/mientras-el-24-de-diciembre-celebramos-nochebuena-el-25-es-navidad-y-estas-son-las-diferencias-incluso-en-tu-salario-triple-por-ley/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-24-de-diciembre-celebramos-nochebuena-el-25-es-navidad-y-estas-son-las-diferencias-incluso-en-tu-salario-triple-por-ley",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "¿Se dice Feliz Navidad el 24 o el 25 de diciembre? Conoce la diferencia, cuándo se abren los regalos, cuánto te deben pagar si trabajas y cómo conservar el recalentado.",
+      "image": null,
+      "published": "2026-12-25T04:14:58+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "f137dff7475dbc",
+      "title": "Dónde está Santa Claus y a qué hora llega a México, Así puedes seguir su recorrido en vivo con Google este 24 de diciembre de 2026",
+      "url": "https://www.merca20.com/donde-esta-santa-claus-y-a-que-hora-llega-a-mexico-asi-puedes-seguir-su-recorrido-en-vivo-con-google-este-24-de-diciembre-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=donde-esta-santa-claus-y-a-que-hora-llega-a-mexico-asi-puedes-seguir-su-recorrido-en-vivo-con-google-este-24-de-diciembre-de-2026",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "¿Dónde está Santa Claus hoy 24 de diciembre de 2026? Sigue su recorrido en tiempo real desde Google Santa Tracker y descubre cuándo llegará a México.",
+      "image": null,
+      "published": "2026-12-25T03:51:23+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "98cb16591132d0",
+      "title": "Sigue a Santa Claus en vivo: recorrido en tiempo real hoy 24 de diciembre y hora a la que llega a México",
+      "url": "https://expansion.mx/tecnologia/2026/12/24/recorrido-santa-claus-2026",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Google ya habilitó su herramienta de Santa Tracker para monitorear en vivo el recorrido de Santa Claus, aunque no será la única opción disponible.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/c7ddfa2/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2b%2F4a%2Fa9b751d04cedb93ba056c9f5de5d%2Frecorrido-de-santa-claus-en-vivo.jpg",
+      "published": "2026-12-25T03:46:48+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "88bf75bbf6f7df",
+      "title": "Feliz Navidad 2026, 30 frases bonitas y originales para enviar por WhatsApp a tus familiares y amigos",
+      "url": "https://www.merca20.com/feliz-navidad-2026-30-frases-bonitas-y-originales-para-enviar-por-whatsapp-a-tus-familiares-y-amigos/?utm_source=rss&utm_medium=rss&utm_campaign=feliz-navidad-2026-30-frases-bonitas-y-originales-para-enviar-por-whatsapp-a-tus-familiares-y-amigos",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Feliz Navidad 2026: descubre 30 frases originales y mensajes bonitos para enviar por WhatsApp esta Nochebuena a familiares y amigos.",
+      "image": null,
+      "published": "2026-12-25T03:40:38+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "6af95a79b52b93",
+      "title": "RetroMarketing: Las Saladitas son horneadas, el comercial del niño adoptado con el que Gamesa convirtió preguntas incómodas en estrategia de marketing",
+      "url": "https://www.merca20.com/retromarketing-las-saladitas-son-horneadas-el-comercial-del-nino-adoptado-con-el-que-gamesa-convirtio-preguntas-incomodas-en-estrategia-de-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=retromarketing-las-saladitas-son-horneadas-el-comercial-del-nino-adoptado-con-el-que-gamesa-convirtio-preguntas-incomodas-en-estrategia-de-marketing",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "En 2007, Gamesa convirtió las conversaciones familiares incómodas en una campaña de marketing que quiero que recordemos esta Navidad.",
+      "image": "https://files.merca20.com/uploads/2026/11/This-article-is-part-of-RetroMarketing-a-section-that-revisits-landmark-advertising-campaigns-to-understand-why-they-worked.jpg",
+      "published": "2026-12-25T02:59:41+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "54600ca0ecb28b",
+      "title": "Laura Bozzo Breaks Her Silence After Death Rumors and a Life-Threatening Medical Emergency",
+      "url": "https://www.merca20.com/laura-bozzo-breaks-her-silence-after-death-rumors-and-a-life-threatening-medical-emergency/?utm_source=rss&utm_medium=rss&utm_campaign=laura-bozzo-breaks-her-silence-after-death-rumors-and-a-life-threatening-medical-emergency",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Laura Bozzo returns to Instagram ahead of Christmas 2026, thanks fans for their support, and hints at a comeback after experiencing serious health complications.",
+      "image": "https://files.merca20.com/uploads/2026/12/navidad-ipm25fdee9f5ae74a6098a1be624368f6b4.jpg",
+      "published": "2026-12-24T23:17:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ec5a7fd9f5d4b9",
+      "title": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
+      "url": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "La dependencia aseguró hay acuerdos con productores y cadenas comerciales; los supermercados se comprometieron a vender el jitomate sin margen de ganancia durante las próximas tres semanas",
+      "image": "https://cdn-3.expansion.mx/dims4/default/49fca22/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8e%2F46%2F507101e34d12974fb778197bb274%2Fprecio-jitomate-inflacion.jpg",
+      "published": "2026-12-24T22:23:02+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "92fdb8921a9202",
+      "title": "¿Cómo activar la tarjeta TENGO! y dónde usarla?",
+      "url": "https://expansion.mx/bespoke-ad/2026/12/24/como-activar-tarjeta-tengo-y-donde-usarla",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "La tarjeta se activa en línea desde la app TENGO! Se acepta en más de 50,000 comercios, en tienda física y en línea, y su saldo es consultable a través de cinco canales disponibles.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/c7af8bb/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4a%2F01%2F7415177f48409172267398894261%2Ftarjeta-tengo-activar.jpg",
+      "published": "2026-12-24T20:43:12+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "41d73a267cf5b7",
+      "title": "Realme 16 Pro 5G edición Harry Potter, así es el celular ideal para ver la nueva serie del mundo mágico",
+      "url": "https://expansion.mx/tecnologia/2026/12/24/realme-16-pro-edicion-harry-potter-caracteristicas-serie-hbo",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Pensado para quienes buscan un objeto de colección funcional, el teléfono combina un chasis temático con estabilización óptica y más características atractivas.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/f8671ee/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F22%2F40%2Fcdbf0ffe42528b244d8e85b3f506%2Frealme-16-pro-5g-edicion-harry-potter-hogwarts.jpg",
+      "published": "2026-12-24T20:00:40+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "59156c15274114",
+      "title": "Los bancos tendrán 11 días de cierre en 2027 y estas son las fechas sin servicio",
+      "url": "https://expansion.mx/finanzas-personales/2026/12/24/bancos-cierre-2027-fechas-sin-servicio",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Desde Año Nuevo hasta Navidad, las instituciones financieras tendrán distintas pausas en su servicio presencial.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/3ab4e5c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc2%2F6a%2F285261264d7c92d34c2facf3041f%2Flas-fechas-y-calendario-oficial-en-que-cerraran-los-bancos-en-2027.jpg",
+      "published": "2026-12-24T19:59:41+00:00",
       "score": null,
       "tags": []
     },
@@ -149,6 +281,18 @@
       "tags": []
     },
     {
+      "id": "9060942e6cff32",
+      "title": "La CRT alista nueva licitación de espectro para 5G en medio de la salida de Telefónica y la venta de AT&T",
+      "url": "https://expansion.mx/empresas/2026/12/24/crt-5g-llegue-mexico-nueva-licitacion",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El nuevo proceso sustituirá el proyecto del IFT que fue cancelado en 2025, en medio de una reconfiguración del mercado móvil y reabre el debate sobre el acceso de Altán a una de las bandas más atractivas para 5G.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/d7457dd/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ffa%2Fd0%2F1b7a80f64d288b01a53673dec982%2Fmx-mm-amanecer-antenas-02.jpg",
+      "published": "2026-12-24T19:12:34+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "13635da81c1def",
       "title": "Las fiestas no tienen que ser perfectas para salir bien",
       "url": "https://www.psyciencia.com/las-fiestas-no-tienen-que-ser-perfectas-para-salir-bien/",
@@ -157,6 +301,18 @@
       "summary": "Para muchas personas, diciembre es como un examen final emocional: familia, preguntas incómodas, recuerdos, alcohol y la presión de estar felices. En esta charla, Pablo Gagliesi explica cómo atravesar estas…",
       "image": null,
       "published": "2026-12-24T19:12:29+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "54096bf0dfd6a1",
+      "title": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
+      "url": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Al cierre de noviembre, 33.8 millones de personas estaban en el mercado laboral informal",
+      "image": "https://cdn-3.expansion.mx/dims4/default/eea9c7a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F19%2F0a%2F0a026bde4506878e6580cf691b62%2Finformalidad-inegi.jpg",
+      "published": "2026-12-24T19:09:13+00:00",
       "score": null,
       "tags": []
     },
@@ -209,6 +365,30 @@
       "tags": []
     },
     {
+      "id": "b517783401bc93",
+      "title": "Prohíben la venta de los lentes de Meta por riesgos de “grabar a otros sin que se den cuenta”",
+      "url": "https://expansion.mx/tecnologia/2026/12/24/prohiben-venta-lentes-meta-paises-bajos-privacidad-multas",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "La empresa señaló que la “evaluación del producto fue incorrecta” y que apelarán la decisión del tribunal neerlandés para volver al mercado.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/ac59a3c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fbc%2Fae%2Ff40383d4483fa3d7f3149a3642af%2Fprohiben-lentes-meta-paises-bajos-privacidad.jpeg",
+      "published": "2026-12-24T18:30:42+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "6088a7e967020d",
+      "title": "Última oportunidad para registrar la línea telefónica; así puedes conservar tu número antes de la fecha límite",
+      "url": "https://expansion.mx/empresas/2026/12/24/ultima-oportunidad-registrar-linea-telefonica-fecha-limite",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "México suma más de 113 millones de líneas vinculadas, pero el último grupo tiene hasta el 31 de diciembre para completar el proceso y evitar restricciones en su servicio.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/431125c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fae%2F86%2Ff952287f4078867c18241dcdcca5%2Fregistro-telefonico-la-ultima-fecha-de-2026-y-que-pasara-con-quienes-no-lo-realizaron.jpg",
+      "published": "2026-12-24T18:27:17+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "a68c06d5657770",
       "title": "From KPop Demon Hunters to Naruto and the Grinch: How McDonald’s Turned Collectibles Into a Marketing Strategy in 2026",
       "url": "https://www.merca20.com/from-kpop-demon-hunters-to-naruto-and-the-grinch-how-mcdonalds-turned-collectibles-into-a-marketing-strategy-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=from-kpop-demon-hunters-to-naruto-and-the-grinch-how-mcdonalds-turned-collectibles-into-a-marketing-strategy-in-2026",
@@ -253,6 +433,42 @@
       "summary": "La marca argentina y draftLine AR cambiaron las ilustraciones de sus latas y las exhibieron vacías en supermercados. La acción acompaña un programa de prevención de incendios en la Patagonia.",
       "image": "https://files.merca20.com/uploads/2026/11/Cerveza-.jpg",
       "published": "2026-12-24T17:53:02+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "48edfb4c247726",
+      "title": "¿Abren los bancos el 31 de diciembre y 1 de enero? Así operarán durante la semana de Año Nuevo en México",
+      "url": "https://expansion.mx/finanzas-personales/2026/12/24/abren-bancos-31-de-diciembre-1-enero-semana-ano-nuevo-mexico",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Las personas siguen con sus gastos durante el fin de año e inicios de 2027, por lo que vale la pena recordar los días en los que los bancos no abren sus sucursales.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/b715a3d/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F11%2Fe6%2Ffa09cefa4fa59fe90f7a04ac573c%2Fbanco-bienestar-hd.png",
+      "published": "2026-12-24T17:38:31+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "7e1af779234c65",
+      "title": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
+      "url": "https://expansion.mx/empresas/2026/12/24/carlos-slim-compras-empresas-mexico-2026",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Las empresas de Carlos Slim reorientaron parte de sus inversiones hacia infraestructura, telecomunicaciones y energía, con operaciones que modificaron su portafolio de negocios.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/408ba75/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fef%2Fae%2Fe36d0bb44355a1f5560c00408259%2Fcarlos-slim-empresas-2026.jpg",
+      "published": "2026-12-24T17:36:26+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "6b753eae165dcb",
+      "title": "Decathlon rompe con la fórmula de vender lo mismo en todas sus tiendas de México",
+      "url": "https://expansion.mx/empresas/2026/12/24/decathlon-adapta-tiendas-deportes-mexico",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "La cadena francesa combina una oferta de más de 65 disciplinas con marcas propias y formatos de tienda de distintos tamaños.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/b439cf4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F04%2F6e%2Ffc7aa8a441e088ca5d6478836d58%2Fdecathon-tienda.jpg",
+      "published": "2026-12-24T17:30:50+00:00",
       "score": null,
       "tags": []
     },
@@ -317,6 +533,18 @@
       "tags": []
     },
     {
+      "id": "99a132278ce827",
+      "title": "Del hielo a la pizza, así compran los mexicanos en las apps de delivery durante Navidad",
+      "url": "https://expansion.mx/tecnologia/2026/12/24/productos-mas-pedidos-rappi-didi-navidad",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "Los pedidos de hielo, bebidas alcohólicas, pizza, juguetes y hasta uvas repuntan durante las fiestas decembrinas, una temporada de oportunidades para las plataformas de delivery y los restaurantes.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/a1e98b1/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F48%2F84%2F804678bb474eb36f04a66137250c%2Fdidi-repartidores-motociclistas-gettyimages-1604045295.jpeg",
+      "published": "2026-12-24T17:00:03+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
       "id": "3227a15b62e200",
       "title": "Windows 11 tiene un fallo de seguridad que todavía no tiene parche",
       "url": "https://www.muycomputer.com/2026/12/24/windows-11-tiene-un-fallo-de-seguridad-que-todavia-no-tiene-parche/",
@@ -337,6 +565,18 @@
       "summary": "Varios países habían rondado la idea, pero ha sido Países Bajos quien le ha puesto el cascabel al gato: un tribunal de Ámsterdam ha prohibido de forma cautelar a Meta comercializar sus gafas inteligentes con efecto inmed…",
       "image": "https://i.blogs.es/bf5368/gafas/1024_2000.jpeg",
       "published": "2026-12-24T16:44:00+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "518a3a762cbc75",
+      "title": "China considera que proyecto de ley de EU sobre los chips \"perjudica gravemente\" las relaciones bilaterales",
+      "url": "https://expansion.mx/economia/2026/12/24/china-considera-que-proyecto-de-ley-de-eu-sobre-los-chips-perjudica-gravemente-las-relaciones-bilaterales",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El país asiático advierte que la iniciativa aprobada por el Congreso estadounidense pone en riesgo los acuerdos comerciales entre ambas potencias y la cooperación tecnológica internacional.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/f2b6400/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1e%2F65%2F09226896425f976031193400be39%2Ftension-comercial-eu-y-china.jpg",
+      "published": "2026-12-24T16:22:50+00:00",
       "score": null,
       "tags": []
     },
@@ -385,6 +625,18 @@
       "summary": "Laura Bozzo reaparece en Instagram antes de Navidad 2026, agradece las muestras de cariño de sus seguidores y anticipa su regreso tras enfrentar graves complicaciones de salud.",
       "image": null,
       "published": "2026-12-24T16:07:58+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "461995a68edd57",
+      "title": "Las marcas pagan a influencers, pero el consejo de un amigo pesa más a la hora de comprar",
+      "url": "https://expansion.mx/mercadotecnia/2026/12/24/boca-a-boca-recomendacion-entre-amigas",
+      "source": "Expansión",
+      "category": "coaching",
+      "summary": "El marketing de boca a boca continúa vigente. En México, el 29% de quienes siguen a creadores dijo haber hablado de una marca con sus amigos gracias a los perfiles que siguen.",
+      "image": "https://cdn-3.expansion.mx/dims4/default/94c9cfb/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcd%2F63%2Faec278754ec59a61f3b2d1892640%2Fboca-a-boca-recomendacion-entre-amigas.jpg",
+      "published": "2026-12-24T16:00:52+00:00",
       "score": null,
       "tags": []
     },
@@ -485,18 +737,6 @@
       "tags": []
     },
     {
-      "id": "761c5a3ddcd9f3",
-      "title": "Mientras los mexicanos rellenan el pavo para la cena del 24 de diciembre, en Alemania muchas familias preparan ganso asado con manzana, col morada y bolas de papa",
-      "url": "https://www.merca20.com/mientras-los-mexicanos-rellenan-el-pavo-para-la-cena-del-24-de-diciembre-en-alemania-muchas-familias-preparan-ganso-asado-con-manzana-col-morada-y-bolas-de-papa/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-rellenan-el-pavo-para-la-cena-del-24-de-diciembre-en-alemania-muchas-familias-preparan-ganso-asado-con-manzana-col-morada-y-bolas-de-papa",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "En México, el pavo relleno es tradicional de Nochebuena; en Alemania, las familias preparan ganso asado con manzana, col morada y bolas de papa",
-      "image": "https://files.merca20.com/uploads/2026/12/cena-de-navidad-mexico-y-alemania-ipm35b67446932e4bae84a832772948c8d7.jpg",
-      "published": "2026-12-24T14:01:33+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "fd3366ccb50be4",
       "title": "Expertos en nutrición concuerdan: a partir de los 50 años, el desayuno ideal es una tostada de pan de masa madre con huevo cocido y café con leche vegetal sin azúcar",
       "url": "https://www.genbeta.com/actualidad/expertos-nutricion-concuerdan-a-partir-50-anos-desayuno-ideal-tostada-pan-masa-madre-huevo-cocido-cafe-leche-vegetal-azucar",
@@ -521,18 +761,6 @@
       "tags": []
     },
     {
-      "id": "9c9de7cb54e7d4",
-      "title": "Walmart and Sam’s Club have combined their memberships for $120 a year: the new strategy integrates shopping, delivery, and entertainment",
-      "url": "https://www.merca20.com/walmart-and-sams-club-have-combined-their-memberships-for-120-a-year-the-new-strategy-integrates-shopping-delivery-and-entertainment/?utm_source=rss&utm_medium=rss&utm_campaign=walmart-and-sams-club-have-combined-their-memberships-for-120-a-year-the-new-strategy-integrates-shopping-delivery-and-entertainment",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Walmart believes that the joint membership will allow it to expand its presence among the approximately 130 million U.S. households",
-      "image": "https://files.merca20.com/uploads/2026/11/walmart-cortesia-4.jpg",
-      "published": "2026-12-24T13:31:20+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "8c630dfb122bc9",
       "title": "El AMD FX 8370E mejora su rendimiento hasta en 6,5 veces gracias a estos parches",
       "url": "https://www.muycomputer.com/2026/12/24/el-amd-fx-8370e-mejora-su-rendimiento-hasta-en-65-veces/",
@@ -541,18 +769,6 @@
       "summary": "Gracias a un conjunto de optimizaciones de compilador para GCC (GNU Compiler Collection) el AMD FX 8370E puede mejorar su rendimiento hasta en 6,5 veces en cargas de trabajo específicas. Los demás modelos de las familias…",
       "image": null,
       "published": "2026-12-24T13:11:46+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "65ed0a5bb77c72",
-      "title": "Sener asigna 46 proyectos de energía renovable que atraerán 13,800 mdd de inversión privada",
-      "url": "https://expansion.mx/empresas/2026/12/24/sener-asigna-proyectos-renovable-inversion-privada",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Los proyectos, que involucran a 17 grupos empresariales, sumarán 9,203 megawatts de capacidad renovable y prevén iniciar su construcción durante el próximo año.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/46a74ef/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F43%2Fbc%2F1c0532c741feb199d36c9149d1c9%2Fistock-601141040.jpg",
-      "published": "2026-12-24T13:00:43+00:00",
       "score": null,
       "tags": []
     },
@@ -589,30 +805,6 @@
       "summary": "Actualización: A partir de las 13:30, el servicio ha comenzado a recuperar su actividad con normalidad tras casi dos horas de incidencia. Al momento de escribir esta actualización las notificaciones en Downdetector son a…",
       "image": "https://i.blogs.es/47084a/pexels-indraprojectsofficial-27742641/1024_2000.jpeg",
       "published": "2026-12-24T12:24:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "53d7455aeea17e",
-      "title": "¿Sales de viaje en estas fiestas? REMAX te recomienda cómo proteger tu casa y evitar accidentes",
-      "url": "https://www.merca20.com/sales-de-viaje-en-estas-fiestas-remax-te-recomienda-como-proteger-tu-casa-y-evitar-accidentes/?utm_source=rss&utm_medium=rss&utm_campaign=sales-de-viaje-en-estas-fiestas-remax-te-recomienda-como-proteger-tu-casa-y-evitar-accidentes",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "REMAX recomienda prestar atención a distintos aspectos de la vivienda para mantenerla en buenas condiciones y evitar incidentes durante las celebraciones o los viajes",
-      "image": "https://files.merca20.com/uploads/2026/10/remax-poliza-seguro.jpg",
-      "published": "2026-12-24T12:10:28+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "265daaeba21303",
-      "title": "Los errores que frenan el crecimiento empresarial",
-      "url": "https://expansion.mx/opinion/2026/12/24/los-errores-que-frenan-el-crecimiento-empresarial",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "La falta de estrategia, la resistencia a innovar y la escasa delegación son errores que frenan el crecimiento de las empresas, incluso cuando tienen buenos productos y clientes.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/0a474d6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4c%2Fe5%2Fbde3624e4448ae4c465be471bcbc%2Ffiscalizacion-empresas.jpg",
-      "published": "2026-12-24T12:05:49+00:00",
       "score": null,
       "tags": []
     },
@@ -665,30 +857,6 @@
       "tags": []
     },
     {
-      "id": "546b0bdcaa6c1a",
-      "title": "Ley de economía digital: pagos con tarjetas en gasolineras y casetas rompen récord en 2026",
-      "url": "https://expansion.mx/economia/2026/12/24/pagos-tarjeta-gasolineras-y-casetas-record-2026",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Entre enero y noviembre se registraron 910.5 millones de operaciones con tarjetas bancarias en ambos giros, un máximo desde 2023, mientras el gobierno prepara la eliminación gradual de efectivo a partir de 2027.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/360a3e0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ffc%2F8b%2F7fa4e01a4ddba7f287d772007e22%2Fpagos-con-tarjeta-casetas.jpg",
-      "published": "2026-12-24T11:20:44+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "884edef1b79830",
-      "title": "El negocio del pánico de la IA: cómo OpenAI y Anthropic crearon la crisis para vender la solución",
-      "url": "https://expansion.mx/tecnologia/2026/12/24/negocio-panico-ia-anthropic-openai-nadella-regulacion-2026",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Del temor a ciberataques bancarios a la promesa de salvación tecnológica, analistas advierten que la narrativa apocalíptica de la IA busca convencer de que solo las corporaciones pueden regular el sector.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/e22bc41/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F23%2Fe4%2F157684c2442c9400b15805350df4%2Fnegocio-panico-ia-anthropic-openai-regulacion.jpg",
-      "published": "2026-12-24T11:20:29+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "c54b09eec4a097",
       "title": "Domino’s admitió que su pizza no gustaba y sus ventas crecieron 14.3%: la transparencia como estrategia de marca",
       "url": "https://ilifebelt.com/dominos-admitio-que-su-pizza-no-gustaba-y-sus-ventas-crecieron-14-3-la-transparencia-como-estrategia-de-marca/2026/12/",
@@ -697,18 +865,6 @@
       "summary": "A finales de 2009, Domino’s hizo algo que pocos manuales de marketing recomendarían: pagó publicidad para difundir las peores críticas a su propio producto. En los anuncios, clientes reales comparaban la masa de su pizza…",
       "image": null,
       "published": "2026-12-24T11:20:22+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "b314dc1933e7d3",
-      "title": "Walmart, Chedraui, Soriana y La Comer enfrentan una Navidad de menor crecimiento",
-      "url": "https://expansion.mx/empresas/2026/12/24/supermercados-oferta-navidad-menor-crecimiento",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "El aguinaldo y las celebraciones elevan las compras de alimentos, bebidas y productos de temporada, pero los resultados de las cadenas muestras que diciembre no garantiza un mayor aumento en ventas.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/9afbeb8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fba%2F42%2Fe8aa43464451833e16df35afb63e%2Fsupermercados-compras-navidad-reyes.png",
-      "published": "2026-12-24T11:20:01+00:00",
       "score": null,
       "tags": []
     },
@@ -749,18 +905,6 @@
       "tags": []
     },
     {
-      "id": "94848be6c3907d",
-      "title": "José Martí sobre la amistad y la reconciliación: “Cultivo una rosa blanca en junio como en enero, para el amigo sincero que me da su mano franca”",
-      "url": "https://www.merca20.com/jose-marti-escritor-cubano-sobre-la-amistad-y-la-reconciliacion-cultivo-una-rosa-blanca-en-junio-como-en-enero-para-el-amigo-sincero-que-me-da-su-mano-franca/?utm_source=rss&utm_medium=rss&utm_campaign=jose-marti-escritor-cubano-sobre-la-amistad-y-la-reconciliacion-cultivo-una-rosa-blanca-en-junio-como-en-enero-para-el-amigo-sincero-que-me-da-su-mano-franca",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "José Martí plantea que el comportamiento de otras personas no debería determinar necesariamente nuestros propios valores",
-      "image": "https://files.merca20.com/uploads/2026/12/jose-marti-escritor-y-poeta-cubano-ipmc5701dc25630467f91bbbb2b49b853cc.jpg",
-      "published": "2026-12-24T10:31:21+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "88c94c1a0ef5db",
       "title": "Sanidad anuncia casi tres meses de desabastecimiento para un tratamiento de la osteoporosis, aunque hay alternativas",
       "url": "https://www.xataka.com/medicina-y-salud/sanidad-anuncia-casi-tres-meses-desabastecimiento-para-tratamiento-osteoporosis-hay-alternativas",
@@ -773,18 +917,6 @@
       "tags": []
     },
     {
-      "id": "b181ac288f1c67",
-      "title": "G. K. Chesterton sobre la Navidad: “Cuando éramos niños, agradecíamos a quienes llenaban nuestros calcetines en Navidad. ¿Por qué no agradecemos a Dios que llene nuestros calcetines con piernas?”",
-      "url": "https://www.merca20.com/g-k-chesterton-sobre-la-navidad-cuando-eramos-ninos-agradeciamos-a-quienes-llenaban-nuestros-calcetines-en-navidad-por-que-no-agradecemos-a-dios-que-llene-nuestros-calcetines-con-piernas/?utm_source=rss&utm_medium=rss&utm_campaign=g-k-chesterton-sobre-la-navidad-cuando-eramos-ninos-agradeciamos-a-quienes-llenaban-nuestros-calcetines-en-navidad-por-que-no-agradecemos-a-dios-que-llene-nuestros-calcetines-con-piernas",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Gilbert Keith Chesterton, escritor, periodista y ensayista británico, se distinguió por utilizar el humor y las paradojas",
-      "image": "https://files.merca20.com/uploads/2026/12/gk-chesterton-ipm36c25603c7c54b2bb23251a089dba0ed.jpg",
-      "published": "2026-12-24T10:11:58+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "aac9ce7e0d2bf4",
       "title": "Moto G88: imágenes y especificaciones completas",
       "url": "https://www.muycomputer.com/2026/12/24/moto-g88-imagenes-y-especificaciones-completas/",
@@ -793,18 +925,6 @@
       "summary": "Una filtración nos deja las especificaciones completas del Moto G88, y también varias imágenes que muestran todo lo que podemos esperar de este nuevo smartphone a nivel de diseño, y de calidad de materiales. Se trata un …",
       "image": null,
       "published": "2026-12-24T10:11:56+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "47a49eac314327",
-      "title": "Washington Irving, escritor estadounidense: “La Navidad es la época de encender el fuego de la hospitalidad en el salón y la llama de la caridad en el corazón”",
-      "url": "https://www.merca20.com/washington-irving-escritor-estadounidense-la-navidad-es-la-epoca-de-encender-el-fuego-de-la-hospitalidad-en-el-salon-y-la-llama-de-la-caridad-en-el-corazon/?utm_source=rss&utm_medium=rss&utm_campaign=washington-irving-escritor-estadounidense-la-navidad-es-la-epoca-de-encender-el-fuego-de-la-hospitalidad-en-el-salon-y-la-llama-de-la-caridad-en-el-corazon",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Washington Irving nació el 3 de abril de 1783 en Nueva York, Estados Unidos. Fue escritor, historiador, ensayista y diplomático",
-      "image": "https://files.merca20.com/uploads/2026/12/washington-irving-escritor-estadounidense-ipmde38debb067149f48e4998118fa25517.jpg",
-      "published": "2026-12-24T10:11:16+00:00",
       "score": null,
       "tags": []
     },
@@ -881,18 +1001,6 @@
       "tags": []
     },
     {
-      "id": "892e7f24914636",
-      "title": "Sam Altman, CEO de OpenAI, pide crear una agencia federal para regular la IA",
-      "url": "https://expansion.mx/tecnologia/2026/12/23/sam-altman-ceo-openai-pide-agencia-federal-regular-ia",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Para el ejecutivo, la IA “hoy es más inteligente que las personas” y por ello considera necesaria una nueva organización que controle los avances de los laboratorios más avanzados.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/4947316/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcb%2F8d%2Fb214eae141cabd6c4746678e01b1%2Fsam-altman-agencia-federal-ia-openai-regulacion.jpg",
-      "published": "2026-12-24T04:05:45+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "b7c4757320165a",
       "title": "Gasolina y refrescos serán más caros por el IEPS: así subirá el impuesto en 2027",
       "url": "https://www.altonivel.com.mx/gasolina-refrescos-ieps-2027/",
@@ -917,66 +1025,6 @@
       "tags": []
     },
     {
-      "id": "64826e79560dd8",
-      "title": "Estados Unidos y China firman otra tregua en la guerra comercial",
-      "url": "https://expansion.mx/economia/2026/12/23/estados-unidos-y-china-firman-otra-tregua-en-la-guerra-comercial",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Ambos países prolongaron hasta el 10 de julio del 2027 la tregua sobre los aranceles que se aplican. El secretario del Tesoro de EU, Scott Bessent, resaltó que la prioridad \"seguirá siendo siempre la seguridad\"",
-      "image": "https://cdn-3.expansion.mx/dims4/default/88c2e68/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb4%2Fbf%2F9b2aa9ec4aefa063170a30fbe51a%2Ftrump-china-aranceles.jpeg",
-      "published": "2026-12-23T22:51:31+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "2b4d47d5f717e8",
-      "title": "Arca Continental celebra 25 años de cotizar en la Bolsa Mexicana de Valores",
-      "url": "https://expansion.mx/mercados/2026/12/23/arca-continental-celebra-25-aniversario-de-cotizar-en-la-bolsa-mexicana-de-valores",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "En 2026, el aniversario coincidió con el centenario de la compañía como la primera embotelladora de Coca-Cola en México.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/12e2d92/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fe6%2F9d%2F02b780dc4b939c16139b3da4ede6%2Fcampanazo-bmv-arca-continental.jpg",
-      "published": "2026-12-23T22:16:52+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "57f33d023d3e45",
-      "title": "COOP Spirits entra al negocio del vino y aspira a ser uno de sus tres principales distribuidores en México",
-      "url": "https://expansion.mx/empresas/2026/12/23/coop-spirits-mercado-vino-mexico-distribuidores",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "La distribuidora prevé que los vinos representen hasta 25% de sus ventas en el primer año y la mitad del negocio en tres años. Su portafolio incluye marcas como Faustino, Juan Gil, Casas del Bosque y Doña Paula.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/76b8f8d/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F54%2F64%2Fbf793237412f82af71bb7c537482%2Fcoop-spirits-vino-mexico.png",
-      "published": "2026-12-23T22:07:26+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "bddc99b2652008",
-      "title": "iPhone Duo tras dos meses de prueba, lo bueno y lo malo del plegable de Apple",
-      "url": "https://expansion.mx/tecnologia/2026/12/23/iphone-duo-dos-meses-prueba-bueno-malo-precio-mexico",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Aunque su pantalla interior mate de 7.6 pulgadas recuerda la fluidez de un iPad Mini, los sacrificios en ergonomía, la ausencia de Face ID y la falta de lente teleobjetivo lo dejan en desventaja.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/b9e897a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb9%2F7a%2F97f5dd294b2d8a02555ff8b81dc2%2Fiphone-duo-dos-meses-prueba-plegable-apple-mexico.jpg",
-      "published": "2026-12-23T22:00:47+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "7d3c8f2e511625",
-      "title": "No cobras lo mismo si trabajas en Nochebuena y Navidad: esto dice la LFT sobre quienes trabajan el 24 y 25 de diciembre",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/23/que-dia-es-festivo-24-25-diciembre-como-se-paga",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Aunque tradicionalmente ambas fechas se consideran como de festejo, la Ley Federal del Trabajo solo contempla al 25 de diciembre como día de descanso oficial.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/58a462e/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F41%2F93%2F0f91454f422da43cacee06b3117e%2F24-o-25-diciembre-es-festivo.jpg",
-      "published": "2026-12-23T21:43:03+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "c86ad676d94416",
       "title": "Corrumiación: cuando hablar de un problema lo mantiene vivo",
       "url": "https://www.psyciencia.com/corrumiacion-cuando-hablar-de-un-problema-lo-mantiene-vivo/",
@@ -985,18 +1033,6 @@
       "summary": "Llamas a una amiga para contarle lo que te hizo tu jefe. Ella se indigna contigo, repasan juntas cada frase de la reunión y especulan sobre lo que quiso decir.…",
       "image": null,
       "published": "2026-12-23T21:33:35+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "d4213f788aecdd",
-      "title": "Horario de Sam’s Club y Costco el 24 y 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
-      "url": "https://expansion.mx/empresas/2026/12/23/horario-de-sams-club-y-costco-el-24-y-25-de-diciembre",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Las dos cadenas tendrán modificaciones en sus horarios de servicio, situación que podría afectar a las compras programadas por los consumidores.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/83fc76f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb7%2F9c%2F9b7cb386456081e26a47fe851eb5%2Fhorarios-de-costco-y-sams-club-en-navidad.jpg",
-      "published": "2026-12-23T21:32:30+00:00",
       "score": null,
       "tags": []
     },
@@ -1021,42 +1057,6 @@
       "summary": "Las reseñas negativas que ha recibido Avengers: Doomsday desde su estreno siguen generando ruido, aun cuando la película ha superado los 1.000 millones de dólares de recaudación en la taquilla global. Y Joe Russo, uno de…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Avengers-Doomsday-critica.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1",
       "published": "2026-12-23T21:11:00+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "a854baf8c9ef92",
-      "title": "Empresas cambian de manos, cierran plantas y reordenan sus negocios en México en 2026",
-      "url": "https://expansion.mx/empresas/2026/12/23/empresas-que-cerraron-vendieron-negocios-mexico-2026",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Telefónica y AT&T acordaron la venta de sus operaciones, Magnicharters enfrenta problemas financieros y compañías como Nissan, Toyota y Stanley Black & Decker modificaron su presencia industrial en el país.",
-      "image": "https://cdn-3.expansion.mx/dims4/default/a7187d3/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F3f%2F19%2F07bba17340dfaa16dc464b05e41d%2Fempresas-cerraron-mexico-2026.jpg",
-      "published": "2026-12-23T21:03:32+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "43d9198b450eee",
-      "title": "Inflación en México cerrará 2026 arriba de 4% y en 2027 se mantendrá lejos de la meta de Banxico",
-      "url": "https://expansion.mx/economia/2026/12/23/inflacion-en-mexico-cerrara-2026-arriba-de-4-y-en-2027-se-mantendra-lejos-de-la-meta-de-banxico",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "Para analistas, el escenario en precios se ha complicado al cierre del año, aunado a las presiones por tipo de cambio e incremento al salario mínimo que anticipan una dura cuesta de enero",
-      "image": "https://cdn-3.expansion.mx/dims4/default/5bedd84/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F17%2Fbf%2Ffb7240a04634a4dd9f9d356c9bbe%2Fbanco-de-mexico-inflacion.jpg",
-      "published": "2026-12-23T21:01:17+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "f9bbc774d570ac",
-      "title": "Mexicana, Aeroméxico, Volaris y Viva lanzan promociones en este fin de año con vuelos de menos de 500 pesos",
-      "url": "https://expansion.mx/empresas/2026/12/23/mexicana-aeromexico-volaris-viva-vuelos-economicos-fin-2026",
-      "source": "Expansión",
-      "category": "coaching",
-      "summary": "En medio de un clima inflacionario impulsado por el aumento en el precio de la turbosina, las aerolíneas aprovechan esta temporada vacacional",
-      "image": "https://cdn-3.expansion.mx/dims4/default/1696e0a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fe0%2F0e%2F1abc182b4cc58312297b1c310413%2Fmexicana-aeromexico-volaris-viva-descuentos-diciembre-2026.jpg",
-      "published": "2026-12-23T20:34:20+00:00",
       "score": null,
       "tags": []
     },
@@ -1457,54 +1457,6 @@
       "tags": []
     },
     {
-      "id": "ecafb295afdaf8",
-      "title": "¿Cuál es el último iPhone? Los modelos de 2026 y cuál te conviene según lo que buscas",
-      "url": "https://www.fayerwayer.com/moviles/2026/12/23/cual-es-el-ultimo-iphone-los-modelos-de-2026-y-cual-te-conviene-segun-lo-que-buscas/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "El iPhone 18 Pro y 18 Pro Max son los últimos en llegar, junto al iPhone Duo plegable. Repasamos la línea actual y qué modelo conviene a cada uso.",
-      "image": "https://www.fayerwayer.com/resizer/v2/RO3FZNOTGZG2TLUXYOYSF7RVFE.png?auth=7f393fb79a5f106f2a50206f5d2a5d27b2d26ceaea4261520fd94d3d033e3e18&smart=true&width=1200&height=675",
-      "published": "2026-12-23T03:49:51+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "e2ac15ee2934cd",
-      "title": "Xuper TV y Magis TV en diciembre de 2026: Dónde las bloquearon, qué riesgos tienen y qué alternativas legales hay",
-      "url": "https://www.fayerwayer.com/internet/2026/12/23/xuper-tv-y-magis-tv-en-diciembre-de-2026-donde-las-bloquearon-que-riesgos-tienen-y-que-alternativas-legales-hay/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Ecuador bloqueó 137 sitios piratas, incluidos Magis TV y Xuper TV. Qué se sabe, los riesgos de usarlas y alternativas legales y gratuitas.",
-      "image": "https://www.fayerwayer.com/resizer/v2/5DIDBGWS7BCJTJE3DZ3K5FXO7E.jpg?auth=4f43a7fc6c91743bebf6dee554f86852e231a6bd1a7af46e268175be4d018b31&smart=true&width=1200&height=675",
-      "published": "2026-12-23T03:35:53+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "ee3f04d11ef818",
-      "title": "Quién es Scott Eastwood, el hijo actor de Clint Eastwood: Su carrera y las películas que ha hecho",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/quien-es-scott-eastwood-el-hijo-actor-de-clint-eastwood-su-carrera-y-las-peliculas-que-ha-hecho/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Scott Eastwood, hijo de Clint Eastwood, debutó en 2006 con su padre y ha actuado en Fast X, Pacific Rim y The Outpost. Su carrera, en resumen.",
-      "image": "https://www.fayerwayer.com/resizer/v2/C3C2HFU4VBDNHPD5ICAEW63NZE.png?auth=366f314b26373ac4d397a9e895ca31d350949d03725d30322cb603072599bc4f&smart=true&width=1200&height=675",
-      "published": "2026-12-23T03:29:07+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "005fb361b83afc",
-      "title": "Así prueba Sony la PS5: Cámaras de frío y calor, caídas, polvo, humo de cigarrillo y descargas eléctricas",
-      "url": "https://www.fayerwayer.com/internet/2026/12/23/asi-prueba-sony-la-ps5-camaras-de-frio-y-calor-caidas-polvo-humo-de-cigarrillo-y-descargas-electricas/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Así se prueba la PS5 en la planta de Sony en Kisarazu: cámaras de temperatura, caídas, polvo, humo de cigarrillo y descargas estáticas.",
-      "image": "https://www.fayerwayer.com/resizer/v2/RAKZVWPEYFGFFPNEUWCFKFIE7U.png?auth=ca0747d26b0449964367b5e2c99178ba69ebd03cbc3d444376c89c44cab78cda&smart=true&width=1200&height=675",
-      "published": "2026-12-23T03:15:35+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "f3152d6cae9b41",
       "title": "Muere Clint Eastwood a los 96 años: el actor que transformó el western y conquistó Hollywood",
       "url": "https://www.altonivel.com.mx/muere-clint-eastwood-96-anos/",
@@ -1513,66 +1465,6 @@
       "summary": "El actor y director estadounidense falleció en su rancho de Carmel, California. Ganó cuatro premios Óscar competitivos por su trabajo en Unforgiven y Million Dollar Baby. The post Muere Clint Eastwood a los 96 años: el a…",
       "image": "https://www.altonivel.com.mx/wp-content/uploads/2026/12/clint-eastwood.webp",
       "published": "2026-12-23T03:09:04+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "f1c63c7c9e05b5",
-      "title": "Las mejores películas de Clint Eastwood: 10 títulos para recordarlo, de los westerns a “Gran Torino”",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/las-mejores-peliculas-de-clint-eastwood-10-titulos-para-recordarlo-de-los-westerns-a-gran-torino/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Diez películas esenciales de Clint Eastwood, en orden cronológico: westerns, Harry el sucio, Sin perdón, Million Dollar Baby y Gran Torino.",
-      "image": "https://www.fayerwayer.com/resizer/v2/ARP7SZVC2BALLJ7QBHPFD346XM.jpg?auth=05d6b5027b5c448be7f8a266899ffa4b9af89ede2186801693a1087f44ed2706&smart=true&width=1200&height=675",
-      "published": "2026-12-23T02:57:49+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "5b15344e4cefca",
-      "title": "¿Cuántos Óscar ganó Clint Eastwood? Sus premios, sus nominaciones y las películas que se los dieron",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/cuantos-oscar-gano-clint-eastwood-sus-premios-sus-nominaciones-y-las-peliculas-que-se-los-dieron/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Cuatro estatuillas competitivas por “Sin perdón” y “Million Dollar Baby”, más un premio honorario. El detalle de lo que ganó y de lo que no.",
-      "image": "https://www.fayerwayer.com/resizer/v2/B6GBDV6LHZC57CULXVGWILNLQY.png?auth=1f7c3690cf5513d6369bfa76677e2a6dd3943b85b214b7f5bbc16825d7180049&smart=true&width=1200&height=675",
-      "published": "2026-12-23T02:44:12+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "2a5a6e28cd5a16",
-      "title": "¿De qué murió Clint Eastwood? Lo que se sabe de la causa de su muerte y de sus últimos meses",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/de-que-murio-clint-eastwood-lo-que-se-sabe-de-la-causa-de-su-muerte-y-de-sus-ultimos-meses/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Clint Eastwood murió a los 96 años. Qué dijo el comunicado, dónde ocurrió y qué datos aún no se conocen.",
-      "image": "https://www.fayerwayer.com/resizer/v2/RA3FNHZZFNFRNEOHAGMT32YEUU.png?auth=c3a35c00d36f81dcd99b0f7b3d0531b0d57bf269d1fc1fa40fbab7919c6cee1a&smart=true&width=1200&height=675",
-      "published": "2026-12-23T02:32:55+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "dfdb10f899c4ed",
-      "title": "Maestro Roshi: Curiosidades del genio de las tortugas, de su verdadero nombre a la broma de los 300 años",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/maestro-roshi-curiosidades-del-genio-de-las-tortugas-de-su-verdadero-nombre-a-la-broma-de-los-300-anos/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Curiosidades del Maestro Roshi de Dragon Ball: sus nombres en Japón y Latinoamérica, su edad, su alias Jackie Chun y quiénes lo han doblado.",
-      "image": "https://www.fayerwayer.com/resizer/v2/UJOI3PX6QRHF5NTXLAV527ZZ7E.jpg?auth=0dc3210764b99046955cf70bfbdbd4c90d4bb19c9abe419600faa5183d8c511a&smart=true&width=1200&height=675",
-      "published": "2026-12-23T02:24:20+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "511f67f6cb10ac",
-      "title": "Muere Clint Eastwood a los 96 años: El vaquero, el policía y el director que marcó a Hollywood",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/23/muere-clint-eastwood-a-los-96-anos-el-vaquero-el-policia-y-el-director-que-marco-a-hollywood/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Clint Eastwood murió a los 96 años. Repasamos su carrera, de Rawhide y el Hombre sin Nombre a sus Oscar como director, y su legado en el cine.",
-      "image": "https://www.fayerwayer.com/resizer/v2/JSW2KGZY2JBXRAPOHCMDXPHPBE.png?auth=48606d0df782f513d8bfcfdc2e7454f922a93ec69c13f6e511b18ea93019f6b6&smart=true&width=1200&height=675",
-      "published": "2026-12-23T02:15:27+00:00",
       "score": null,
       "tags": []
     },
@@ -1621,18 +1513,6 @@
       "summary": "Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a la carrera de los weara…",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/moto-ai-pin.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1",
       "published": "2026-12-22T19:31:20+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "1c405c8b5ed27d",
-      "title": "¿Todavía sin regalo? Ideas tecnológicas para resolver la Navidad a última hora",
-      "url": "https://www.fayerwayer.com/internet/2026/12/23/todavia-sin-regalo-ideas-tecnologicas-para-resolver-la-navidad-a-ultima-hora/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Audífonos, batería portátil, celulares, juegos en la nube, una freidora de aire y un notebook de menos de un kilo y más para resolver ese regalo pendiente.",
-      "image": "https://www.fayerwayer.com/resizer/v2/NRMML5UPDRBIDDHAZSKUTLGLX4.png?auth=6e19995f4d707428239ac964b8a401c7f1a78b46438af3459bfebec7c0592860&smart=true&width=1200&height=675",
-      "published": "2026-12-22T13:21:00+00:00",
       "score": null,
       "tags": []
     },

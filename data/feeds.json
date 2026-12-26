@@ -1,45 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-25T22:31:37.693097+00:00",
+    "generated": "2026-12-26T04:50:31.322940+00:00",
     "total": 174
   },
   "items": [
-    {
-      "id": "f9856852050f3f",
-      "title": "El papel de la IA en los sistemas de salud que buscan operar sin interrupciones",
-      "url": "https://spanish.entrepreneur.com/emprendedores/el-papel-de-la-ia-en-los-sistemas-de-salud-que-buscan-operar-sin-interrupciones",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Un hospital nunca se detiene. Quirófanos, cuidados intensivos, ventilación, equipos de diagnóstico, refrigeración de medicamentos y servidores médicos trabajan a la vez, las 24 horas, ¿qué papel cumpliría la inteligencia…",
-      "image": null,
-      "published": "2026-12-25T22:31:36.322588+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "756946a6828c7d",
-      "title": "5 poderosas lecciones para ayudar a los líderes a navegar la disrupción",
-      "url": "https://spanish.entrepreneur.com/emprendedores/5-poderosas-lecciones-para-ayudar-a-los-lideres-a-navegar-la-disrupcion",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Estas son las cinco lecciones que he aprendido al guiar a una de las empresas más consolidadas del mundo cripto a través de la transformación, la regulación y el crecimiento. The post 5 poderosas lecciones para ayudar a …",
-      "image": null,
-      "published": "2026-12-25T22:31:36.322384+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "e65d10b0a8adb2",
-      "title": "La mayoría de las startups no fracasan por falta de ideas o financiamiento — esta es la verdadera razón",
-      "url": "https://spanish.entrepreneur.com/emprendedores/la-mayoria-de-las-startups-no-fracasan-por-falta-de-ideas/487912",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Las personas realmente son las que hacen o deshacen una startup. Incluso el proyecto más prometedor con una idea brillante puede desmoronarse por conflictos internos. The post La mayoría de las startups no fracasan por f…",
-      "image": null,
-      "published": "2026-12-25T22:31:36.322168+00:00",
-      "score": null,
-      "tags": []
-    },
     {
       "id": "0310b8f0c2fb9a",
       "title": "¿Por qué algunas personas emprenden y otras no? Un estudio con 10 millones de fundadores revela qué marca la diferencia",
@@ -48,7 +12,7 @@
       "category": "startup",
       "summary": "Hay un factor en particular que tiene una gran influencia en las posibilidades de que alguien se convierta en emprendedor. The post ¿Por qué algunas personas emprenden y otras no? Un estudio con 10 millones de fundadores…",
       "image": null,
-      "published": "2026-12-25T22:31:36.321958+00:00",
+      "published": "2026-12-26T04:50:29.854082+00:00",
       "score": null,
       "tags": []
     },
@@ -60,7 +24,7 @@
       "category": "startup",
       "summary": "Los podcasts se siguen multiplicando, pero el éxito no. Los ajustes correctos pueden hacer que el tuyo destaque. The post Podcast: la estrategia de contenido popular que todos están usando… pero pocos hacen bien appeared…",
       "image": null,
-      "published": "2026-12-25T22:31:36.321743+00:00",
+      "published": "2026-12-26T04:50:29.853813+00:00",
       "score": null,
       "tags": []
     },
@@ -72,7 +36,7 @@
       "category": "startup",
       "summary": "Una simple pregunta puede evitar que las comparaciones te impidan disfrutar de los logros que tanto te han costado. The post Cómo dejar de compararte con los demás y disfrutar de tu éxito appeared first on Entrepreneur e…",
       "image": null,
-      "published": "2026-12-25T22:31:36.320738+00:00",
+      "published": "2026-12-26T04:50:29.853547+00:00",
       "score": null,
       "tags": []
     },
@@ -84,7 +48,7 @@
       "category": "startup",
       "summary": "Desde revisar las proyecciones hasta enviar regalos, esta rutina me ayuda a poner la mirada en el futuro. The post Las 7 cosas que hago cada diciembre para preparar mi negocio para el año que viene appeared first on Entr…",
       "image": null,
-      "published": "2026-12-25T22:31:36.320518+00:00",
+      "published": "2026-12-26T04:50:29.853277+00:00",
       "score": null,
       "tags": []
     },
@@ -96,7 +60,7 @@
       "category": "startup",
       "summary": "No hay mejor momento que el presente para pensar más en los demás que en uno mismo. Da generosamente en todo lo que hagas: tiempo, energía, entusiasmo, atención y apoyo financiero. Tu empresa, clientes, comunidad y equip…",
       "image": null,
-      "published": "2026-12-25T22:31:36.320294+00:00",
+      "published": "2026-12-26T04:50:29.852977+00:00",
       "score": null,
       "tags": []
     },
@@ -108,7 +72,7 @@
       "category": "startup",
       "summary": "Resistirse a la prisa puede ser la mejor manera de llegar a tiempo. The post La velocidad en los negocios está sobrevalorada. Esto es lo que da resultados a largo plazo appeared first on Entrepreneur en Espanol .",
       "image": null,
-      "published": "2026-12-25T22:31:36.320036+00:00",
+      "published": "2026-12-26T04:50:29.852632+00:00",
       "score": null,
       "tags": []
     },
@@ -120,7 +84,55 @@
       "category": "startup",
       "summary": "Un espacio más amplio brinda una elección: permanecer en un ambiente seguro y limitado, o adaptarse a zonas más amplias y avanzar. The post Es hora de salir de tu zona de confort: cómo pasar a espacios más amplios y expa…",
       "image": null,
-      "published": "2026-12-25T22:31:36.319787+00:00",
+      "published": "2026-12-26T04:50:29.851565+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "277e143808d750",
+      "title": "Deja atrás la mentalidad de “fingir hasta lograrlo” — esta es la razón por la que necesitas ser honesto sobre tus debilidades",
+      "url": "https://spanish.entrepreneur.com/consultoria/deja-atras-la-mentalidad-de-fingir-hasta-lograrlo/482931",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "En un entorno profesional que valora el aprendizaje continuo y la autenticidad, reconocer debilidades, pedir ayuda y aprender en voz alta se ha convertido en una verdadera ventaja competitiva, especialmente para emprende…",
+      "image": null,
+      "published": "2026-12-26T04:50:29.851281+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "756ec2f6af6b1c",
+      "title": "Los verdaderos mentores no solo dan respuestas: también hacen las preguntas correctas",
+      "url": "https://spanish.entrepreneur.com/consultoria/por-que-los-verdaderos-mentores-no-solo-dan-respuestas/483068",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "El mentor efectivo se enfoca en la autorreflexión, el crecimiento y el proceso en lugar de los resultados inmediatos, ayudando a los aprendices a descubrir su propio camino hacia la mejora. The post Los verdaderos mentor…",
+      "image": null,
+      "published": "2026-12-26T04:50:29.850952+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "eb6873cae2a56b",
+      "title": "Cómo descansar de verdad durante las fiestas sin sentir que estás perdiendo el tiempo",
+      "url": "https://spanish.entrepreneur.com/emprendedores/como-descansar-de-verdad-durante-las-fiestas-sin-sentir-que-estas-perdiendo-el-tiempo",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Descansar puede sentirse como desperdiciar nuestro potencial, sobre todo cuando estamos acostumbrados a aprovechar cada minuto al máximo. Aquí tienes algunas formas de relajarte sin sentir que estás dejando de hacer algo…",
+      "image": null,
+      "published": "2026-12-26T04:50:29.850621+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ab37c02e5a9985",
+      "title": "Pastelería Ideal nueva sucursal vende Rosca de Reyes desde 70 pesos, cerca de Línea B del Metro",
+      "url": "https://www.merca20.com/rosca-de-reyes-2027-pasteleria-ideal-nueva-sucursal-vende-roscas-desde-70-pesos-y-para-hasta-50-personas-cerca-del-metro/?utm_source=rss&utm_medium=rss&utm_campaign=rosca-de-reyes-2027-pasteleria-ideal-nueva-sucursal-vende-roscas-desde-70-pesos-y-para-hasta-50-personas-cerca-del-metro",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Pastelería Ideal abrió una nueva sucursal en Ecatepec. Conoce qué línea del Metro debes tomar para llegar, dónde se encuentra y sus horarios.",
+      "image": "https://files.merca20.com/uploads/2026/11/rosca-reyes-costco-sams-chatgpt.jpg",
+      "published": "2026-12-26T01:33:51+00:00",
       "score": null,
       "tags": []
     },
@@ -649,18 +661,6 @@
       "summary": "La frase del día de Marco Aurelio, filósofo estoico, invita a reflexionar sobre la riqueza, la pobreza, la fama y el verdadero valor de las personas",
       "image": "https://files.merca20.com/uploads/2026/08/MARCO-AURELIO-EMPERADOR-ROMANO_2026.jpg",
       "published": "2026-12-25T10:21:33+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "7ed71842fc75dd",
-      "title": "While Mexicans Break Piñatas, Japan Eats KFC for Christmas: How a Marketing Campaign Became a Holiday Tradition 52 Years Ago",
-      "url": "https://www.merca20.com/while-mexicans-break-pinatas-japan-eats-kfc-for-christmas-how-a-marketing-campaign-became-a-holiday-tradition-52-years-ago/?utm_source=rss&utm_medium=rss&utm_campaign=while-mexicans-break-pinatas-japan-eats-kfc-for-christmas-how-a-marketing-campaign-became-a-holiday-tradition-52-years-ago",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "While Mexico celebrates Christmas with piñatas, Japan has a holiday tradition centered on KFC that began with an advertising campaign in 1974.",
-      "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm4ed59d3358114b819f55f24e44393a91.jpg",
-      "published": "2026-12-25T10:20:02+00:00",
       "score": null,
       "tags": []
     },
